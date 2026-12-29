@@ -1,0 +1,16 @@
+,missing_pct,unique
+id,0.0,1200
+channel_name,0.0,3
+issue_category,0.0,3
+issue_sub_category,0.0,3
+order_date_time,0.0,1197
+issue_reported,0.0,1199
+issue_responded,1.0,1185
+order_city,26.0,3
+product_category,0.0,3
+price,0.0,1037
+call_time,59.08333333333333,2
+agent_id,0.0,39
+cs_tenure,0.0,59
+shift,0.0,3
+outcome,0.0,2

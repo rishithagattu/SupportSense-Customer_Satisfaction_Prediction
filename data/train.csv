@@ -1,0 +1,1201 @@
+id,channel_name,issue_category,issue_sub_category,order_date_time,issue_reported,issue_responded,order_city,product_category,price,call_time,agent_id,cs_tenure,shift,outcome
+000000,email,product,follow up,2025-01-13 09:30:00,2025-01-15 14:33:00,,Mumbai,clothing,-12,,21,37,morning,0
+000001,phone,delivery,request,2025-04-18 11:51:00,2025-04-19 14:00:00,2025-04-19 16:41:00,Hyderabad,clothing,232,,16,49,morning,1
+000002,email,product,complaint,2025-04-01 21:54:00,2025-04-02 20:55:00,2025-04-03 00:38:00,Delhi,home,3550,,6,38,evening,0
+000003,chat,product,follow up,2025-03-02 22:55:00,2025-03-04 07:16:00,2025-03-04 11:06:00,Mumbai,home,2240,8,6,36,night,1
+000004,email,refund,complaint,2025-03-02 03:23:00,2025-03-04 15:11:00,2025-03-04 18:00:00,Hyderabad,clothing,324,,32,28,morning,1
+000005,chat,delivery,follow up,2025-04-30 05:59:00,2025-05-01 06:21:00,2025-05-01 07:50:00,Hyderabad,clothing,6241,,29,15,night,1
+000006,phone,refund,complaint,2025-01-12 22:29:00,2025-01-16 17:54:00,2025-01-16 20:18:00,Mumbai,clothing,4837,,24,17,evening,1
+000007,email,delivery,follow up,2025-04-07 20:33:00,2025-04-09 20:37:00,2025-04-09 22:19:00,,home,7288,,33,44,evening,1
+000008,chat,refund,request,2025-01-28 23:33:00,2025-02-01 13:54:00,2025-02-01 16:25:00,Hyderabad,clothing,3894,15,3,5,morning,0
+000009,chat,product,request,2025-01-14 01:55:00,2025-01-16 22:17:00,2025-01-17 01:32:00,,home,3562,,27,5,evening,1
+000010,chat,refund,follow up,2025-03-15 02:55:00,2025-03-16 12:21:00,2025-03-16 13:50:00,Delhi,home,6756,8,30,24,morning,1
+000011,chat,delivery,follow up,2025-05-16 12:04:00,2025-05-17 11:01:00,2025-05-17 13:02:00,,clothing,743,8,8,46,morning,1
+000012,chat,refund,complaint,2025-04-13 04:30:00,2025-04-16 06:56:00,2025-04-16 07:07:00,,clothing,2957,,21,39,night,1
+000013,phone,product,follow up,2025-04-16 17:07:00,2025-04-18 02:18:00,2025-04-18 05:15:00,Delhi,clothing,"₹1,450",15,30,35,night,1
+000014,phone,product,complaint,2025-04-10 15:35:00,2025-04-11 16:23:00,2025-04-11 18:21:00,Hyderabad,electronics,2411,8,24,32,evening,0
+000015,phone,product,request,2025-04-20 04:12:00,2025-04-24 01:15:00,2025-04-24 03:05:00,Hyderabad,electronics,7092,15,10,7,night,0
+000016,phone,delivery,follow up,2025-03-13 06:45:00,2025-03-15 07:05:00,2025-03-15 09:13:00,,clothing,2343,8,26,20,night,1
+000017,email,refund,complaint,2025-01-18 19:02:00,2025-01-19 00:02:00,2025-01-19 00:54:00,Hyderabad,electronics,3367,8,30,5,night,1
+000018,phone,product,request,2025-04-27 15:09:00,2025-04-29 16:42:00,2025-04-29 19:05:00,Delhi,home,7189,,1,45,evening,0
+000019,phone,delivery,request,2025-03-04 13:17:00,2025-03-06 11:27:00,2025-03-06 14:26:00,Mumbai,electronics,2022,,23,45,morning,0
+000020,phone,product,complaint,2025-03-11 11:50:00,2025-03-15 02:15:00,2025-03-15 03:39:00,,clothing,7748,,20,16,night,1
+000021,email,product,follow up,2025-02-21 11:59:00,2025-02-24 11:11:00,2025-02-24 11:43:00,Delhi,electronics,447,8,15,18,morning,0
+000022,chat,delivery,complaint,2025-01-26 08:29:00,2025-01-27 03:45:00,2025-01-27 05:18:00,Hyderabad,electronics,2199,8,2,19,night,0
+000023,phone,product,follow up,2025-05-09 17:12:00,2025-05-10 08:23:00,2025-05-10 09:11:00,Delhi,electronics,4769,,4,53,morning,1
+000024,chat,product,complaint,2025-04-19 13:13:00,2025-04-22 01:38:00,2025-04-22 03:08:00,Hyderabad,electronics,4793,,30,29,night,1
+000025,phone,delivery,complaint,2025-03-31 10:13:00,2025-03-31 15:06:00,2025-03-31 17:36:00,Mumbai,home,7287,,33,45,morning,1
+000026,phone,refund,complaint,2025-02-25 21:22:00,2025-02-27 05:22:00,2025-02-27 05:50:00,,home,-12,8,17,27,night,1
+000027,phone,refund,request,2025-04-25 06:32:00,2025-04-25 20:29:00,2025-04-25 23:28:00,,clothing,5455,8,37,42,evening,0
+000028,email,delivery,follow up,2025-03-17 18:05:00,2025-03-17 20:18:00,2025-03-17 21:12:00,,clothing,5311,,37,32,evening,1
+000029,phone,delivery,request,2025-03-03 14:02:00,2025-03-07 09:55:00,2025-03-07 13:29:00,Hyderabad,home,2606,8,26,17,morning,1
+000030,chat,refund,request,2025-03-04 13:31:00,2025-03-04 22:39:00,2025-03-05 01:35:00,Hyderabad,electronics,6464,8,23,52,evening,1
+000031,email,refund,request,2025-02-01 13:27:00,2025-02-01 14:32:00,2025-02-01 15:38:00,Mumbai,home,5178,,38,42,morning,0
+000032,email,product,follow up,2025-01-13 19:07:00,2025-01-17 16:25:00,2025-01-17 18:40:00,Delhi,electronics,290,,24,46,evening,1
+000033,chat,product,follow up,2025-03-19 00:36:00,2025-03-19 19:34:00,2025-03-19 20:01:00,Hyderabad,home,6673,15,37,56,evening,1
+000034,phone,refund,complaint,2025-05-04 07:37:00,2025-05-07 17:18:00,2025-05-07 17:42:00,,clothing,2941,,39,15,evening,1
+000035,chat,delivery,request,2025-01-09 20:43:00,2025-01-10 00:00:00,2025-01-10 03:49:00,,electronics,3859,8,8,6,night,0
+000036,phone,refund,follow up,2025-04-30 04:58:00,2025-04-30 20:27:00,2025-04-30 23:39:00,Mumbai,clothing,3940,15,26,35,evening,0
+000037,chat,product,complaint,2025-04-25 22:46:00,2025-04-26 09:58:00,2025-04-26 10:35:00,,electronics,6576,,29,20,morning,1
+000038,phone,product,complaint,2025-02-08 10:31:00,2025-02-11 09:11:00,2025-02-11 10:19:00,Mumbai,electronics,2216,8,32,26,morning,1
+000039,chat,product,request,2025-03-29 17:32:00,2025-04-01 07:36:00,2025-04-01 08:24:00,Hyderabad,electronics,unknown,,14,14,night,1
+000040,chat,delivery,complaint,2025-01-23 22:45:00,2025-01-25 22:23:00,2025-01-25 23:58:00,Hyderabad,clothing,409,15,34,24,evening,1
+000041,email,delivery,request,2025-04-16 06:57:00,2025-04-17 07:14:00,2025-04-17 08:24:00,,electronics,2853,,20,24,night,1
+000042,chat,product,follow up,2025-04-08 07:04:00,2025-04-08 16:06:00,2025-04-08 17:25:00,Delhi,clothing,798,,16,21,evening,1
+000043,email,delivery,follow up,2025-02-19 05:45:00,2025-02-21 14:44:00,2025-02-21 16:51:00,,electronics,4705,,7,44,morning,1
+000044,chat,delivery,complaint,2025-01-10 10:24:00,2025-01-11 09:35:00,2025-01-11 10:21:00,Delhi,electronics,7156,,13,35,morning,1
+000045,email,product,complaint,2025-05-15 19:39:00,2025-05-18 06:44:00,2025-05-18 10:15:00,,home,3771,,39,28,night,1
+000046,chat,delivery,complaint,2025-03-03 21:37:00,2025-03-06 18:24:00,2025-03-06 21:18:00,,clothing,7305,15,28,7,evening,1
+000047,email,product,complaint,2025-05-05 01:04:00,2025-05-08 14:02:00,2025-05-08 17:04:00,,electronics,7819,,29,34,morning,1
+000048,chat,delivery,follow up,2025-04-05 03:43:00,2025-04-07 05:11:00,2025-04-07 05:52:00,Hyderabad,home,525,,35,11,night,0
+000049,email,product,complaint,2025-04-19 02:36:00,2025-04-19 03:14:00,2025-04-19 06:04:00,Hyderabad,electronics,4179,,11,19,night,1
+000050,chat,refund,request,2025-04-16 12:59:00,2025-04-17 17:10:00,2025-04-17 20:30:00,,home,4273,,26,25,evening,1
+000051,chat,refund,follow up,2025-01-28 00:47:00,2025-01-31 14:08:00,2025-01-31 14:50:00,,electronics,3142,,15,9,morning,1
+000052,chat,refund,request,2025-02-20 13:01:00,2025-02-22 18:25:00,2025-02-22 21:25:00,,electronics,unknown,,34,23,evening,0
+000053,email,delivery,complaint,2025-03-06 19:44:00,2025-03-09 09:42:00,2025-03-09 11:08:00,Delhi,home,3219,8,17,16,morning,1
+000054,chat,product,complaint,2025-03-11 03:18:00,2025-03-13 01:10:00,2025-03-13 04:19:00,,electronics,536,8,34,51,night,0
+000055,phone,refund,complaint,2025-01-07 02:00:00,2025-01-07 18:24:00,2025-01-07 20:19:00,Delhi,home,4428,8,30,51,evening,0
+000056,email,refund,complaint,2025-03-17 21:53:00,2025-03-21 15:34:00,2025-03-21 18:46:00,Delhi,clothing,1695,8,31,1,morning,0
+000057,email,product,request,2025-01-22 10:17:00,2025-01-25 15:36:00,2025-01-25 16:12:00,Mumbai,electronics,2903,,37,36,morning,0
+000058,phone,product,complaint,2025-04-14 05:55:00,2025-04-18 09:26:00,2025-04-18 10:59:00,Delhi,home,4064,15,31,38,morning,1
+000059,email,delivery,follow up,2025-04-05 20:49:00,2025-04-09 10:23:00,2025-04-09 11:29:00,Delhi,home,5810,,13,23,morning,1
+000060,chat,delivery,complaint,2025-05-09 03:05:00,2025-05-10 08:18:00,2025-05-10 09:18:00,,clothing,2297,8,21,28,morning,1
+000061,phone,delivery,complaint,2025-04-14 10:32:00,2025-04-15 12:05:00,2025-04-15 13:19:00,,clothing,3107,,19,47,morning,0
+000062,chat,refund,follow up,2025-02-20 22:08:00,2025-02-21 23:06:00,2025-02-22 00:38:00,Hyderabad,home,636,8,3,23,evening,1
+000063,email,refund,request,2025-05-15 09:01:00,2025-05-19 04:54:00,2025-05-19 05:25:00,Hyderabad,clothing,3134,,24,4,night,1
+000064,phone,product,follow up,2025-02-27 01:30:00,2025-03-01 09:16:00,2025-03-01 12:05:00,,home,4683,,18,22,morning,1
+000065,email,delivery,follow up,2025-02-15 06:05:00,2025-02-17 03:37:00,2025-02-17 05:49:00,,home,"₹1,450",,16,15,night,1
+000066,chat,product,complaint,2025-05-06 18:27:00,2025-05-10 19:16:00,2025-05-10 22:35:00,Mumbai,home,2416,8,5,23,evening,0
+000067,phone,product,follow up,2025-02-21 10:51:00,2025-02-23 23:15:00,2025-02-24 02:04:00,Hyderabad,home,580,,20,14,evening,0
+000068,chat,refund,follow up,2025-01-11 14:28:00,2025-01-15 09:25:00,2025-01-15 10:01:00,,electronics,4660,,23,9,morning,1
+000069,chat,refund,follow up,2025-03-07 05:11:00,2025-03-11 07:39:00,2025-03-11 07:56:00,Mumbai,electronics,5277,,5,59,night,1
+000070,email,product,request,2025-04-21 12:15:00,2025-04-21 20:20:00,2025-04-21 22:02:00,,clothing,772,8,25,8,evening,1
+000071,email,refund,request,2025-01-27 07:34:00,2025-01-28 19:49:00,2025-01-28 21:44:00,Mumbai,electronics,4089,15,7,42,evening,1
+000072,phone,delivery,request,2025-03-06 07:08:00,2025-03-09 08:35:00,2025-03-09 09:33:00,Mumbai,clothing,851,8,6,43,morning,1
+000073,email,product,follow up,2025-01-19 01:04:00,2025-01-22 10:24:00,2025-01-22 13:31:00,,electronics,3678,,16,37,morning,0
+000074,chat,product,follow up,2025-04-06 08:15:00,2025-04-06 23:14:00,2025-04-07 01:33:00,Delhi,home,5162,,16,54,evening,0
+000075,phone,product,complaint,2025-03-08 01:40:00,2025-03-09 09:37:00,2025-03-09 12:36:00,Delhi,home,5782,15,36,1,morning,1
+000076,email,refund,complaint,2025-02-15 20:39:00,2025-02-18 03:32:00,2025-02-18 03:59:00,,electronics,5738,,3,18,night,1
+000077,chat,refund,request,2025-02-01 12:21:00,2025-02-04 20:18:00,2025-02-04 23:33:00,Hyderabad,home,6090,,14,11,evening,0
+000078,chat,refund,request,2025-03-20 09:39:00,2025-03-20 21:05:00,2025-03-20 21:55:00,Delhi,electronics,"₹1,450",,29,35,evening,1
+000079,email,refund,follow up,2025-04-04 00:42:00,2025-04-06 12:50:00,2025-04-06 14:38:00,Delhi,clothing,6785,,10,38,morning,1
+000080,phone,refund,complaint,2025-05-11 14:21:00,2025-05-12 20:06:00,2025-05-12 21:52:00,Delhi,clothing,2862,,39,53,evening,1
+000081,phone,product,request,2025-03-02 17:10:00,2025-03-03 14:55:00,2025-03-03 18:12:00,Hyderabad,clothing,3060,15,29,23,morning,0
+000082,email,refund,request,2025-01-23 07:37:00,2025-01-25 11:14:00,2025-01-25 12:21:00,Delhi,electronics,6321,8,37,14,morning,1
+000083,phone,product,request,2025-04-26 15:35:00,2025-04-28 09:05:00,2025-04-28 10:03:00,Hyderabad,home,2683,,38,55,morning,1
+000084,phone,delivery,follow up,2025-03-29 11:12:00,2025-04-01 02:49:00,2025-04-01 04:11:00,Delhi,electronics,691,,5,40,night,1
+000085,phone,delivery,complaint,2025-04-08 06:13:00,2025-04-09 14:05:00,2025-04-09 15:32:00,,electronics,5743,8,18,46,morning,1
+000086,email,refund,complaint,2025-01-14 12:05:00,2025-01-17 22:26:00,2025-01-17 23:10:00,Hyderabad,electronics,5330,,30,27,evening,1
+000087,phone,refund,follow up,2025-02-13 09:13:00,2025-02-13 17:10:00,2025-02-13 17:53:00,Delhi,electronics,4696,15,1,27,evening,0
+000088,phone,delivery,request,2025-04-17 15:28:00,2025-04-21 05:40:00,2025-04-21 06:36:00,,electronics,1231,,18,23,night,1
+000089,chat,refund,follow up,2025-04-26 14:11:00,2025-04-26 17:19:00,2025-04-26 19:11:00,,clothing,5091,,27,45,evening,1
+000090,phone,product,follow up,2025-03-02 10:43:00,2025-03-05 12:21:00,2025-03-05 13:44:00,,clothing,1667,15,31,13,morning,1
+000091,chat,refund,request,2025-04-22 18:32:00,2025-04-24 05:17:00,2025-04-24 06:51:00,Delhi,clothing,unknown,,17,58,night,1
+000092,chat,refund,complaint,2025-04-27 21:38:00,2025-04-29 12:04:00,2025-04-29 14:56:00,Hyderabad,electronics,4112,,34,11,morning,1
+000093,chat,product,complaint,2025-02-23 19:35:00,2025-02-23 21:39:00,2025-02-23 22:37:00,,clothing,6204,,27,28,evening,1
+000094,chat,delivery,request,2025-05-05 17:37:00,2025-05-08 15:52:00,2025-05-08 19:30:00,Delhi,clothing,7814,,2,19,morning,1
+000095,email,refund,request,2025-02-10 01:05:00,2025-02-10 17:46:00,2025-02-10 20:46:00,Mumbai,home,1601,,11,38,evening,0
+000096,chat,product,request,2025-02-03 06:31:00,2025-02-06 00:29:00,2025-02-06 01:11:00,Hyderabad,home,1006,,37,41,night,1
+000097,chat,refund,complaint,2025-04-05 18:59:00,2025-04-08 19:32:00,2025-04-08 20:48:00,Hyderabad,home,4490,,1,55,evening,1
+000098,phone,product,follow up,2025-03-30 10:32:00,2025-04-02 23:04:00,2025-04-02 23:48:00,,clothing,7620,8,5,47,evening,1
+000099,phone,product,request,2025-01-20 09:50:00,2025-01-23 08:41:00,2025-01-23 09:47:00,Mumbai,clothing,1349,,14,15,morning,0
+000100,phone,product,request,2025-04-26 15:47:00,2025-04-27 22:02:00,2025-04-27 23:30:00,Delhi,electronics,3950,,39,13,evening,1
+000101,phone,product,request,2025-01-28 18:21:00,2025-01-31 20:15:00,,Delhi,clothing,3317,15,28,53,evening,1
+000102,phone,refund,follow up,2025-04-22 18:59:00,2025-04-26 05:36:00,2025-04-26 05:40:00,Mumbai,home,2612,,6,29,night,1
+000103,phone,product,complaint,2025-01-02 00:32:00,2025-01-03 08:21:00,2025-01-03 10:06:00,Delhi,clothing,5345,8,16,6,morning,0
+000104,phone,refund,request,2025-04-21 16:08:00,2025-04-22 04:41:00,2025-04-22 07:29:00,,home,-12,8,37,49,night,0
+000105,phone,delivery,request,2025-04-20 07:04:00,2025-04-24 00:05:00,2025-04-24 01:18:00,Delhi,electronics,3995,,9,39,night,1
+000106,chat,refund,follow up,2025-04-19 09:12:00,2025-04-20 00:08:00,2025-04-20 03:34:00,Delhi,electronics,6778,8,23,2,night,0
+000107,phone,delivery,complaint,2025-04-03 08:10:00,2025-04-05 19:37:00,2025-04-05 21:06:00,Hyderabad,home,3098,,19,47,evening,1
+000108,phone,product,follow up,2025-03-07 11:53:00,2025-03-08 11:38:00,2025-03-08 15:14:00,Mumbai,home,266,8,30,36,morning,0
+000109,phone,delivery,request,2025-04-08 22:33:00,2025-04-09 11:17:00,2025-04-09 12:14:00,Mumbai,home,7091,8,30,37,morning,1
+000110,phone,refund,request,2025-02-08 11:44:00,2025-02-11 17:24:00,2025-02-11 19:33:00,Hyderabad,clothing,2268,15,33,52,evening,0
+000111,phone,refund,complaint,2025-04-19 10:25:00,2025-04-20 00:55:00,2025-04-20 03:58:00,Delhi,home,6205,15,5,30,night,0
+000112,chat,product,complaint,2025-03-19 04:09:00,2025-03-21 23:13:00,2025-03-21 23:28:00,Mumbai,electronics,6125,,18,28,evening,1
+000113,chat,delivery,complaint,2025-03-05 17:43:00,2025-03-08 15:04:00,2025-03-08 18:47:00,,home,4257,,27,37,morning,0
+000114,email,delivery,follow up,2025-03-12 05:21:00,2025-03-12 11:31:00,2025-03-12 12:59:00,Delhi,clothing,793,,17,12,morning,1
+000115,chat,delivery,complaint,2025-03-20 23:48:00,2025-03-21 17:13:00,2025-03-21 19:13:00,Hyderabad,clothing,7605,,27,9,evening,0
+000116,chat,refund,follow up,2025-01-06 04:12:00,2025-01-09 11:40:00,2025-01-09 14:11:00,,home,5478,8,25,50,morning,1
+000117,email,delivery,request,2025-01-20 09:59:00,2025-01-22 12:47:00,2025-01-22 15:21:00,Mumbai,electronics,unknown,15,15,13,morning,0
+000118,phone,delivery,follow up,2025-02-04 02:16:00,2025-02-04 14:32:00,2025-02-04 14:38:00,,home,6845,,4,30,morning,1
+000119,email,product,complaint,2025-01-16 21:46:00,2025-01-21 00:56:00,2025-01-21 04:24:00,Hyderabad,electronics,6325,15,38,16,night,0
+000120,email,delivery,follow up,2025-03-03 01:22:00,2025-03-04 03:59:00,2025-03-04 06:29:00,Hyderabad,electronics,6106,15,33,14,night,0
+000121,chat,product,complaint,2025-04-03 20:00:00,2025-04-03 20:34:00,2025-04-04 00:33:00,Hyderabad,clothing,1426,15,35,36,evening,0
+000122,email,product,complaint,2025-04-01 21:25:00,2025-04-05 17:50:00,2025-04-05 19:43:00,,electronics,5099,,12,48,evening,0
+000123,phone,refund,request,2025-03-07 10:19:00,2025-03-07 12:08:00,2025-03-07 14:35:00,Hyderabad,clothing,2357,,13,27,morning,1
+000124,email,delivery,request,2025-04-29 18:16:00,2025-05-02 01:40:00,2025-05-02 03:26:00,,home,720,,13,9,night,0
+000125,chat,delivery,request,2025-03-20 12:07:00,2025-03-24 15:25:00,2025-03-24 18:58:00,Hyderabad,home,2770,,2,15,morning,0
+000126,phone,refund,complaint,2025-01-11 23:59:00,2025-01-14 09:50:00,2025-01-14 13:09:00,Hyderabad,electronics,921,,7,10,morning,0
+000127,phone,refund,complaint,2025-04-17 05:59:00,2025-04-19 16:30:00,2025-04-19 20:08:00,Delhi,clothing,935,,13,53,evening,0
+000128,email,product,request,2025-03-21 19:20:00,2025-03-23 10:15:00,2025-03-23 12:16:00,Delhi,electronics,5843,,39,19,morning,1
+000129,chat,delivery,request,2025-03-30 03:43:00,2025-03-30 16:33:00,2025-03-30 19:43:00,Hyderabad,home,4064,,8,23,evening,0
+000130,phone,refund,follow up,2025-03-20 12:34:00,2025-03-22 21:54:00,2025-03-22 23:20:00,Mumbai,electronics,-12,15,20,5,evening,1
+000131,chat,refund,follow up,2025-03-18 21:15:00,2025-03-22 14:59:00,2025-03-22 16:50:00,Hyderabad,electronics,1618,15,22,27,morning,0
+000132,email,refund,complaint,2025-01-13 13:53:00,2025-01-13 23:08:00,2025-01-14 02:10:00,Delhi,home,6190,15,15,54,evening,0
+000133,chat,refund,complaint,2025-03-19 16:01:00,2025-03-23 08:04:00,2025-03-23 08:24:00,Mumbai,clothing,5110,,36,25,morning,1
+000134,phone,refund,request,2025-04-21 09:42:00,2025-04-23 03:18:00,2025-04-23 06:08:00,Mumbai,electronics,4726,8,4,39,night,1
+000135,phone,product,request,2025-02-12 05:10:00,2025-02-14 10:51:00,2025-02-14 10:55:00,,home,1601,8,34,11,morning,1
+000136,phone,product,follow up,2025-03-25 17:27:00,2025-03-26 10:07:00,2025-03-26 12:26:00,Mumbai,home,1076,,30,9,morning,1
+000137,email,delivery,follow up,2025-01-05 06:43:00,2025-01-07 20:57:00,2025-01-07 22:52:00,Hyderabad,home,1075,15,12,44,evening,1
+000138,email,delivery,complaint,2025-02-18 06:19:00,2025-02-19 00:41:00,2025-02-19 02:34:00,,clothing,297,,30,4,night,1
+000139,email,product,follow up,2025-03-02 15:43:00,2025-03-03 19:09:00,2025-03-03 21:08:00,Hyderabad,home,7755,15,17,27,evening,1
+000140,chat,product,follow up,2025-05-17 11:47:00,2025-05-20 11:59:00,2025-05-20 13:57:00,Hyderabad,clothing,3005,,38,19,morning,1
+000141,email,refund,request,2025-01-30 19:16:00,2025-01-31 00:28:00,2025-01-31 02:06:00,Mumbai,electronics,5300,8,2,1,night,0
+000142,chat,product,request,2025-02-08 09:49:00,2025-02-10 06:37:00,2025-02-10 08:25:00,,home,7859,,2,32,night,1
+000143,chat,refund,complaint,2025-02-26 17:45:00,2025-03-01 05:16:00,2025-03-01 07:32:00,Delhi,home,"₹1,450",15,22,57,night,0
+000144,phone,refund,complaint,2025-05-18 20:53:00,2025-05-19 10:13:00,2025-05-19 13:16:00,,clothing,2632,8,37,5,morning,1
+000145,chat,delivery,request,2025-04-29 12:40:00,2025-04-30 18:15:00,2025-04-30 20:27:00,,home,3970,,3,49,evening,1
+000146,chat,product,complaint,2025-01-05 19:38:00,2025-01-07 06:05:00,2025-01-07 08:39:00,Hyderabad,home,3758,,31,32,night,1
+000147,phone,refund,follow up,2025-02-02 11:47:00,2025-02-05 06:12:00,2025-02-05 09:32:00,Mumbai,home,363,,37,43,night,0
+000148,chat,refund,follow up,2025-04-25 02:54:00,2025-04-29 04:34:00,2025-04-29 08:31:00,Hyderabad,home,6169,,19,6,night,0
+000149,email,refund,complaint,2025-01-09 02:20:00,2025-01-12 13:59:00,2025-01-12 14:25:00,Mumbai,electronics,4637,,34,52,morning,1
+000150,chat,delivery,complaint,2025-04-29 20:14:00,2025-04-30 15:20:00,2025-04-30 18:11:00,Delhi,home,3034,15,30,1,morning,1
+000151,chat,product,request,2025-02-09 01:56:00,2025-02-09 03:54:00,2025-02-09 04:48:00,Mumbai,clothing,4510,15,9,54,night,1
+000152,phone,refund,request,2025-05-08 10:50:00,2025-05-08 16:10:00,2025-05-08 16:58:00,,electronics,5910,,34,39,evening,1
+000153,phone,refund,complaint,2025-02-10 18:38:00,2025-02-13 06:16:00,2025-02-13 09:26:00,Delhi,clothing,218,15,28,20,night,0
+000154,phone,refund,complaint,2025-03-02 07:43:00,2025-03-02 23:29:00,2025-03-02 23:46:00,Hyderabad,clothing,5203,8,1,1,evening,1
+000155,phone,refund,request,2025-04-02 22:23:00,2025-04-03 21:38:00,2025-04-04 01:01:00,,clothing,6903,,23,37,evening,0
+000156,email,refund,complaint,2025-01-18 12:56:00,2025-01-22 01:41:00,2025-01-22 04:46:00,,electronics,-12,8,26,6,night,0
+000157,email,delivery,follow up,2025-03-19 08:46:00,2025-03-23 00:10:00,2025-03-23 04:08:00,Hyderabad,home,4997,,32,36,night,1
+000158,chat,delivery,follow up,2025-03-12 03:23:00,2025-03-15 15:18:00,2025-03-15 17:58:00,Mumbai,home,815,15,31,46,morning,1
+000159,chat,delivery,request,2025-04-19 20:59:00,2025-04-20 22:28:00,2025-04-21 01:57:00,Hyderabad,electronics,5983,,19,16,evening,0
+000160,chat,product,complaint,2025-05-19 08:21:00,2025-05-21 22:22:00,2025-05-21 22:51:00,Delhi,home,6030,,12,15,evening,1
+000161,chat,delivery,complaint,2025-04-03 06:22:00,2025-04-05 19:30:00,2025-04-05 23:03:00,,home,4001,,8,14,evening,0
+000162,chat,refund,follow up,2025-02-26 19:57:00,2025-02-27 14:36:00,2025-02-27 15:15:00,Hyderabad,home,4703,8,4,14,morning,1
+000163,chat,delivery,complaint,2025-02-26 10:37:00,2025-02-28 18:02:00,2025-02-28 19:18:00,Delhi,home,4985,15,25,7,evening,1
+000164,email,refund,complaint,2025-02-28 01:11:00,2025-03-02 05:47:00,2025-03-02 06:18:00,Hyderabad,home,1056,,38,15,night,1
+000165,chat,product,complaint,2025-04-24 01:24:00,2025-04-25 17:07:00,2025-04-25 18:43:00,Mumbai,clothing,2134,,4,39,evening,1
+000166,chat,refund,complaint,2025-02-14 14:43:00,2025-02-17 17:55:00,2025-02-17 20:55:00,Hyderabad,clothing,6359,15,28,18,evening,0
+000167,chat,refund,complaint,2025-01-24 04:34:00,2025-01-27 00:22:00,2025-01-27 01:27:00,Mumbai,home,7792,8,23,47,night,1
+000168,phone,product,complaint,2025-02-16 10:18:00,2025-02-18 15:38:00,2025-02-18 18:55:00,Hyderabad,electronics,2233,,7,49,morning,1
+000169,phone,delivery,complaint,2025-01-04 03:42:00,2025-01-07 04:19:00,2025-01-07 06:44:00,Hyderabad,home,"₹1,450",,9,45,night,1
+000170,phone,refund,follow up,2025-01-15 17:48:00,2025-01-18 22:09:00,2025-01-19 00:40:00,Hyderabad,electronics,7330,15,12,32,evening,1
+000171,chat,product,complaint,2025-01-13 12:09:00,2025-01-15 20:54:00,2025-01-16 00:39:00,,electronics,1382,,27,19,evening,0
+000172,email,refund,request,2025-04-18 03:50:00,2025-04-19 06:43:00,2025-04-19 08:27:00,Hyderabad,clothing,2163,,12,55,night,1
+000173,email,product,follow up,2025-04-11 07:51:00,2025-04-14 11:43:00,2025-04-14 13:06:00,Delhi,clothing,541,,33,13,morning,1
+000174,email,product,follow up,2025-04-07 18:34:00,2025-04-10 18:22:00,2025-04-10 22:20:00,Delhi,home,1954,8,15,28,evening,0
+000175,phone,delivery,complaint,2025-03-06 03:35:00,2025-03-10 05:55:00,2025-03-10 08:09:00,Delhi,home,5125,15,5,27,night,0
+000176,email,delivery,request,2025-04-10 14:11:00,2025-04-11 05:18:00,2025-04-11 07:45:00,Hyderabad,electronics,2850,8,4,44,night,1
+000177,email,delivery,follow up,2025-01-23 09:34:00,2025-01-25 03:35:00,2025-01-25 04:46:00,,clothing,7868,8,16,33,night,1
+000178,chat,delivery,request,2025-05-06 02:04:00,2025-05-09 22:30:00,2025-05-09 23:22:00,Mumbai,home,7143,,16,48,evening,1
+000179,phone,refund,complaint,2025-03-11 14:08:00,2025-03-13 17:40:00,2025-03-13 18:21:00,Hyderabad,electronics,7176,,29,55,evening,1
+000180,chat,refund,complaint,2025-05-11 06:50:00,2025-05-15 05:06:00,2025-05-15 06:00:00,,electronics,5838,,19,24,night,1
+000181,email,refund,request,2025-01-22 03:42:00,2025-01-22 05:06:00,2025-01-22 05:53:00,Hyderabad,home,5646,,7,52,night,1
+000182,email,product,complaint,2025-03-11 01:46:00,2025-03-11 05:26:00,2025-03-11 08:25:00,Delhi,home,-12,8,9,11,night,0
+000183,chat,refund,follow up,2025-04-07 17:04:00,2025-04-11 00:42:00,2025-04-11 00:56:00,Mumbai,home,7925,15,23,55,night,0
+000184,chat,delivery,complaint,2025-03-10 20:05:00,2025-03-12 08:02:00,2025-03-12 10:33:00,Delhi,home,853,15,14,11,morning,0
+000185,chat,product,complaint,2025-03-03 23:11:00,2025-03-06 03:17:00,2025-03-06 07:04:00,,clothing,5810,15,27,51,night,0
+000186,phone,product,request,2025-01-24 02:02:00,2025-01-25 20:55:00,2025-01-25 23:58:00,Delhi,home,1208,,36,24,evening,0
+000187,chat,refund,request,2025-02-22 22:04:00,2025-02-24 14:57:00,2025-02-24 16:34:00,Delhi,clothing,2780,15,14,57,morning,1
+000188,phone,refund,follow up,2025-02-03 03:53:00,2025-02-07 01:50:00,2025-02-07 02:05:00,,home,2119,,22,8,night,1
+000189,email,product,request,2025-02-11 21:02:00,2025-02-12 06:35:00,2025-02-12 09:55:00,Hyderabad,electronics,4849,8,33,28,night,0
+000190,email,refund,request,2025-04-05 23:00:00,2025-04-09 04:15:00,2025-04-09 04:16:00,Hyderabad,electronics,6318,15,9,54,night,1
+000191,chat,refund,complaint,2025-03-29 12:56:00,2025-04-02 05:55:00,2025-04-02 08:38:00,Mumbai,clothing,730,15,20,3,night,0
+000192,chat,product,complaint,2025-03-26 07:59:00,2025-03-29 01:46:00,2025-03-29 04:27:00,Delhi,clothing,4853,8,12,16,night,0
+000193,email,product,follow up,2025-02-20 06:02:00,2025-02-21 21:38:00,2025-02-21 22:24:00,Delhi,home,1851,,25,5,evening,1
+000194,chat,product,request,2025-05-14 06:58:00,2025-05-14 23:06:00,2025-05-15 02:03:00,,home,708,,29,19,evening,0
+000195,email,product,request,2025-01-13 04:09:00,2025-01-16 00:27:00,2025-01-16 01:09:00,Delhi,clothing,"₹1,450",8,6,24,night,1
+000196,chat,refund,complaint,2025-02-17 13:58:00,2025-02-19 12:56:00,2025-02-19 13:50:00,Mumbai,home,4692,,8,37,morning,1
+000197,phone,refund,request,2025-01-17 09:21:00,2025-01-18 00:25:00,2025-01-18 03:40:00,Delhi,clothing,1694,,1,16,night,0
+000198,phone,refund,request,2025-02-17 01:48:00,2025-02-18 13:52:00,2025-02-18 17:47:00,,clothing,3179,,1,10,morning,0
+000199,phone,refund,follow up,2025-05-14 14:19:00,2025-05-18 14:28:00,2025-05-18 15:32:00,Mumbai,home,7632,,2,11,morning,1
+000200,chat,product,follow up,2025-02-20 20:52:00,2025-02-21 23:31:00,2025-02-22 03:12:00,Hyderabad,clothing,2839,,28,56,evening,1
+000201,chat,refund,follow up,2025-05-07 04:36:00,2025-05-07 22:34:00,2025-05-08 02:13:00,,clothing,7965,15,36,57,evening,0
+000202,chat,delivery,follow up,2025-03-10 18:13:00,2025-03-13 14:28:00,,Hyderabad,electronics,6690,,16,14,morning,0
+000203,phone,product,complaint,2025-04-08 04:21:00,2025-04-09 00:26:00,2025-04-09 01:00:00,,home,3030,15,35,12,night,1
+000204,email,product,follow up,2025-03-05 12:43:00,2025-03-09 08:43:00,2025-03-09 09:55:00,Delhi,clothing,4656,,29,4,morning,1
+000205,chat,refund,complaint,2025-02-06 22:13:00,2025-02-10 12:08:00,2025-02-10 14:50:00,Delhi,electronics,5702,,32,57,morning,0
+000206,email,delivery,follow up,2025-04-17 03:25:00,2025-04-21 05:46:00,2025-04-21 09:45:00,Delhi,home,3770,,29,42,night,0
+000207,chat,delivery,follow up,2025-05-15 14:35:00,2025-05-19 09:51:00,2025-05-19 13:06:00,Delhi,electronics,3321,,8,45,morning,1
+000208,chat,product,follow up,2025-02-06 14:24:00,2025-02-07 14:54:00,2025-02-07 16:35:00,,electronics,unknown,,21,18,morning,1
+000209,chat,delivery,complaint,2025-04-19 03:50:00,2025-04-20 01:10:00,2025-04-20 02:07:00,,clothing,1202,15,21,38,night,1
+000210,phone,refund,complaint,2025-02-06 06:28:00,2025-02-07 16:50:00,2025-02-07 20:40:00,Hyderabad,electronics,296,,26,4,evening,0
+000211,phone,product,request,2025-04-10 13:38:00,2025-04-12 12:42:00,2025-04-12 13:49:00,,electronics,2761,15,32,40,morning,1
+000212,chat,product,complaint,2025-04-20 14:01:00,2025-04-24 06:02:00,2025-04-24 07:24:00,Delhi,home,6386,8,5,35,night,1
+000213,email,delivery,complaint,2025-03-04 09:52:00,2025-03-07 11:15:00,2025-03-07 15:06:00,Delhi,electronics,1943,8,27,20,morning,1
+000214,phone,refund,complaint,2025-04-13 08:23:00,2025-04-16 00:53:00,2025-04-16 03:08:00,Hyderabad,home,1520,,33,42,night,1
+000215,chat,delivery,request,2025-02-07 19:28:00,2025-02-11 11:19:00,2025-02-11 12:23:00,Hyderabad,home,2691,,5,39,morning,1
+000216,email,product,complaint,2025-01-12 00:10:00,2025-01-14 16:48:00,2025-01-14 16:50:00,Delhi,home,4831,,17,26,evening,0
+000217,email,product,request,2025-01-14 09:18:00,2025-01-15 23:18:00,2025-01-16 01:01:00,Hyderabad,clothing,1798,,35,12,evening,0
+000218,chat,delivery,request,2025-03-04 02:04:00,2025-03-05 19:27:00,2025-03-05 23:23:00,Hyderabad,electronics,1841,8,1,2,evening,0
+000219,phone,refund,complaint,2025-05-06 08:40:00,2025-05-08 12:26:00,2025-05-08 14:10:00,,clothing,987,15,7,56,morning,1
+000220,phone,delivery,request,2025-01-18 17:15:00,2025-01-19 02:16:00,2025-01-19 05:04:00,Hyderabad,clothing,2724,,32,17,night,0
+000221,chat,product,complaint,2025-03-05 07:15:00,2025-03-08 09:27:00,2025-03-08 10:28:00,Delhi,home,-12,8,7,18,morning,1
+000222,email,product,follow up,2025-04-08 18:46:00,2025-04-11 12:06:00,2025-04-11 15:12:00,Mumbai,clothing,6666,,28,41,morning,1
+000223,phone,refund,request,2025-01-29 02:32:00,2025-02-01 03:41:00,2025-02-01 06:47:00,Mumbai,clothing,7255,8,36,16,night,0
+000224,email,refund,request,2025-04-11 05:23:00,2025-04-13 10:51:00,2025-04-13 13:17:00,,clothing,3027,,20,23,morning,1
+000225,email,delivery,complaint,2025-02-12 11:51:00,2025-02-15 18:10:00,2025-02-15 21:15:00,Mumbai,home,773,8,19,42,evening,0
+000226,phone,refund,complaint,2025-04-23 07:32:00,2025-04-27 06:31:00,2025-04-27 08:50:00,,home,790,,17,36,night,0
+000227,chat,product,follow up,2025-03-22 10:43:00,2025-03-24 19:46:00,2025-03-24 21:17:00,,electronics,2665,,15,39,evening,1
+000228,phone,refund,complaint,2025-03-17 23:01:00,2025-03-19 19:32:00,2025-03-19 22:29:00,Hyderabad,clothing,3761,,15,1,evening,0
+000229,email,delivery,request,2025-01-25 13:14:00,2025-01-25 23:50:00,2025-01-26 03:10:00,,clothing,4274,,22,27,evening,0
+000230,chat,product,follow up,2025-03-06 08:01:00,2025-03-09 13:55:00,2025-03-09 17:17:00,Hyderabad,home,2502,15,35,29,morning,1
+000231,phone,product,request,2025-04-29 23:22:00,2025-05-03 17:46:00,2025-05-03 18:37:00,,electronics,2900,15,39,38,evening,1
+000232,phone,product,follow up,2025-01-03 17:04:00,2025-01-06 15:03:00,2025-01-06 17:45:00,Mumbai,clothing,2341,,34,9,morning,0
+000233,chat,refund,request,2025-04-16 08:23:00,2025-04-19 22:57:00,2025-04-19 22:59:00,Hyderabad,clothing,4189,,5,10,evening,0
+000234,phone,product,follow up,2025-03-10 10:32:00,2025-03-14 00:40:00,2025-03-14 02:57:00,Hyderabad,electronics,-12,,12,45,night,1
+000235,phone,delivery,follow up,2025-04-10 22:12:00,2025-04-14 06:02:00,2025-04-14 08:19:00,,home,443,8,30,40,night,1
+000236,phone,refund,follow up,2025-04-03 02:59:00,2025-04-05 05:21:00,2025-04-05 06:48:00,Mumbai,clothing,3881,,22,48,night,1
+000237,chat,delivery,follow up,2025-03-02 00:18:00,2025-03-02 10:26:00,2025-03-02 14:24:00,,electronics,5223,8,14,16,morning,0
+000238,email,delivery,follow up,2025-02-12 20:53:00,2025-02-12 21:22:00,2025-02-13 00:54:00,Mumbai,clothing,5413,15,13,59,evening,0
+000239,chat,delivery,follow up,2025-03-29 03:01:00,2025-03-29 23:35:00,2025-03-29 23:45:00,Hyderabad,home,4551,15,5,17,evening,0
+000240,phone,refund,request,2025-01-20 11:24:00,2025-01-22 06:35:00,2025-01-22 07:25:00,Delhi,home,4248,,13,39,night,1
+000241,chat,delivery,request,2025-03-23 02:59:00,2025-03-26 05:23:00,2025-03-26 06:13:00,Mumbai,home,5479,,17,10,night,1
+000242,email,delivery,follow up,2025-01-14 03:38:00,2025-01-16 01:18:00,2025-01-16 04:53:00,Hyderabad,clothing,3089,,17,55,night,1
+000243,phone,refund,complaint,2025-04-01 06:09:00,2025-04-01 08:37:00,2025-04-01 10:42:00,,clothing,4581,8,22,20,morning,1
+000244,phone,product,complaint,2025-03-29 07:49:00,2025-03-30 04:58:00,2025-03-30 07:53:00,,home,2623,,11,48,night,1
+000245,phone,refund,follow up,2025-01-12 17:28:00,2025-01-16 19:23:00,2025-01-16 22:37:00,Mumbai,electronics,3559,,9,20,evening,0
+000246,email,product,complaint,2025-04-16 04:57:00,2025-04-20 07:45:00,2025-04-20 10:49:00,Delhi,home,1080,8,35,47,night,1
+000247,phone,refund,complaint,2025-02-27 18:01:00,2025-03-01 07:50:00,2025-03-01 08:12:00,Delhi,clothing,"₹1,450",,16,27,night,1
+000248,chat,product,follow up,2025-04-20 06:57:00,2025-04-23 15:28:00,2025-04-23 16:02:00,Mumbai,electronics,1222,15,10,4,morning,1
+000249,email,delivery,request,2025-01-06 18:42:00,2025-01-09 18:40:00,2025-01-09 20:15:00,Delhi,home,1888,,25,12,evening,0
+000250,chat,refund,follow up,2025-01-25 22:11:00,2025-01-29 19:19:00,2025-01-29 20:40:00,Delhi,home,3413,,22,41,evening,1
+000251,chat,refund,follow up,2025-03-10 14:38:00,2025-03-14 07:24:00,2025-03-14 10:23:00,Delhi,home,4050,,23,12,night,0
+000252,phone,product,request,2025-01-27 03:25:00,2025-01-29 18:21:00,2025-01-29 18:59:00,Hyderabad,clothing,7541,,9,17,evening,1
+000253,phone,product,complaint,2025-02-15 19:32:00,2025-02-17 11:05:00,2025-02-17 12:34:00,Hyderabad,home,305,15,29,32,morning,1
+000254,phone,refund,complaint,2025-04-02 17:59:00,2025-04-05 08:42:00,2025-04-05 09:39:00,Delhi,electronics,7198,,8,15,morning,0
+000255,email,delivery,request,2025-01-21 01:44:00,2025-01-22 09:45:00,2025-01-22 10:31:00,Delhi,home,2693,15,33,8,morning,1
+000256,phone,delivery,follow up,2025-04-05 03:00:00,2025-04-06 13:55:00,2025-04-06 14:37:00,Mumbai,electronics,5820,15,17,37,morning,1
+000257,phone,refund,request,2025-01-15 08:40:00,2025-01-17 21:36:00,2025-01-17 22:23:00,Mumbai,clothing,5455,,16,41,evening,0
+000258,email,delivery,request,2025-01-25 07:57:00,2025-01-27 17:09:00,2025-01-27 19:24:00,Delhi,home,7769,,16,44,evening,1
+000259,chat,product,request,2025-03-23 14:48:00,2025-03-26 00:58:00,2025-03-26 02:37:00,,home,958,15,17,56,night,1
+000260,chat,product,follow up,2025-04-21 04:56:00,2025-04-22 19:30:00,2025-04-22 21:15:00,Mumbai,home,"₹1,450",,26,8,evening,0
+000261,email,product,request,2025-01-24 16:38:00,2025-01-26 09:38:00,2025-01-26 11:33:00,Mumbai,home,596,,20,26,morning,1
+000262,chat,refund,request,2025-02-11 15:58:00,2025-02-11 17:09:00,2025-02-11 20:07:00,,home,7030,,5,14,evening,0
+000263,email,refund,follow up,2025-05-09 11:44:00,2025-05-11 23:58:00,2025-05-12 03:24:00,Delhi,clothing,5252,8,23,54,evening,0
+000264,chat,delivery,follow up,2025-05-18 10:56:00,2025-05-20 20:34:00,2025-05-20 22:40:00,,home,3907,15,11,32,evening,1
+000265,email,refund,request,2025-03-22 16:52:00,2025-03-26 14:24:00,2025-03-26 16:58:00,,electronics,3242,15,5,6,morning,0
+000266,email,delivery,follow up,2025-03-04 02:07:00,2025-03-06 04:37:00,2025-03-06 07:34:00,,home,839,8,33,41,night,1
+000267,chat,refund,request,2025-02-18 04:13:00,2025-02-20 03:04:00,2025-02-20 05:50:00,Mumbai,home,6434,,13,3,night,0
+000268,phone,refund,complaint,2025-03-27 01:30:00,2025-03-27 08:25:00,2025-03-27 08:58:00,Hyderabad,home,5850,,24,17,morning,0
+000269,email,refund,follow up,2025-03-24 01:43:00,2025-03-24 21:31:00,2025-03-25 01:26:00,Mumbai,home,7504,,7,43,evening,0
+000270,phone,refund,complaint,2025-02-10 22:30:00,2025-02-12 08:24:00,2025-02-12 09:04:00,Mumbai,electronics,5870,8,14,30,morning,1
+000271,phone,product,request,2025-01-04 04:00:00,2025-01-05 17:49:00,2025-01-05 19:28:00,,home,7660,,16,45,evening,1
+000272,chat,refund,complaint,2025-01-22 00:59:00,2025-01-23 13:21:00,2025-01-23 15:57:00,Delhi,home,7105,8,6,34,morning,0
+000273,email,product,follow up,2025-05-14 03:11:00,2025-05-15 18:41:00,2025-05-15 20:18:00,Mumbai,electronics,unknown,,38,50,evening,1
+000274,phone,refund,request,2025-02-28 01:50:00,2025-03-03 06:45:00,2025-03-03 07:44:00,Mumbai,clothing,5659,8,13,34,night,1
+000275,email,refund,complaint,2025-03-08 23:40:00,2025-03-09 12:55:00,2025-03-09 16:36:00,Mumbai,home,2188,15,23,4,morning,1
+000276,email,delivery,request,2025-03-06 21:01:00,2025-03-08 06:21:00,2025-03-08 06:39:00,Hyderabad,electronics,6382,,23,5,night,1
+000277,email,product,request,2025-04-19 17:07:00,2025-04-20 09:32:00,2025-04-20 10:31:00,Hyderabad,home,4908,,17,46,morning,1
+000278,chat,refund,complaint,2025-01-10 00:31:00,2025-01-11 07:24:00,2025-01-11 11:22:00,Hyderabad,home,3578,,23,3,night,0
+000279,phone,refund,request,2025-01-12 11:45:00,2025-01-15 08:15:00,2025-01-15 11:10:00,,clothing,5062,,23,23,morning,0
+000280,chat,product,follow up,2025-02-08 07:29:00,2025-02-08 12:19:00,2025-02-08 12:40:00,Mumbai,electronics,2289,,4,1,morning,0
+000281,phone,delivery,request,2025-03-09 14:11:00,2025-03-11 00:14:00,2025-03-11 03:15:00,Delhi,home,5016,,27,18,night,0
+000282,email,delivery,request,2025-04-04 05:04:00,2025-04-04 07:35:00,2025-04-04 11:27:00,Hyderabad,electronics,3851,8,5,36,night,0
+000283,chat,product,request,2025-03-10 03:41:00,2025-03-14 03:10:00,2025-03-14 03:34:00,Hyderabad,home,2642,15,17,11,night,1
+000284,chat,product,request,2025-03-03 06:33:00,2025-03-06 07:19:00,2025-03-06 08:58:00,,electronics,7806,,15,28,night,1
+000285,chat,delivery,follow up,2025-05-11 06:05:00,2025-05-12 06:34:00,2025-05-12 08:26:00,,home,603,,18,59,night,1
+000286,email,delivery,follow up,2025-01-23 08:43:00,2025-01-24 04:40:00,2025-01-24 05:12:00,Mumbai,clothing,"₹1,450",8,3,5,night,1
+000287,chat,refund,request,2025-03-21 09:45:00,2025-03-21 19:47:00,2025-03-21 20:35:00,Hyderabad,clothing,1759,8,28,4,evening,1
+000288,email,refund,follow up,2025-03-17 07:28:00,2025-03-19 06:50:00,2025-03-19 07:32:00,Mumbai,home,1857,8,17,17,night,1
+000289,email,delivery,request,2025-03-07 18:17:00,2025-03-10 21:40:00,2025-03-10 22:25:00,Hyderabad,clothing,1319,8,3,49,evening,1
+000290,email,refund,follow up,2025-04-23 03:59:00,2025-04-25 14:28:00,2025-04-25 16:05:00,Delhi,electronics,909,,1,24,morning,1
+000291,chat,product,complaint,2025-02-07 01:55:00,2025-02-10 18:02:00,2025-02-10 19:53:00,Hyderabad,clothing,1078,,22,38,evening,0
+000292,email,product,complaint,2025-05-13 11:14:00,2025-05-14 21:43:00,2025-05-14 22:40:00,Hyderabad,clothing,6678,,26,2,evening,1
+000293,phone,refund,complaint,2025-02-16 01:13:00,2025-02-17 05:08:00,2025-02-17 06:18:00,Hyderabad,electronics,7417,,22,44,night,1
+000294,phone,delivery,request,2025-03-17 16:40:00,2025-03-19 16:33:00,2025-03-19 17:19:00,Hyderabad,electronics,4719,,29,4,evening,1
+000295,chat,refund,request,2025-03-14 07:34:00,2025-03-15 03:54:00,2025-03-15 07:05:00,Hyderabad,home,209,,30,42,night,0
+000296,email,delivery,complaint,2025-04-29 00:35:00,2025-05-03 02:09:00,2025-05-03 03:00:00,Hyderabad,electronics,6929,15,35,9,night,1
+000297,phone,refund,request,2025-03-02 23:02:00,2025-03-03 17:44:00,2025-03-03 21:21:00,Delhi,electronics,4854,,39,51,evening,0
+000298,chat,delivery,complaint,2025-02-09 12:31:00,2025-02-11 12:29:00,2025-02-11 14:38:00,Mumbai,electronics,4214,15,35,18,morning,0
+000299,phone,delivery,follow up,2025-01-04 00:02:00,2025-01-06 04:18:00,2025-01-06 07:30:00,Mumbai,electronics,-12,8,32,11,night,1
+000300,chat,delivery,request,2025-02-20 12:15:00,2025-02-20 18:06:00,2025-02-20 20:39:00,Delhi,electronics,3337,8,17,20,evening,0
+000301,phone,delivery,complaint,2025-04-25 18:18:00,2025-04-27 17:13:00,2025-04-27 18:17:00,Delhi,electronics,2944,15,20,1,evening,1
+000302,email,refund,follow up,2025-01-02 09:03:00,2025-01-04 06:36:00,2025-01-04 09:00:00,Hyderabad,home,6260,15,25,10,night,1
+000303,email,product,complaint,2025-05-05 11:12:00,2025-05-06 13:16:00,,Mumbai,electronics,4264,,7,36,morning,1
+000304,email,product,follow up,2025-03-17 09:25:00,2025-03-17 22:21:00,2025-03-17 22:50:00,Delhi,home,5763,,27,18,evening,1
+000305,email,product,request,2025-01-20 11:29:00,2025-01-20 16:09:00,2025-01-20 17:10:00,Hyderabad,clothing,5596,,23,21,evening,1
+000306,phone,delivery,complaint,2025-02-11 23:15:00,2025-02-12 00:16:00,2025-02-12 01:22:00,Delhi,electronics,6731,15,21,48,night,1
+000307,chat,product,request,2025-03-18 22:47:00,2025-03-20 23:01:00,2025-03-20 23:34:00,Mumbai,home,2605,,33,8,evening,0
+000308,phone,delivery,follow up,2025-02-13 20:18:00,2025-02-14 05:26:00,2025-02-14 05:32:00,Mumbai,electronics,669,,27,24,night,1
+000309,chat,product,follow up,2025-01-16 01:55:00,2025-01-20 01:51:00,2025-01-20 05:37:00,Delhi,clothing,3873,,37,11,night,0
+000310,chat,refund,complaint,2025-04-03 11:57:00,2025-04-04 12:33:00,2025-04-04 14:36:00,Hyderabad,home,5215,,39,29,morning,1
+000311,email,refund,complaint,2025-04-04 08:48:00,2025-04-07 02:06:00,2025-04-07 03:43:00,Delhi,home,6555,8,33,20,night,1
+000312,phone,delivery,follow up,2025-01-17 12:14:00,2025-01-20 07:38:00,2025-01-20 11:21:00,Delhi,clothing,unknown,,12,3,night,0
+000313,email,delivery,complaint,2025-02-09 01:26:00,2025-02-11 03:04:00,2025-02-11 03:58:00,Hyderabad,clothing,5988,8,8,5,night,1
+000314,chat,product,request,2025-02-03 20:54:00,2025-02-07 13:16:00,2025-02-07 14:53:00,Mumbai,clothing,6674,15,12,51,morning,1
+000315,email,refund,request,2025-04-02 14:04:00,2025-04-03 01:17:00,2025-04-03 04:40:00,Mumbai,home,6486,8,28,4,night,0
+000316,chat,product,complaint,2025-04-12 10:19:00,2025-04-13 09:50:00,2025-04-13 12:22:00,,home,6483,,34,47,morning,0
+000317,chat,refund,follow up,2025-04-11 23:18:00,2025-04-13 00:40:00,2025-04-13 02:16:00,Mumbai,home,7899,,35,55,night,1
+000318,email,delivery,follow up,2025-05-11 09:12:00,2025-05-11 22:53:00,2025-05-11 23:55:00,Delhi,home,5323,,27,28,evening,1
+000319,email,product,request,2025-04-17 18:09:00,2025-04-18 23:44:00,2025-04-18 23:53:00,,electronics,3025,,27,19,evening,1
+000320,phone,delivery,request,2025-02-14 12:55:00,2025-02-15 20:17:00,2025-02-15 20:38:00,,home,3548,8,38,46,evening,1
+000321,chat,product,complaint,2025-01-15 23:08:00,2025-01-19 03:39:00,2025-01-19 04:18:00,Hyderabad,electronics,6002,,27,58,night,1
+000322,phone,product,complaint,2025-03-27 08:48:00,2025-03-28 15:04:00,2025-03-28 18:13:00,Mumbai,home,1968,,6,8,morning,1
+000323,chat,product,complaint,2025-05-08 05:22:00,2025-05-11 21:03:00,2025-05-11 23:36:00,,clothing,4861,15,20,57,evening,0
+000324,email,delivery,follow up,2025-05-16 10:31:00,2025-05-19 15:49:00,2025-05-19 17:33:00,Delhi,electronics,4624,15,14,56,morning,1
+000325,email,delivery,follow up,2025-02-01 23:22:00,2025-02-05 17:32:00,2025-02-05 20:40:00,Hyderabad,clothing,unknown,8,25,9,evening,0
+000326,phone,refund,request,2025-02-02 20:11:00,2025-02-03 06:51:00,2025-02-03 07:30:00,Delhi,home,3428,8,25,4,night,1
+000327,chat,delivery,request,2025-01-06 04:42:00,2025-01-10 07:09:00,2025-01-10 08:00:00,Mumbai,clothing,5945,15,12,43,night,1
+000328,chat,product,follow up,2025-01-20 14:52:00,2025-01-23 04:19:00,2025-01-23 05:53:00,Delhi,home,664,,12,5,night,1
+000329,chat,delivery,follow up,2025-03-19 01:30:00,2025-03-23 03:44:00,2025-03-23 07:24:00,Delhi,electronics,6022,,4,36,night,0
+000330,phone,delivery,request,2025-03-17 22:40:00,2025-03-19 10:15:00,2025-03-19 12:42:00,Hyderabad,electronics,6513,8,12,4,morning,0
+000331,phone,refund,follow up,2025-02-21 12:24:00,2025-02-25 11:42:00,2025-02-25 15:06:00,Hyderabad,clothing,7097,,33,41,morning,1
+000332,chat,delivery,follow up,2025-02-13 01:11:00,2025-02-15 12:06:00,2025-02-15 13:06:00,Hyderabad,clothing,7390,8,26,14,morning,1
+000333,chat,refund,complaint,2025-04-26 05:57:00,2025-04-26 13:17:00,2025-04-26 16:40:00,Mumbai,clothing,2859,8,37,6,morning,0
+000334,email,product,complaint,2025-03-05 21:26:00,2025-03-07 14:32:00,2025-03-07 14:50:00,Mumbai,electronics,466,,37,4,morning,1
+000335,chat,delivery,follow up,2025-04-23 06:10:00,2025-04-23 20:05:00,2025-04-23 21:00:00,,clothing,5262,,34,12,evening,1
+000336,chat,refund,follow up,2025-05-14 18:42:00,2025-05-18 16:50:00,2025-05-18 18:56:00,Hyderabad,electronics,812,,8,32,evening,1
+000337,chat,refund,complaint,2025-02-14 01:07:00,2025-02-15 07:40:00,2025-02-15 07:53:00,Mumbai,clothing,2314,8,14,5,night,1
+000338,email,product,complaint,2025-01-29 03:47:00,2025-01-30 02:08:00,2025-01-30 05:34:00,Mumbai,home,"₹1,450",8,3,48,night,0
+000339,chat,product,request,2025-05-13 08:19:00,2025-05-15 15:40:00,2025-05-15 19:08:00,Hyderabad,electronics,4797,,4,36,morning,1
+000340,chat,product,complaint,2025-03-30 04:06:00,2025-03-31 22:42:00,2025-04-01 00:52:00,,clothing,4892,,10,18,evening,1
+000341,phone,refund,request,2025-02-10 09:43:00,2025-02-10 19:33:00,2025-02-10 20:47:00,Hyderabad,electronics,6034,15,11,59,evening,1
+000342,email,refund,follow up,2025-03-28 08:51:00,2025-03-31 18:31:00,2025-03-31 18:55:00,,clothing,1401,,1,39,evening,1
+000343,email,refund,request,2025-03-13 12:51:00,2025-03-17 01:27:00,2025-03-17 03:55:00,Hyderabad,clothing,6348,,33,40,night,1
+000344,phone,product,complaint,2025-05-06 18:26:00,2025-05-09 20:46:00,2025-05-09 22:55:00,,clothing,4733,8,21,11,evening,0
+000345,chat,product,request,2025-02-05 13:13:00,2025-02-08 02:57:00,2025-02-08 05:59:00,,clothing,3418,15,26,42,night,0
+000346,phone,product,complaint,2025-05-18 16:36:00,2025-05-20 08:57:00,2025-05-20 11:22:00,Mumbai,electronics,3762,8,26,33,morning,1
+000347,email,refund,request,2025-05-11 00:08:00,2025-05-13 06:26:00,2025-05-13 06:57:00,Mumbai,clothing,4118,,38,59,night,1
+000348,phone,refund,request,2025-01-26 02:20:00,2025-01-28 06:30:00,2025-01-28 07:00:00,,electronics,4447,,6,29,night,1
+000349,phone,product,follow up,2025-01-23 20:41:00,2025-01-24 13:21:00,2025-01-24 16:28:00,,clothing,2737,,14,41,morning,1
+000350,phone,product,complaint,2025-03-16 01:11:00,2025-03-16 09:31:00,2025-03-16 10:10:00,Mumbai,home,1861,,13,21,morning,1
+000351,chat,product,request,2025-01-07 05:42:00,2025-01-08 07:09:00,2025-01-08 10:54:00,Delhi,electronics,"₹1,450",,22,3,night,0
+000352,phone,refund,request,2025-02-11 11:59:00,2025-02-13 09:30:00,2025-02-13 09:56:00,,clothing,2791,,21,8,morning,1
+000353,chat,refund,request,2025-03-02 10:19:00,2025-03-03 02:29:00,2025-03-03 05:24:00,,electronics,2158,,31,52,night,0
+000354,email,refund,follow up,2025-05-15 15:14:00,2025-05-16 02:02:00,2025-05-16 05:56:00,Hyderabad,clothing,4177,,22,44,night,0
+000355,email,product,request,2025-05-18 19:55:00,2025-05-22 09:08:00,2025-05-22 10:54:00,,clothing,7305,15,10,22,morning,1
+000356,phone,product,complaint,2025-01-22 01:07:00,2025-01-23 14:43:00,2025-01-23 14:57:00,Delhi,electronics,953,,23,42,morning,0
+000357,phone,delivery,request,2025-05-04 20:15:00,2025-05-07 06:44:00,2025-05-07 10:14:00,,clothing,2540,15,38,1,night,0
+000358,phone,refund,complaint,2025-01-13 15:05:00,2025-01-15 19:33:00,2025-01-15 20:18:00,Mumbai,electronics,488,,23,3,evening,1
+000359,email,product,complaint,2025-04-14 23:21:00,2025-04-18 00:54:00,2025-04-18 03:01:00,Delhi,clothing,7800,15,24,30,night,1
+000360,chat,refund,complaint,2025-04-28 10:48:00,2025-05-01 12:49:00,2025-05-01 16:45:00,Mumbai,home,5636,,7,37,morning,0
+000361,chat,product,complaint,2025-05-04 17:18:00,2025-05-05 23:01:00,2025-05-06 02:00:00,Hyderabad,home,2007,15,1,56,evening,1
+000362,email,product,complaint,2025-02-01 00:43:00,2025-02-04 13:31:00,2025-02-04 13:43:00,Mumbai,electronics,3372,8,9,45,morning,1
+000363,chat,product,request,2025-05-05 02:09:00,2025-05-06 15:22:00,2025-05-06 18:39:00,Hyderabad,clothing,5812,8,1,16,morning,0
+000364,phone,product,follow up,2025-01-17 02:36:00,2025-01-20 14:08:00,2025-01-20 14:47:00,,clothing,"₹1,450",,18,49,morning,1
+000365,chat,delivery,complaint,2025-03-14 01:31:00,2025-03-15 18:06:00,2025-03-15 21:06:00,Delhi,electronics,4633,,35,29,evening,1
+000366,email,delivery,follow up,2025-03-07 05:09:00,2025-03-07 16:23:00,2025-03-07 18:52:00,Hyderabad,clothing,2240,,18,49,evening,0
+000367,phone,refund,complaint,2025-02-13 21:05:00,2025-02-17 01:07:00,2025-02-17 02:16:00,Hyderabad,clothing,5605,15,26,11,night,0
+000368,chat,product,complaint,2025-01-04 01:42:00,2025-01-04 04:52:00,2025-01-04 06:34:00,Hyderabad,electronics,5517,8,34,2,night,0
+000369,chat,product,complaint,2025-04-18 05:22:00,2025-04-21 10:38:00,2025-04-21 11:07:00,Delhi,home,5187,,30,4,morning,1
+000370,phone,refund,request,2025-02-16 14:36:00,2025-02-16 19:04:00,2025-02-16 23:00:00,Hyderabad,home,463,8,26,59,evening,0
+000371,phone,product,follow up,2025-04-02 21:32:00,2025-04-03 18:20:00,2025-04-03 19:17:00,Mumbai,electronics,5683,15,31,5,evening,1
+000372,chat,refund,request,2025-02-26 23:23:00,2025-03-01 11:47:00,2025-03-01 13:01:00,Delhi,home,255,8,11,56,morning,1
+000373,chat,delivery,request,2025-02-21 21:31:00,2025-02-25 19:40:00,2025-02-25 21:41:00,,electronics,7253,,17,43,evening,0
+000374,phone,refund,request,2025-05-04 02:19:00,2025-05-05 19:15:00,2025-05-05 21:56:00,Hyderabad,home,7067,,16,9,evening,0
+000375,chat,delivery,follow up,2025-01-14 02:53:00,2025-01-14 15:05:00,2025-01-14 17:06:00,Mumbai,home,4551,8,32,51,morning,1
+000376,chat,delivery,follow up,2025-04-13 07:23:00,2025-04-14 06:48:00,2025-04-14 08:49:00,Mumbai,electronics,5203,8,16,9,night,0
+000377,chat,delivery,complaint,2025-04-14 17:17:00,2025-04-18 10:54:00,2025-04-18 13:14:00,,clothing,"₹1,450",,37,9,morning,1
+000378,email,product,complaint,2025-02-22 18:38:00,2025-02-25 19:21:00,2025-02-25 22:46:00,,electronics,7007,,8,34,evening,1
+000379,phone,product,complaint,2025-02-06 10:52:00,2025-02-06 21:03:00,2025-02-06 22:38:00,Mumbai,clothing,2239,,7,18,evening,1
+000380,chat,delivery,request,2025-01-01 17:41:00,2025-01-03 08:16:00,2025-01-03 11:35:00,Mumbai,home,2170,,28,18,morning,0
+000381,phone,product,follow up,2025-05-11 02:42:00,2025-05-12 05:16:00,2025-05-12 08:25:00,Mumbai,electronics,5694,,30,12,night,0
+000382,email,delivery,complaint,2025-05-12 15:06:00,2025-05-13 09:01:00,2025-05-13 12:51:00,Hyderabad,home,7517,,27,36,morning,0
+000383,phone,refund,request,2025-02-03 11:14:00,2025-02-06 23:54:00,2025-02-07 03:33:00,,home,4003,,13,2,evening,0
+000384,email,refund,follow up,2025-01-05 10:22:00,2025-01-08 00:12:00,2025-01-08 03:23:00,Mumbai,electronics,4109,,1,15,night,0
+000385,phone,refund,complaint,2025-01-18 01:11:00,2025-01-18 19:16:00,2025-01-18 20:15:00,,home,4433,,13,33,evening,1
+000386,phone,product,complaint,2025-01-10 09:28:00,2025-01-13 02:35:00,2025-01-13 05:41:00,Mumbai,clothing,2400,15,19,29,night,0
+000387,chat,delivery,complaint,2025-04-26 10:22:00,2025-04-28 03:49:00,2025-04-28 06:46:00,Delhi,clothing,4812,,17,42,night,0
+000388,email,delivery,follow up,2025-05-04 21:02:00,2025-05-05 03:20:00,2025-05-05 04:30:00,Hyderabad,electronics,7691,,36,13,night,1
+000389,phone,delivery,follow up,2025-01-22 06:56:00,2025-01-24 04:00:00,2025-01-24 06:43:00,,home,3122,,34,39,night,1
+000390,phone,product,follow up,2025-04-14 17:07:00,2025-04-15 11:46:00,2025-04-15 12:47:00,Hyderabad,home,"₹1,450",,31,45,morning,1
+000391,email,delivery,complaint,2025-01-25 21:33:00,2025-01-26 22:12:00,2025-01-27 00:18:00,Hyderabad,clothing,6213,,1,23,evening,0
+000392,phone,refund,follow up,2025-02-21 00:01:00,2025-02-24 15:56:00,2025-02-24 19:07:00,Mumbai,clothing,6821,,5,16,morning,0
+000393,phone,refund,follow up,2025-03-25 05:56:00,2025-03-28 05:00:00,2025-03-28 05:46:00,,electronics,5815,,17,33,night,1
+000394,email,delivery,request,2025-04-10 23:45:00,2025-04-11 13:18:00,2025-04-11 14:39:00,Hyderabad,clothing,7379,8,25,35,morning,1
+000395,phone,delivery,follow up,2025-05-02 11:12:00,2025-05-06 00:21:00,2025-05-06 03:32:00,Hyderabad,home,5742,15,27,6,night,0
+000396,email,product,request,2025-01-07 05:16:00,2025-01-09 14:46:00,2025-01-09 16:35:00,Delhi,electronics,7811,,12,34,morning,1
+000397,email,delivery,follow up,2025-01-28 06:46:00,2025-01-31 22:14:00,2025-02-01 02:04:00,Delhi,clothing,5750,,5,10,evening,0
+000398,email,product,complaint,2025-02-08 23:01:00,2025-02-12 01:45:00,2025-02-12 01:47:00,Delhi,electronics,6711,,13,34,night,1
+000399,phone,delivery,complaint,2025-02-13 02:24:00,2025-02-14 12:26:00,2025-02-14 15:19:00,Hyderabad,electronics,7133,,31,55,morning,0
+000400,phone,delivery,follow up,2025-05-19 14:45:00,2025-05-21 20:18:00,2025-05-21 23:33:00,Mumbai,home,7868,15,39,32,evening,0
+000401,chat,delivery,complaint,2025-04-18 23:20:00,2025-04-21 04:29:00,2025-04-21 08:09:00,Mumbai,clothing,4803,,37,45,night,0
+000402,chat,delivery,complaint,2025-02-14 12:03:00,2025-02-17 12:05:00,2025-02-17 12:43:00,Mumbai,clothing,5710,,24,19,morning,1
+000403,email,product,follow up,2025-05-15 23:25:00,2025-05-17 00:22:00,2025-05-17 04:18:00,Delhi,clothing,"₹1,450",,4,55,night,0
+000404,chat,refund,complaint,2025-03-11 08:21:00,2025-03-12 17:46:00,,Delhi,home,3103,15,38,48,evening,0
+000405,email,delivery,follow up,2025-03-11 13:08:00,2025-03-12 13:44:00,2025-03-12 15:09:00,Delhi,clothing,1041,,6,55,morning,1
+000406,email,refund,complaint,2025-03-02 05:39:00,2025-03-03 11:22:00,2025-03-03 12:47:00,,clothing,7085,15,11,44,morning,1
+000407,email,product,follow up,2025-01-20 23:39:00,2025-01-21 15:54:00,2025-01-21 18:27:00,Mumbai,home,5092,8,38,39,morning,1
+000408,phone,product,request,2025-05-10 18:34:00,2025-05-10 22:22:00,2025-05-11 01:00:00,,home,3485,,20,31,evening,0
+000409,phone,delivery,request,2025-01-02 22:27:00,2025-01-06 20:27:00,2025-01-06 22:21:00,,home,5763,,8,55,evening,1
+000410,phone,product,complaint,2025-01-25 04:55:00,2025-01-25 12:30:00,2025-01-25 12:47:00,Delhi,electronics,357,8,20,51,morning,1
+000411,chat,delivery,request,2025-02-01 21:31:00,2025-02-05 14:20:00,2025-02-05 18:16:00,Delhi,electronics,3870,,4,25,morning,0
+000412,phone,refund,complaint,2025-02-08 18:59:00,2025-02-08 19:27:00,2025-02-08 20:21:00,Mumbai,clothing,2197,,13,6,evening,1
+000413,email,delivery,request,2025-01-19 07:24:00,2025-01-22 13:10:00,2025-01-22 13:33:00,Mumbai,clothing,2376,,38,1,morning,0
+000414,phone,product,follow up,2025-01-03 11:52:00,2025-01-04 20:49:00,2025-01-04 23:12:00,Mumbai,home,7757,8,12,14,evening,0
+000415,email,refund,follow up,2025-04-05 02:51:00,2025-04-07 06:41:00,2025-04-07 08:20:00,Delhi,home,4445,,35,4,night,0
+000416,email,refund,follow up,2025-05-15 15:01:00,2025-05-16 19:21:00,2025-05-16 21:49:00,Hyderabad,electronics,"₹1,450",,22,13,evening,0
+000417,phone,refund,request,2025-01-17 22:06:00,2025-01-19 23:14:00,2025-01-20 02:44:00,Mumbai,home,2981,,26,7,evening,0
+000418,phone,product,request,2025-02-11 04:27:00,2025-02-13 01:41:00,2025-02-13 02:05:00,Mumbai,home,2016,,28,58,night,1
+000419,chat,delivery,follow up,2025-03-12 07:45:00,2025-03-14 12:48:00,2025-03-14 13:56:00,Mumbai,electronics,7282,8,22,6,morning,0
+000420,chat,product,follow up,2025-05-09 19:40:00,2025-05-11 11:05:00,2025-05-11 13:09:00,Delhi,clothing,2401,,2,37,morning,1
+000421,phone,product,complaint,2025-04-07 10:12:00,2025-04-09 15:56:00,2025-04-09 19:05:00,Delhi,home,2918,,36,21,morning,1
+000422,chat,delivery,follow up,2025-04-17 09:57:00,2025-04-20 20:31:00,2025-04-20 22:55:00,Delhi,clothing,2739,,19,11,evening,0
+000423,phone,product,request,2025-03-22 17:03:00,2025-03-24 12:36:00,2025-03-24 14:08:00,Mumbai,electronics,1488,8,26,42,morning,1
+000424,phone,refund,request,2025-02-27 22:07:00,2025-03-01 10:21:00,2025-03-01 12:47:00,Mumbai,clothing,6263,8,22,58,morning,0
+000425,email,refund,follow up,2025-01-28 17:55:00,2025-01-29 07:14:00,2025-01-29 11:09:00,Mumbai,clothing,4653,,26,47,night,0
+000426,email,delivery,follow up,2025-05-01 01:02:00,2025-05-02 13:06:00,2025-05-02 15:01:00,,clothing,3552,,14,58,morning,1
+000427,phone,delivery,complaint,2025-04-22 16:24:00,2025-04-23 05:06:00,2025-04-23 08:38:00,Delhi,clothing,3228,,33,35,night,0
+000428,email,refund,follow up,2025-01-04 11:40:00,2025-01-05 06:03:00,2025-01-05 09:10:00,Hyderabad,electronics,5366,,9,40,night,0
+000429,chat,refund,follow up,2025-04-10 08:41:00,2025-04-14 07:54:00,2025-04-14 09:07:00,Mumbai,home,"₹1,450",,26,9,night,0
+000430,chat,refund,request,2025-01-12 17:17:00,2025-01-13 02:22:00,2025-01-13 03:22:00,Hyderabad,home,7460,8,23,51,night,1
+000431,phone,product,request,2025-04-13 15:16:00,2025-04-15 15:33:00,2025-04-15 18:38:00,,home,4562,,20,45,morning,1
+000432,chat,product,complaint,2025-04-25 17:10:00,2025-04-29 04:37:00,2025-04-29 05:27:00,Mumbai,clothing,1898,,1,15,night,1
+000433,chat,product,follow up,2025-01-19 04:51:00,2025-01-23 04:10:00,2025-01-23 05:31:00,,clothing,4348,,16,21,night,1
+000434,chat,delivery,follow up,2025-03-02 06:07:00,2025-03-02 20:55:00,2025-03-02 21:52:00,Hyderabad,clothing,6831,,2,37,evening,1
+000435,phone,delivery,follow up,2025-01-18 04:30:00,2025-01-18 20:59:00,2025-01-18 23:24:00,Mumbai,electronics,1468,15,20,1,evening,0
+000436,phone,product,request,2025-03-20 18:56:00,2025-03-22 08:17:00,2025-03-22 09:28:00,,clothing,4238,8,27,49,morning,1
+000437,chat,delivery,follow up,2025-05-09 19:52:00,2025-05-12 03:22:00,2025-05-12 06:00:00,Delhi,home,4821,8,21,17,night,0
+000438,phone,refund,follow up,2025-01-12 05:33:00,2025-01-16 05:32:00,2025-01-16 09:16:00,Delhi,clothing,6499,,30,5,night,0
+000439,phone,delivery,request,2025-02-25 05:15:00,2025-02-26 02:09:00,2025-02-26 05:28:00,Mumbai,clothing,4582,,15,20,night,1
+000440,chat,product,follow up,2025-05-16 03:44:00,2025-05-16 20:18:00,2025-05-17 00:05:00,Hyderabad,clothing,5917,,12,50,evening,0
+000441,email,delivery,follow up,2025-02-11 19:09:00,2025-02-12 20:35:00,2025-02-12 20:41:00,Delhi,clothing,6211,,18,17,evening,0
+000442,chat,product,request,2025-01-19 08:43:00,2025-01-23 00:10:00,2025-01-23 01:59:00,Delhi,electronics,"₹1,450",,9,32,night,1
+000443,phone,product,follow up,2025-03-09 20:36:00,2025-03-09 23:46:00,2025-03-10 00:39:00,Mumbai,home,2956,15,32,48,evening,1
+000444,email,refund,complaint,2025-03-12 14:34:00,2025-03-14 04:40:00,2025-03-14 08:20:00,Delhi,home,5660,,32,2,night,0
+000445,chat,product,request,2025-04-03 01:32:00,2025-04-03 13:34:00,2025-04-03 16:25:00,,clothing,2065,,17,45,morning,1
+000446,email,delivery,complaint,2025-02-13 13:47:00,2025-02-14 05:37:00,2025-02-14 06:54:00,,home,6769,,31,18,night,1
+000447,phone,delivery,follow up,2025-05-13 17:24:00,2025-05-17 13:05:00,2025-05-17 15:20:00,Mumbai,home,7614,,1,42,morning,1
+000448,chat,refund,complaint,2025-03-14 08:44:00,2025-03-14 09:03:00,2025-03-14 11:28:00,,clothing,2424,8,7,12,morning,1
+000449,phone,delivery,request,2025-02-09 18:49:00,2025-02-11 03:04:00,2025-02-11 05:03:00,Delhi,clothing,4533,15,12,9,night,1
+000450,chat,refund,complaint,2025-05-14 08:56:00,2025-05-18 04:29:00,2025-05-18 06:23:00,Mumbai,clothing,6596,15,16,47,night,0
+000451,phone,refund,follow up,2025-05-09 10:41:00,2025-05-11 23:33:00,2025-05-11 23:47:00,Mumbai,home,314,,10,48,evening,1
+000452,email,product,complaint,2025-03-11 07:52:00,2025-03-11 15:11:00,2025-03-11 17:00:00,,electronics,5669,15,20,58,morning,1
+000453,phone,refund,complaint,2025-01-04 10:51:00,2025-01-06 09:26:00,2025-01-06 10:50:00,Mumbai,clothing,6583,,31,40,morning,1
+000454,chat,delivery,request,2025-03-24 21:47:00,2025-03-28 22:52:00,2025-03-29 02:08:00,Mumbai,home,6982,,18,28,evening,0
+000455,phone,refund,request,2025-03-19 02:39:00,2025-03-20 18:47:00,2025-03-20 22:14:00,Hyderabad,home,"₹1,450",,18,12,evening,1
+000456,email,refund,request,2025-01-21 14:01:00,2025-01-23 18:57:00,2025-01-23 21:57:00,Delhi,home,6081,15,3,18,evening,1
+000457,chat,delivery,follow up,2025-03-30 01:15:00,2025-04-01 06:30:00,2025-04-01 06:38:00,Delhi,clothing,6309,8,11,39,night,1
+000458,email,product,complaint,2025-04-27 18:38:00,2025-04-30 12:44:00,2025-04-30 16:06:00,Delhi,clothing,122,,32,21,morning,0
+000459,chat,product,follow up,2025-01-15 16:59:00,2025-01-16 11:50:00,2025-01-16 13:25:00,,clothing,5670,,32,29,morning,0
+000460,chat,delivery,request,2025-04-11 11:04:00,2025-04-14 23:03:00,2025-04-15 00:43:00,,clothing,5047,8,5,10,evening,0
+000461,phone,delivery,request,2025-01-20 11:47:00,2025-01-24 14:38:00,2025-01-24 18:24:00,Mumbai,electronics,7753,8,1,26,morning,1
+000462,chat,product,follow up,2025-04-15 00:05:00,2025-04-15 14:28:00,2025-04-15 17:56:00,Mumbai,electronics,439,15,33,15,morning,1
+000463,chat,refund,complaint,2025-02-28 05:02:00,2025-03-03 14:53:00,2025-03-03 15:06:00,Mumbai,clothing,7728,,7,7,morning,1
+000464,phone,product,request,2025-01-01 21:42:00,2025-01-05 07:25:00,2025-01-05 08:52:00,Hyderabad,electronics,4614,,23,8,night,0
+000465,chat,refund,follow up,2025-05-15 04:46:00,2025-05-18 06:58:00,2025-05-18 09:58:00,Hyderabad,electronics,2267,,33,31,night,1
+000466,phone,refund,follow up,2025-01-24 01:14:00,2025-01-25 14:25:00,2025-01-25 16:34:00,,electronics,3161,8,31,22,morning,1
+000467,phone,delivery,request,2025-03-24 18:48:00,2025-03-26 17:45:00,2025-03-26 18:47:00,Hyderabad,home,6154,,22,6,evening,1
+000468,phone,refund,complaint,2025-01-26 04:53:00,2025-01-29 16:49:00,2025-01-29 18:55:00,Mumbai,clothing,"₹1,450",,15,31,evening,0
+000469,chat,product,complaint,2025-05-10 14:04:00,2025-05-11 05:29:00,2025-05-11 08:57:00,,clothing,2603,15,31,10,night,1
+000470,phone,product,follow up,2025-04-13 13:05:00,2025-04-16 23:59:00,2025-04-17 00:53:00,Hyderabad,home,7871,,28,1,evening,1
+000471,phone,delivery,complaint,2025-04-22 17:12:00,2025-04-26 13:16:00,2025-04-26 16:15:00,,home,5070,,33,8,morning,1
+000472,chat,product,complaint,2025-03-02 00:15:00,2025-03-04 20:29:00,2025-03-04 23:25:00,,clothing,1616,,21,27,evening,1
+000473,phone,product,complaint,2025-03-06 21:56:00,2025-03-08 08:10:00,2025-03-08 11:42:00,,clothing,4822,8,37,57,morning,1
+000474,phone,product,request,2025-03-30 02:20:00,2025-04-01 10:19:00,2025-04-01 11:31:00,,electronics,6433,,31,15,morning,1
+000475,chat,product,request,2025-04-19 23:52:00,2025-04-20 05:02:00,2025-04-20 05:54:00,Mumbai,electronics,530,,3,17,night,0
+000476,phone,delivery,follow up,2025-04-28 15:15:00,2025-05-02 12:26:00,2025-05-02 14:37:00,Delhi,home,723,,12,15,morning,1
+000477,email,refund,request,2025-01-03 11:27:00,2025-01-04 21:47:00,2025-01-04 23:54:00,Hyderabad,electronics,140,,32,21,evening,0
+000478,chat,product,request,2025-04-03 03:52:00,2025-04-03 09:44:00,2025-04-03 11:22:00,Delhi,clothing,4605,,5,43,morning,1
+000479,email,delivery,follow up,2025-01-16 03:48:00,2025-01-19 11:16:00,2025-01-19 14:23:00,Delhi,clothing,556,,28,20,morning,0
+000480,email,product,follow up,2025-02-09 23:46:00,2025-02-12 17:34:00,2025-02-12 20:45:00,Delhi,electronics,7463,,14,39,evening,0
+000481,email,product,request,2025-04-26 04:45:00,2025-04-28 19:05:00,2025-04-28 20:04:00,Hyderabad,clothing,unknown,,9,53,evening,1
+000482,chat,refund,request,2025-02-04 19:02:00,2025-02-05 00:36:00,2025-02-05 03:47:00,,home,665,8,22,56,night,0
+000483,chat,delivery,request,2025-04-21 16:03:00,2025-04-24 19:10:00,2025-04-24 20:06:00,Delhi,home,2135,,37,34,evening,1
+000484,email,refund,follow up,2025-03-06 07:21:00,2025-03-08 23:08:00,2025-03-09 00:46:00,,clothing,6129,,36,43,evening,0
+000485,phone,refund,complaint,2025-02-02 07:28:00,2025-02-05 14:51:00,2025-02-05 14:58:00,Mumbai,home,7264,15,16,55,morning,1
+000486,email,product,follow up,2025-02-16 10:08:00,2025-02-19 20:53:00,2025-02-19 22:15:00,,home,2082,8,1,47,evening,1
+000487,phone,product,request,2025-03-15 17:13:00,2025-03-16 14:32:00,2025-03-16 18:22:00,Hyderabad,electronics,4197,15,35,18,morning,0
+000488,phone,product,follow up,2025-04-17 06:29:00,2025-04-18 03:40:00,2025-04-18 05:26:00,Hyderabad,home,6212,,35,8,night,0
+000489,phone,product,request,2025-03-26 04:03:00,2025-03-30 00:26:00,2025-03-30 03:16:00,,home,6395,8,24,7,night,0
+000490,phone,delivery,request,2025-05-10 14:44:00,2025-05-12 19:54:00,2025-05-12 20:20:00,Hyderabad,clothing,1308,8,25,53,evening,1
+000491,phone,delivery,request,2025-05-01 12:27:00,2025-05-03 08:20:00,2025-05-03 10:52:00,Hyderabad,home,6722,,21,33,morning,0
+000492,email,product,follow up,2025-04-15 15:10:00,2025-04-16 20:00:00,2025-04-16 21:29:00,,home,6951,,1,18,evening,0
+000493,phone,delivery,follow up,2025-03-25 18:21:00,2025-03-28 10:18:00,2025-03-28 13:16:00,,electronics,5906,,7,21,morning,0
+000494,email,delivery,follow up,2025-02-10 06:11:00,2025-02-13 09:37:00,2025-02-13 13:19:00,Hyderabad,clothing,-12,15,6,17,morning,1
+000495,chat,refund,follow up,2025-02-27 07:14:00,2025-02-27 07:37:00,2025-02-27 09:45:00,Hyderabad,electronics,3191,8,36,48,night,1
+000496,email,product,follow up,2025-01-17 12:18:00,2025-01-19 19:38:00,2025-01-19 20:03:00,Mumbai,clothing,7126,,2,37,evening,1
+000497,chat,product,complaint,2025-02-21 23:16:00,2025-02-26 02:36:00,2025-02-26 04:30:00,Mumbai,clothing,6924,,22,52,night,1
+000498,phone,product,complaint,2025-05-09 16:14:00,2025-05-10 20:25:00,2025-05-10 20:55:00,Delhi,home,4193,,15,18,evening,0
+000499,phone,delivery,request,2025-03-01 03:36:00,2025-03-02 07:48:00,2025-03-02 09:36:00,Hyderabad,clothing,5962,15,1,28,night,1
+000500,chat,refund,complaint,2025-01-16 19:05:00,2025-01-20 10:55:00,2025-01-20 11:10:00,,home,3259,,36,8,morning,1
+000501,email,refund,request,2025-04-01 13:06:00,2025-04-01 19:27:00,2025-04-01 22:01:00,Mumbai,electronics,5970,15,1,58,evening,0
+000502,phone,delivery,request,2025-05-14 16:42:00,2025-05-16 08:33:00,2025-05-16 09:48:00,Delhi,home,805,8,34,31,morning,1
+000503,chat,product,follow up,2025-05-01 11:38:00,2025-05-03 09:32:00,2025-05-03 10:21:00,Delhi,home,7222,,31,33,morning,1
+000504,email,product,request,2025-02-08 01:35:00,2025-02-11 09:24:00,2025-02-11 09:29:00,Delhi,clothing,4172,,31,25,morning,1
+000505,email,product,follow up,2025-03-05 00:59:00,2025-03-05 14:01:00,,Mumbai,clothing,4829,15,7,16,morning,0
+000506,chat,delivery,request,2025-03-15 18:03:00,2025-03-17 13:33:00,2025-03-17 16:54:00,Hyderabad,home,1596,,35,56,morning,0
+000507,phone,product,follow up,2025-02-04 10:07:00,2025-02-05 01:29:00,2025-02-05 04:44:00,Delhi,clothing,-12,15,24,29,night,1
+000508,phone,product,complaint,2025-02-07 07:38:00,2025-02-10 14:25:00,2025-02-10 14:39:00,Hyderabad,home,124,15,16,40,morning,1
+000509,chat,refund,complaint,2025-02-02 20:52:00,2025-02-05 12:09:00,2025-02-05 13:33:00,,electronics,7132,,27,3,morning,1
+000510,chat,product,request,2025-05-19 03:16:00,2025-05-21 05:01:00,2025-05-21 08:54:00,Delhi,clothing,6016,,14,17,night,0
+000511,phone,refund,follow up,2025-04-14 14:42:00,2025-04-16 06:05:00,2025-04-16 08:24:00,Hyderabad,electronics,3690,15,11,48,night,1
+000512,phone,delivery,follow up,2025-04-27 18:51:00,2025-04-28 10:18:00,2025-04-28 10:49:00,Mumbai,electronics,6703,,12,6,morning,1
+000513,chat,product,follow up,2025-04-24 09:53:00,2025-04-28 06:04:00,2025-04-28 06:38:00,Mumbai,clothing,6511,,23,6,night,1
+000514,email,delivery,follow up,2025-05-14 05:08:00,2025-05-16 21:57:00,2025-05-16 23:00:00,Hyderabad,electronics,1040,,24,48,evening,1
+000515,phone,product,complaint,2025-01-15 14:55:00,2025-01-16 22:56:00,2025-01-17 02:49:00,Hyderabad,home,525,,10,19,evening,0
+000516,chat,refund,follow up,2025-05-03 10:46:00,2025-05-05 04:15:00,2025-05-05 04:56:00,,electronics,2103,,10,17,night,0
+000517,phone,delivery,request,2025-01-10 05:51:00,2025-01-13 06:30:00,2025-01-13 10:06:00,,clothing,110,,37,34,night,0
+000518,phone,product,complaint,2025-03-08 00:44:00,2025-03-11 00:44:00,2025-03-11 03:27:00,Mumbai,electronics,4627,,21,12,night,1
+000519,chat,delivery,complaint,2025-03-24 13:26:00,2025-03-26 11:37:00,2025-03-26 15:18:00,Delhi,home,4273,,34,3,morning,1
+000520,phone,product,request,2025-02-19 16:52:00,2025-02-20 23:16:00,2025-02-21 02:34:00,Hyderabad,home,"₹1,450",15,13,1,evening,0
+000521,phone,delivery,follow up,2025-01-21 07:14:00,2025-01-24 01:17:00,2025-01-24 02:37:00,Mumbai,electronics,681,,12,5,night,1
+000522,email,product,complaint,2025-01-27 17:00:00,2025-01-30 10:52:00,2025-01-30 14:10:00,Delhi,clothing,7353,8,12,10,morning,1
+000523,phone,delivery,follow up,2025-04-25 12:52:00,2025-04-28 00:54:00,2025-04-28 01:35:00,Delhi,home,7814,15,21,42,night,1
+000524,phone,product,follow up,2025-02-14 06:24:00,2025-02-14 13:50:00,2025-02-14 15:00:00,Mumbai,clothing,4765,8,31,18,morning,1
+000525,email,refund,complaint,2025-02-13 02:26:00,2025-02-15 01:47:00,2025-02-15 02:38:00,Hyderabad,home,143,,20,5,night,1
+000526,chat,refund,complaint,2025-05-09 05:52:00,2025-05-11 19:19:00,2025-05-11 19:51:00,Delhi,clothing,3228,8,12,1,evening,1
+000527,phone,refund,follow up,2025-01-20 23:34:00,2025-01-24 22:34:00,2025-01-24 22:56:00,Hyderabad,electronics,5773,,38,29,evening,1
+000528,chat,product,request,2025-05-08 02:53:00,2025-05-10 07:31:00,2025-05-10 08:16:00,Hyderabad,electronics,6014,,23,50,night,1
+000529,chat,refund,follow up,2025-05-08 21:54:00,2025-05-10 08:16:00,2025-05-10 08:45:00,Mumbai,clothing,2022,8,16,20,morning,1
+000530,phone,refund,complaint,2025-03-25 03:11:00,2025-03-27 10:50:00,2025-03-27 12:21:00,Mumbai,clothing,6599,,1,4,morning,1
+000531,chat,product,request,2025-01-23 23:46:00,2025-01-24 17:37:00,2025-01-24 17:55:00,,electronics,7743,,22,14,evening,1
+000532,chat,delivery,follow up,2025-01-22 15:32:00,2025-01-23 00:45:00,2025-01-23 01:00:00,Delhi,home,4118,15,25,30,night,0
+000533,phone,refund,follow up,2025-02-09 13:04:00,2025-02-12 08:55:00,2025-02-12 12:52:00,Mumbai,home,-12,8,37,12,morning,0
+000534,email,refund,request,2025-03-22 04:43:00,2025-03-26 07:20:00,2025-03-26 07:41:00,Hyderabad,home,4256,,9,58,night,0
+000535,chat,refund,follow up,2025-01-22 08:02:00,2025-01-25 20:39:00,2025-01-25 20:57:00,Mumbai,electronics,315,,7,46,evening,1
+000536,email,product,complaint,2025-03-05 06:51:00,2025-03-07 17:17:00,2025-03-07 17:25:00,Hyderabad,clothing,4235,,39,21,evening,1
+000537,phone,delivery,request,2025-01-17 00:58:00,2025-01-17 05:09:00,2025-01-17 05:41:00,Mumbai,home,312,15,22,57,night,1
+000538,phone,product,follow up,2025-03-17 00:56:00,2025-03-21 03:43:00,2025-03-21 05:50:00,Delhi,home,374,15,2,20,night,0
+000539,email,refund,complaint,2025-01-03 22:29:00,2025-01-05 19:32:00,2025-01-05 22:50:00,Delhi,home,4471,8,5,9,evening,1
+000540,email,delivery,request,2025-04-09 11:27:00,2025-04-10 16:32:00,2025-04-10 19:28:00,Delhi,electronics,4135,,19,56,evening,0
+000541,phone,refund,follow up,2025-01-08 16:39:00,2025-01-12 09:55:00,2025-01-12 12:14:00,Hyderabad,clothing,7895,,25,57,morning,0
+000542,email,delivery,request,2025-01-28 01:24:00,2025-01-31 04:04:00,2025-01-31 04:25:00,Hyderabad,home,4110,,10,19,night,1
+000543,phone,delivery,follow up,2025-01-25 06:08:00,2025-01-28 09:08:00,2025-01-28 12:14:00,Mumbai,home,7840,,15,36,morning,0
+000544,chat,product,follow up,2025-04-26 09:58:00,2025-04-27 13:51:00,2025-04-27 14:00:00,Mumbai,clothing,6476,8,29,11,morning,1
+000545,phone,delivery,request,2025-01-08 09:56:00,2025-01-12 13:06:00,2025-01-12 15:37:00,Hyderabad,clothing,2764,,38,38,morning,1
+000546,chat,product,request,2025-03-01 14:51:00,2025-03-03 12:13:00,2025-03-03 13:51:00,Hyderabad,electronics,unknown,8,20,41,morning,1
+000547,email,delivery,follow up,2025-03-24 02:28:00,2025-03-26 07:41:00,2025-03-26 11:12:00,Delhi,home,3913,15,17,42,night,0
+000548,email,refund,complaint,2025-03-13 15:59:00,2025-03-16 19:07:00,2025-03-16 20:21:00,Mumbai,home,4800,,15,34,evening,1
+000549,email,product,request,2025-04-05 13:02:00,2025-04-08 07:05:00,2025-04-08 09:38:00,Hyderabad,home,893,8,6,42,night,1
+000550,phone,delivery,complaint,2025-04-22 13:00:00,2025-04-23 06:21:00,2025-04-23 08:07:00,,clothing,1779,15,3,33,night,0
+000551,email,refund,request,2025-02-24 16:06:00,2025-02-25 22:27:00,2025-02-26 00:32:00,,electronics,4225,,33,49,evening,1
+000552,chat,product,follow up,2025-04-26 00:43:00,2025-04-27 12:56:00,2025-04-27 16:41:00,,clothing,2242,,2,11,morning,0
+000553,chat,product,follow up,2025-02-14 03:58:00,2025-02-18 02:43:00,2025-02-18 05:34:00,Hyderabad,home,4837,,33,29,night,1
+000554,email,refund,follow up,2025-05-17 17:24:00,2025-05-20 16:53:00,2025-05-20 18:33:00,Mumbai,clothing,731,,10,25,evening,1
+000555,chat,product,request,2025-03-12 01:45:00,2025-03-13 14:29:00,2025-03-13 16:16:00,Mumbai,clothing,2083,15,28,32,morning,1
+000556,chat,product,complaint,2025-04-13 05:22:00,2025-04-16 06:52:00,2025-04-16 09:41:00,Mumbai,home,5354,8,38,9,night,1
+000557,chat,product,request,2025-05-02 12:40:00,2025-05-05 14:33:00,2025-05-05 15:56:00,,electronics,4935,,30,20,morning,1
+000558,chat,refund,complaint,2025-04-21 02:10:00,2025-04-22 17:41:00,2025-04-22 18:22:00,,clothing,7870,,29,57,evening,1
+000559,email,delivery,follow up,2025-04-29 05:06:00,2025-04-30 21:30:00,2025-04-30 23:22:00,,home,"₹1,450",8,11,7,evening,1
+000560,chat,delivery,follow up,2025-03-16 12:22:00,2025-03-20 05:48:00,2025-03-20 06:05:00,Delhi,clothing,6503,,24,38,night,1
+000561,chat,delivery,request,2025-01-07 00:55:00,2025-01-09 09:10:00,2025-01-09 09:51:00,Hyderabad,electronics,107,8,26,40,morning,1
+000562,phone,delivery,follow up,2025-03-10 11:36:00,2025-03-11 02:41:00,2025-03-11 04:22:00,Hyderabad,electronics,4859,,17,28,night,1
+000563,chat,delivery,complaint,2025-01-26 04:59:00,2025-01-29 05:00:00,2025-01-29 08:11:00,,home,1908,,2,2,night,0
+000564,email,delivery,complaint,2025-05-04 11:43:00,2025-05-06 22:44:00,2025-05-07 01:51:00,,electronics,2208,,36,3,evening,0
+000565,chat,product,complaint,2025-02-02 21:08:00,2025-02-05 00:06:00,2025-02-05 01:09:00,Delhi,clothing,1758,,8,17,night,1
+000566,phone,delivery,request,2025-02-01 16:13:00,2025-02-04 16:46:00,2025-02-04 18:27:00,,clothing,3701,15,38,7,evening,1
+000567,chat,refund,follow up,2025-02-04 15:17:00,2025-02-08 10:00:00,2025-02-08 10:37:00,Hyderabad,home,1078,,37,6,morning,0
+000568,email,refund,follow up,2025-03-31 05:53:00,2025-04-01 15:02:00,2025-04-01 18:03:00,Hyderabad,electronics,4301,,1,10,morning,1
+000569,phone,product,complaint,2025-03-21 08:06:00,2025-03-23 02:07:00,2025-03-23 03:06:00,,electronics,1412,,29,12,night,1
+000570,phone,product,complaint,2025-05-12 18:48:00,2025-05-13 13:53:00,2025-05-13 17:05:00,Hyderabad,home,4053,15,25,50,morning,1
+000571,chat,delivery,complaint,2025-02-27 19:32:00,2025-03-02 12:17:00,2025-03-02 15:39:00,,clothing,5044,15,9,38,morning,0
+000572,chat,refund,request,2025-02-09 04:55:00,2025-02-10 21:17:00,2025-02-11 00:02:00,Hyderabad,electronics,unknown,,32,2,evening,0
+000573,phone,product,request,2025-01-07 20:10:00,2025-01-09 06:30:00,2025-01-09 07:49:00,Hyderabad,clothing,911,8,5,38,night,1
+000574,email,refund,complaint,2025-01-01 23:35:00,2025-01-04 21:17:00,2025-01-05 01:05:00,Mumbai,home,6469,15,10,9,evening,1
+000575,email,delivery,complaint,2025-02-21 21:22:00,2025-02-23 14:16:00,2025-02-23 17:00:00,Delhi,electronics,5934,15,38,25,morning,0
+000576,chat,refund,follow up,2025-05-09 14:03:00,2025-05-11 12:34:00,2025-05-11 15:09:00,Hyderabad,home,2165,8,29,3,morning,1
+000577,chat,refund,request,2025-03-14 17:50:00,2025-03-16 13:55:00,2025-03-16 17:20:00,Hyderabad,clothing,7107,,5,6,morning,0
+000578,phone,product,request,2025-05-05 02:29:00,2025-05-06 04:27:00,2025-05-06 07:58:00,Delhi,clothing,1847,15,6,8,night,1
+000579,email,delivery,complaint,2025-01-15 02:54:00,2025-01-15 15:37:00,2025-01-15 15:56:00,Mumbai,electronics,7420,,11,26,morning,1
+000580,email,refund,follow up,2025-01-13 23:04:00,2025-01-17 09:49:00,2025-01-17 13:20:00,Mumbai,clothing,994,,3,28,morning,0
+000581,chat,delivery,follow up,2025-04-26 18:11:00,2025-04-27 03:30:00,2025-04-27 06:33:00,,electronics,5315,8,8,21,night,1
+000582,chat,refund,complaint,2025-01-15 19:48:00,2025-01-17 04:24:00,2025-01-17 05:14:00,Delhi,electronics,251,,23,37,night,1
+000583,email,delivery,request,2025-01-08 05:12:00,2025-01-11 00:00:00,2025-01-11 01:14:00,Delhi,electronics,1659,,1,43,night,1
+000584,email,delivery,complaint,2025-02-26 02:58:00,2025-02-26 16:14:00,2025-02-26 19:14:00,Mumbai,electronics,3297,15,12,43,evening,0
+000585,phone,delivery,request,2025-05-09 10:48:00,2025-05-12 04:24:00,2025-05-12 05:16:00,Delhi,electronics,"₹1,450",,13,35,night,1
+000586,email,product,complaint,2025-04-06 17:56:00,2025-04-09 19:17:00,2025-04-09 21:06:00,Hyderabad,electronics,3710,15,38,33,evening,1
+000587,email,refund,complaint,2025-01-14 18:22:00,2025-01-17 12:42:00,2025-01-17 15:27:00,Delhi,electronics,1932,,38,30,morning,0
+000588,email,refund,follow up,2025-04-27 06:26:00,2025-04-28 13:03:00,2025-04-28 15:39:00,Mumbai,clothing,881,15,33,15,morning,0
+000589,chat,delivery,request,2025-04-28 03:54:00,2025-04-28 06:02:00,2025-04-28 09:40:00,Delhi,home,7699,8,14,29,night,1
+000590,chat,product,request,2025-04-22 04:59:00,2025-04-25 21:44:00,2025-04-25 22:11:00,Delhi,home,7856,,21,1,evening,1
+000591,phone,delivery,request,2025-05-06 08:50:00,2025-05-07 17:36:00,2025-05-07 18:47:00,Hyderabad,electronics,7702,8,20,58,evening,1
+000592,chat,refund,complaint,2025-02-03 07:35:00,2025-02-06 16:06:00,2025-02-06 20:02:00,Mumbai,home,1317,,34,22,evening,0
+000593,phone,product,request,2025-05-17 01:14:00,2025-05-17 21:08:00,2025-05-17 23:24:00,,electronics,3117,,30,45,evening,1
+000594,chat,delivery,follow up,2025-02-14 12:59:00,2025-02-15 05:21:00,2025-02-15 06:21:00,Delhi,electronics,2686,15,36,57,night,1
+000595,phone,refund,follow up,2025-04-22 09:25:00,2025-04-25 15:16:00,2025-04-25 16:26:00,Delhi,clothing,2673,15,22,30,morning,1
+000596,chat,delivery,complaint,2025-03-22 11:12:00,2025-03-26 09:10:00,2025-03-26 10:32:00,,electronics,3391,,36,51,morning,1
+000597,chat,refund,complaint,2025-04-19 06:15:00,2025-04-22 20:20:00,2025-04-22 22:33:00,Delhi,home,4129,,30,29,evening,1
+000598,phone,product,follow up,2025-03-29 04:43:00,2025-04-01 07:52:00,2025-04-01 09:01:00,Mumbai,clothing,"₹1,450",,29,8,night,1
+000599,email,refund,complaint,2025-03-31 05:36:00,2025-04-01 06:23:00,2025-04-01 08:52:00,Hyderabad,electronics,2404,,26,2,night,0
+000600,chat,delivery,follow up,2025-03-27 14:16:00,2025-03-31 09:36:00,2025-03-31 11:23:00,,electronics,7840,15,14,9,morning,1
+000601,email,delivery,follow up,2025-04-19 04:39:00,2025-04-21 23:29:00,2025-04-22 01:55:00,Hyderabad,home,7839,,24,56,evening,1
+000602,phone,refund,request,2025-04-13 15:28:00,2025-04-14 08:49:00,2025-04-14 09:27:00,,electronics,2716,8,14,29,morning,1
+000603,email,delivery,request,2025-01-19 16:30:00,2025-01-20 05:34:00,2025-01-20 08:04:00,Mumbai,clothing,1847,15,26,19,night,1
+000604,phone,refund,follow up,2025-04-25 17:30:00,2025-04-29 08:38:00,2025-04-29 12:20:00,Hyderabad,electronics,4308,15,10,27,morning,0
+000605,chat,delivery,request,2025-03-16 10:53:00,2025-03-17 14:31:00,2025-03-17 15:04:00,Hyderabad,clothing,3016,,32,16,morning,0
+000606,chat,product,request,2025-02-14 20:56:00,2025-02-18 01:33:00,,Delhi,clothing,7898,8,23,52,night,1
+000607,chat,product,follow up,2025-03-13 10:04:00,2025-03-14 00:04:00,2025-03-14 02:50:00,Mumbai,home,3492,,28,59,night,1
+000608,chat,refund,follow up,2025-05-15 07:16:00,2025-05-16 11:26:00,2025-05-16 13:54:00,Mumbai,clothing,414,,9,6,morning,0
+000609,email,refund,complaint,2025-04-30 02:34:00,2025-05-01 07:02:00,2025-05-01 09:44:00,Delhi,electronics,1088,,31,43,night,1
+000610,phone,delivery,complaint,2025-04-26 18:59:00,2025-04-27 23:12:00,2025-04-28 01:26:00,Hyderabad,electronics,689,8,32,20,evening,0
+000611,email,product,complaint,2025-03-06 06:39:00,2025-03-09 02:10:00,2025-03-09 04:54:00,,home,"₹1,450",8,6,3,night,0
+000612,phone,product,request,2025-04-19 21:47:00,2025-04-23 17:14:00,2025-04-23 19:40:00,,home,2600,,14,55,evening,1
+000613,phone,refund,follow up,2025-02-23 11:37:00,2025-02-27 06:39:00,2025-02-27 06:57:00,Hyderabad,electronics,6868,8,27,4,night,1
+000614,phone,refund,complaint,2025-04-06 07:13:00,2025-04-09 09:24:00,2025-04-09 12:24:00,Delhi,clothing,7135,8,35,13,morning,1
+000615,email,refund,follow up,2025-03-30 19:52:00,2025-03-31 16:15:00,2025-03-31 18:02:00,Hyderabad,electronics,1208,,29,2,evening,1
+000616,phone,refund,follow up,2025-02-04 16:39:00,2025-02-08 16:42:00,2025-02-08 16:55:00,Hyderabad,home,7562,,19,28,evening,1
+000617,chat,delivery,follow up,2025-02-07 00:12:00,2025-02-09 06:29:00,2025-02-09 08:07:00,Delhi,clothing,4713,15,12,36,night,1
+000618,chat,product,follow up,2025-01-09 11:46:00,2025-01-11 18:26:00,2025-01-11 20:11:00,Hyderabad,home,2523,15,36,19,evening,1
+000619,email,refund,follow up,2025-01-20 09:53:00,2025-01-23 08:04:00,2025-01-23 08:25:00,Mumbai,electronics,3312,,35,5,morning,1
+000620,chat,product,request,2025-03-02 05:23:00,2025-03-05 10:19:00,2025-03-05 14:18:00,Hyderabad,electronics,3586,8,35,7,morning,1
+000621,email,delivery,follow up,2025-03-08 08:55:00,2025-03-12 08:13:00,2025-03-12 09:07:00,,home,1447,,12,56,morning,1
+000622,email,delivery,request,2025-01-23 22:24:00,2025-01-26 08:42:00,2025-01-26 10:02:00,Hyderabad,home,6952,15,18,48,morning,0
+000623,email,product,complaint,2025-02-27 21:37:00,2025-03-02 10:41:00,2025-03-02 12:27:00,Hyderabad,electronics,197,,10,56,morning,1
+000624,email,refund,complaint,2025-03-25 21:55:00,2025-03-29 00:30:00,2025-03-29 03:49:00,Delhi,home,unknown,8,38,32,night,0
+000625,phone,product,follow up,2025-02-02 07:13:00,2025-02-03 08:51:00,2025-02-03 11:49:00,Mumbai,electronics,2259,8,34,33,morning,0
+000626,chat,refund,follow up,2025-02-16 23:27:00,2025-02-18 06:20:00,2025-02-18 09:25:00,Hyderabad,electronics,1234,8,7,47,night,1
+000627,chat,delivery,complaint,2025-02-21 01:02:00,2025-02-23 15:38:00,2025-02-23 16:35:00,Mumbai,home,588,,10,37,morning,1
+000628,phone,product,follow up,2025-03-12 03:30:00,2025-03-12 10:04:00,2025-03-12 13:27:00,,home,3128,15,22,26,morning,0
+000629,phone,delivery,follow up,2025-02-20 21:18:00,2025-02-22 05:27:00,2025-02-22 08:46:00,,electronics,3076,,17,18,night,0
+000630,phone,refund,request,2025-04-13 08:28:00,2025-04-16 08:18:00,2025-04-16 10:09:00,,home,1091,,18,29,morning,0
+000631,email,delivery,request,2025-02-15 11:39:00,2025-02-19 13:16:00,2025-02-19 15:27:00,Mumbai,clothing,6500,,15,4,morning,0
+000632,chat,delivery,request,2025-03-02 06:19:00,2025-03-04 10:20:00,2025-03-04 10:29:00,Delhi,home,7072,,27,12,morning,1
+000633,phone,refund,request,2025-02-22 16:52:00,2025-02-24 08:56:00,2025-02-24 11:58:00,Delhi,clothing,5785,,36,44,morning,0
+000634,email,product,complaint,2025-01-26 09:43:00,2025-01-28 05:50:00,2025-01-28 09:40:00,,clothing,4225,,36,52,night,0
+000635,email,refund,follow up,2025-04-06 05:48:00,2025-04-09 02:23:00,2025-04-09 04:16:00,Mumbai,electronics,7584,8,18,7,night,1
+000636,email,delivery,complaint,2025-02-02 16:49:00,2025-02-04 23:20:00,2025-02-05 01:30:00,Delhi,electronics,2868,,33,6,evening,1
+000637,email,delivery,follow up,2025-02-11 05:35:00,2025-02-11 08:04:00,2025-02-11 10:04:00,Mumbai,clothing,-12,15,28,6,morning,0
+000638,email,refund,complaint,2025-04-21 02:30:00,2025-04-23 08:30:00,2025-04-23 08:50:00,Delhi,clothing,219,8,8,47,morning,1
+000639,phone,product,follow up,2025-05-12 18:51:00,2025-05-14 10:57:00,2025-05-14 13:26:00,,clothing,5691,,31,19,morning,1
+000640,email,delivery,follow up,2025-04-04 04:08:00,2025-04-07 02:15:00,2025-04-07 05:08:00,Mumbai,electronics,830,8,14,20,night,0
+000641,chat,refund,complaint,2025-05-08 06:29:00,2025-05-11 22:00:00,2025-05-12 01:42:00,Mumbai,home,5356,8,25,1,evening,0
+000642,chat,delivery,follow up,2025-04-29 15:18:00,2025-05-03 15:33:00,2025-05-03 19:16:00,,home,6281,8,29,58,morning,0
+000643,chat,delivery,request,2025-03-08 19:02:00,2025-03-11 08:07:00,2025-03-11 10:05:00,Mumbai,clothing,1814,,37,26,morning,1
+000644,chat,delivery,follow up,2025-04-17 23:38:00,2025-04-19 11:59:00,2025-04-19 15:49:00,Delhi,electronics,4934,15,37,48,morning,0
+000645,chat,product,follow up,2025-02-15 14:32:00,2025-02-17 11:01:00,2025-02-17 13:08:00,Delhi,electronics,2498,,32,42,morning,1
+000646,email,delivery,follow up,2025-03-05 22:59:00,2025-03-06 16:46:00,2025-03-06 19:20:00,Hyderabad,home,3246,,20,9,evening,1
+000647,phone,product,complaint,2025-03-16 08:46:00,2025-03-20 06:22:00,2025-03-20 08:46:00,,home,4285,,16,48,night,1
+000648,phone,delivery,complaint,2025-05-14 09:38:00,2025-05-17 22:23:00,2025-05-18 02:22:00,,clothing,2070,,18,33,evening,1
+000649,phone,delivery,follow up,2025-04-28 20:32:00,2025-05-02 09:57:00,2025-05-02 12:54:00,Hyderabad,clothing,6393,15,38,36,morning,1
+000650,email,refund,request,2025-03-09 22:50:00,2025-03-11 07:45:00,2025-03-11 08:14:00,Mumbai,clothing,-12,8,8,12,night,0
+000651,chat,delivery,follow up,2025-04-01 15:17:00,2025-04-02 23:37:00,2025-04-02 23:55:00,Mumbai,home,3748,,21,50,evening,1
+000652,chat,refund,complaint,2025-01-29 02:31:00,2025-02-01 16:12:00,2025-02-01 17:50:00,Mumbai,electronics,6536,15,27,55,evening,1
+000653,chat,product,request,2025-04-22 17:18:00,2025-04-24 23:49:00,2025-04-25 01:53:00,,electronics,1899,8,1,24,evening,1
+000654,chat,product,complaint,2025-03-18 19:27:00,2025-03-21 17:57:00,2025-03-21 20:37:00,Delhi,electronics,3672,,25,6,evening,0
+000655,chat,product,follow up,2025-03-15 23:44:00,2025-03-18 00:48:00,2025-03-18 02:44:00,Delhi,clothing,7948,,11,51,night,0
+000656,phone,product,complaint,2025-04-17 10:16:00,2025-04-19 06:38:00,2025-04-19 08:41:00,Mumbai,home,3257,,11,53,night,1
+000657,phone,refund,complaint,2025-03-29 21:43:00,2025-04-01 12:59:00,2025-04-01 16:40:00,,clothing,1013,15,25,30,morning,1
+000658,email,refund,complaint,2025-01-11 01:33:00,2025-01-14 10:52:00,2025-01-14 12:13:00,Delhi,home,2346,,1,35,morning,0
+000659,chat,product,complaint,2025-02-10 00:31:00,2025-02-11 10:02:00,2025-02-11 12:00:00,,home,7651,,7,14,morning,1
+000660,phone,delivery,request,2025-01-25 13:03:00,2025-01-28 21:59:00,2025-01-29 00:13:00,Hyderabad,clothing,6097,,18,4,evening,1
+000661,chat,refund,follow up,2025-04-13 01:38:00,2025-04-14 02:10:00,2025-04-14 04:02:00,Delhi,clothing,6491,15,23,56,night,0
+000662,chat,refund,request,2025-01-05 21:09:00,2025-01-07 13:31:00,2025-01-07 17:23:00,Delhi,home,2103,,5,29,morning,0
+000663,phone,product,request,2025-01-29 02:40:00,2025-02-01 21:56:00,2025-02-02 01:46:00,Hyderabad,electronics,-12,8,15,17,evening,0
+000664,phone,delivery,request,2025-03-24 23:29:00,2025-03-28 22:56:00,2025-03-29 00:59:00,Delhi,home,3207,,12,41,evening,1
+000665,email,refund,complaint,2025-04-07 11:59:00,2025-04-11 08:23:00,2025-04-11 10:11:00,Hyderabad,clothing,6379,,21,2,morning,0
+000666,phone,product,follow up,2025-03-11 21:40:00,2025-03-13 05:23:00,2025-03-13 07:44:00,,clothing,7059,,12,5,night,0
+000667,phone,refund,complaint,2025-04-30 13:03:00,2025-05-04 01:24:00,2025-05-04 02:08:00,Delhi,clothing,1744,8,1,15,night,0
+000668,chat,delivery,request,2025-05-08 15:08:00,2025-05-12 12:45:00,2025-05-12 14:27:00,Delhi,electronics,7514,,21,27,morning,0
+000669,chat,refund,request,2025-01-19 08:20:00,2025-01-23 10:09:00,2025-01-23 11:01:00,Delhi,electronics,5097,8,34,22,morning,0
+000670,email,delivery,complaint,2025-05-13 07:02:00,2025-05-13 09:17:00,2025-05-13 09:52:00,Hyderabad,electronics,5873,,23,12,morning,1
+000671,email,delivery,complaint,2025-03-27 07:55:00,2025-03-30 10:27:00,2025-03-30 10:50:00,,clothing,6078,,15,21,morning,0
+000672,phone,product,complaint,2025-03-30 08:43:00,2025-04-03 12:23:00,2025-04-03 14:44:00,Mumbai,home,1430,,19,20,morning,0
+000673,chat,delivery,request,2025-01-14 04:59:00,2025-01-17 09:29:00,2025-01-17 09:30:00,Delhi,clothing,5990,,6,31,morning,1
+000674,phone,refund,follow up,2025-03-28 08:54:00,2025-03-29 08:20:00,2025-03-29 10:55:00,Mumbai,clothing,1782,,10,34,morning,0
+000675,chat,refund,request,2025-04-11 19:03:00,2025-04-14 23:20:00,2025-04-15 01:04:00,Hyderabad,clothing,2245,8,18,53,evening,1
+000676,phone,refund,complaint,2025-03-22 15:58:00,2025-03-23 02:38:00,2025-03-23 04:06:00,Delhi,clothing,unknown,,24,48,night,1
+000677,phone,delivery,request,2025-01-12 17:38:00,2025-01-14 17:46:00,2025-01-14 20:50:00,Hyderabad,home,1530,8,19,18,evening,0
+000678,email,refund,complaint,2025-03-14 16:05:00,2025-03-17 06:46:00,2025-03-17 08:55:00,,clothing,7833,,38,54,night,1
+000679,phone,delivery,request,2025-05-10 23:47:00,2025-05-12 21:31:00,2025-05-13 00:27:00,Delhi,electronics,2692,,25,31,evening,1
+000680,chat,product,request,2025-04-11 11:23:00,2025-04-14 09:25:00,2025-04-14 12:15:00,Hyderabad,clothing,3157,15,1,12,morning,0
+000681,phone,product,complaint,2025-01-20 02:01:00,2025-01-21 02:09:00,2025-01-21 02:17:00,Hyderabad,electronics,3890,15,21,21,night,1
+000682,email,delivery,follow up,2025-05-14 07:47:00,2025-05-16 20:28:00,2025-05-16 21:20:00,Delhi,electronics,5732,,23,44,evening,0
+000683,email,product,follow up,2025-05-14 04:16:00,2025-05-16 20:48:00,2025-05-16 23:05:00,,electronics,4632,,2,49,evening,1
+000684,chat,product,follow up,2025-01-24 12:39:00,2025-01-27 04:05:00,2025-01-27 07:59:00,Hyderabad,home,4335,8,16,23,night,1
+000685,email,delivery,request,2025-04-22 05:36:00,2025-04-23 10:39:00,2025-04-23 11:16:00,Delhi,electronics,6711,,34,10,morning,1
+000686,chat,product,complaint,2025-02-26 11:43:00,2025-02-27 18:22:00,2025-02-27 18:48:00,Delhi,clothing,4017,,14,12,evening,1
+000687,phone,refund,follow up,2025-03-24 10:56:00,2025-03-25 12:50:00,2025-03-25 16:35:00,Mumbai,clothing,6175,,18,7,morning,0
+000688,phone,product,request,2025-03-03 19:57:00,2025-03-05 18:13:00,2025-03-05 22:05:00,,clothing,7296,8,9,42,evening,1
+000689,phone,refund,follow up,2025-04-19 16:44:00,2025-04-22 03:23:00,2025-04-22 04:04:00,Delhi,home,-12,,4,30,night,1
+000690,phone,product,request,2025-05-19 10:11:00,2025-05-20 22:32:00,2025-05-21 00:09:00,Mumbai,electronics,379,,13,27,evening,1
+000691,phone,product,request,2025-04-21 10:22:00,2025-04-23 03:27:00,2025-04-23 05:57:00,Delhi,clothing,2181,,31,40,night,1
+000692,phone,delivery,follow up,2025-05-10 08:34:00,2025-05-11 13:19:00,2025-05-11 14:06:00,Delhi,electronics,4980,,39,49,morning,1
+000693,chat,refund,request,2025-05-12 09:25:00,2025-05-13 07:25:00,2025-05-13 08:43:00,,electronics,3883,,26,47,night,1
+000694,phone,delivery,request,2025-01-13 12:21:00,2025-01-16 06:09:00,2025-01-16 07:44:00,Mumbai,clothing,2349,15,33,9,night,1
+000695,chat,delivery,follow up,2025-02-05 04:36:00,2025-02-08 14:14:00,2025-02-08 16:48:00,Hyderabad,electronics,2749,,26,35,morning,1
+000696,chat,product,follow up,2025-04-11 06:11:00,2025-04-12 11:22:00,2025-04-12 12:36:00,Mumbai,clothing,719,,26,53,morning,1
+000697,email,product,request,2025-03-23 22:55:00,2025-03-27 12:59:00,2025-03-27 14:38:00,Delhi,clothing,1955,,17,46,morning,1
+000698,chat,delivery,complaint,2025-01-07 23:09:00,2025-01-10 08:19:00,2025-01-10 09:29:00,Delhi,electronics,6283,,3,20,morning,1
+000699,email,product,complaint,2025-01-14 04:49:00,2025-01-14 21:43:00,2025-01-15 00:45:00,Hyderabad,electronics,180,8,17,24,evening,1
+000700,chat,delivery,request,2025-03-14 07:09:00,2025-03-15 19:51:00,2025-03-15 20:28:00,,electronics,6710,,34,53,evening,1
+000701,phone,delivery,request,2025-03-27 13:53:00,2025-03-27 14:47:00,2025-03-27 15:43:00,Delhi,electronics,2781,,21,2,morning,1
+000702,chat,product,follow up,2025-01-24 07:03:00,2025-01-24 11:07:00,2025-01-24 12:07:00,Hyderabad,clothing,-12,8,30,31,morning,0
+000703,chat,product,complaint,2025-01-24 18:58:00,2025-01-26 04:41:00,2025-01-26 08:18:00,Mumbai,electronics,2123,15,2,7,night,0
+000704,chat,delivery,request,2025-01-18 23:08:00,2025-01-20 20:40:00,2025-01-21 00:26:00,Hyderabad,home,6647,,8,53,evening,1
+000705,chat,delivery,complaint,2025-03-20 11:10:00,2025-03-23 18:57:00,2025-03-23 20:57:00,,electronics,4618,,12,3,evening,1
+000706,chat,product,request,2025-01-02 02:10:00,2025-01-02 15:44:00,2025-01-02 16:22:00,Hyderabad,clothing,6826,15,15,2,morning,1
+000707,phone,product,request,2025-03-21 12:06:00,2025-03-25 00:02:00,,,clothing,592,,39,20,night,0
+000708,phone,delivery,complaint,2025-03-08 02:25:00,2025-03-09 01:59:00,2025-03-09 03:57:00,Delhi,electronics,6399,,19,12,night,0
+000709,email,refund,request,2025-03-06 17:17:00,2025-03-07 07:15:00,2025-03-07 10:39:00,Delhi,home,2237,,26,30,night,0
+000710,email,refund,request,2025-04-05 08:15:00,2025-04-08 06:17:00,2025-04-08 07:44:00,Hyderabad,electronics,2934,8,26,18,night,0
+000711,phone,refund,complaint,2025-03-14 14:06:00,2025-03-17 19:34:00,2025-03-17 23:33:00,Delhi,clothing,453,8,17,22,evening,0
+000712,email,delivery,follow up,2025-04-12 01:49:00,2025-04-14 14:22:00,2025-04-14 17:35:00,Mumbai,clothing,7637,,38,34,morning,0
+000713,email,delivery,follow up,2025-04-17 02:24:00,2025-04-17 14:07:00,2025-04-17 15:01:00,Mumbai,home,5167,,9,34,morning,1
+000714,phone,product,complaint,2025-05-08 19:03:00,2025-05-09 06:43:00,2025-05-09 09:37:00,Hyderabad,clothing,7849,,2,56,night,1
+000715,email,refund,follow up,2025-04-22 00:08:00,2025-04-23 15:14:00,2025-04-23 16:23:00,Delhi,electronics,unknown,,30,29,morning,1
+000716,chat,product,follow up,2025-03-13 21:41:00,2025-03-15 18:50:00,2025-03-15 20:14:00,Delhi,home,1349,8,26,34,evening,1
+000717,email,delivery,request,2025-03-10 08:30:00,2025-03-14 12:21:00,2025-03-14 13:21:00,Hyderabad,clothing,2766,15,11,40,morning,1
+000718,chat,refund,follow up,2025-02-02 17:41:00,2025-02-03 22:26:00,2025-02-04 01:10:00,Hyderabad,electronics,3575,,34,11,evening,0
+000719,chat,delivery,request,2025-03-25 06:38:00,2025-03-26 02:01:00,2025-03-26 03:04:00,Delhi,clothing,1263,8,7,40,night,1
+000720,phone,refund,complaint,2025-01-20 07:47:00,2025-01-24 06:22:00,2025-01-24 08:55:00,Delhi,clothing,7458,8,10,51,night,0
+000721,phone,product,follow up,2025-05-10 08:07:00,2025-05-10 23:39:00,2025-05-11 01:59:00,Mumbai,clothing,7667,8,7,19,evening,0
+000722,chat,product,request,2025-04-28 08:48:00,2025-04-28 11:36:00,2025-04-28 14:36:00,Hyderabad,home,4551,15,8,11,morning,0
+000723,email,product,complaint,2025-01-17 15:06:00,2025-01-19 09:28:00,2025-01-19 13:26:00,Delhi,clothing,4716,,29,21,morning,0
+000724,email,delivery,request,2025-04-20 03:51:00,2025-04-21 20:03:00,2025-04-21 20:06:00,,electronics,5657,8,28,17,evening,1
+000725,email,delivery,request,2025-01-17 06:20:00,2025-01-19 20:21:00,2025-01-20 00:18:00,Hyderabad,clothing,5464,,26,35,evening,0
+000726,chat,refund,complaint,2025-04-11 04:05:00,2025-04-14 19:52:00,2025-04-14 20:19:00,,clothing,595,15,34,51,evening,1
+000727,chat,product,complaint,2025-01-13 04:21:00,2025-01-17 01:39:00,2025-01-17 03:45:00,Delhi,home,4297,,3,36,night,1
+000728,chat,refund,complaint,2025-03-09 19:18:00,2025-03-11 00:22:00,2025-03-11 01:44:00,Hyderabad,electronics,"₹1,450",,25,8,night,1
+000729,email,refund,follow up,2025-04-02 08:52:00,2025-04-06 10:57:00,2025-04-06 13:30:00,Delhi,electronics,6471,8,5,19,morning,0
+000730,phone,refund,complaint,2025-04-12 05:22:00,2025-04-14 20:41:00,2025-04-14 23:34:00,,electronics,4808,8,38,41,evening,1
+000731,phone,delivery,request,2025-02-28 03:21:00,2025-02-28 10:28:00,2025-02-28 13:54:00,Mumbai,clothing,7181,,25,20,morning,0
+000732,email,refund,follow up,2025-05-09 00:04:00,2025-05-12 21:55:00,2025-05-12 23:32:00,Mumbai,clothing,4730,,30,35,evening,0
+000733,chat,refund,request,2025-04-18 13:04:00,2025-04-19 03:00:00,2025-04-19 06:43:00,Hyderabad,clothing,3123,,23,41,night,0
+000734,chat,delivery,follow up,2025-01-29 22:12:00,2025-02-01 09:07:00,2025-02-01 10:25:00,Mumbai,home,3597,15,15,20,morning,1
+000735,email,product,request,2025-04-04 05:26:00,2025-04-07 12:32:00,2025-04-07 13:21:00,,home,5551,,27,39,morning,1
+000736,email,delivery,request,2025-04-12 11:06:00,2025-04-13 12:10:00,2025-04-13 13:41:00,,clothing,7103,15,33,24,morning,1
+000737,phone,product,follow up,2025-02-16 08:07:00,2025-02-17 11:18:00,2025-02-17 13:25:00,Delhi,clothing,1916,,7,8,morning,1
+000738,chat,product,complaint,2025-04-13 12:46:00,2025-04-15 12:28:00,2025-04-15 15:08:00,,home,2418,8,35,22,morning,0
+000739,chat,product,follow up,2025-05-05 18:33:00,2025-05-09 11:03:00,2025-05-09 14:23:00,Mumbai,electronics,5249,8,29,27,morning,0
+000740,email,delivery,follow up,2025-04-24 11:42:00,2025-04-25 10:11:00,2025-04-25 11:05:00,Delhi,clothing,6132,15,4,1,morning,1
+000741,email,product,follow up,2025-04-16 21:46:00,2025-04-19 16:10:00,2025-04-19 17:23:00,Hyderabad,electronics,"₹1,450",,37,53,evening,1
+000742,chat,product,follow up,2025-03-30 02:59:00,2025-04-01 00:20:00,2025-04-01 04:05:00,Hyderabad,home,5181,15,8,32,night,0
+000743,email,product,request,2025-02-07 13:46:00,2025-02-08 01:05:00,2025-02-08 02:51:00,Hyderabad,home,153,,24,3,night,1
+000744,chat,delivery,follow up,2025-04-21 10:44:00,2025-04-24 09:52:00,2025-04-24 10:50:00,Delhi,home,2404,15,6,52,morning,1
+000745,email,refund,complaint,2025-02-20 13:58:00,2025-02-24 01:14:00,2025-02-24 05:10:00,Delhi,electronics,7648,,8,51,night,0
+000746,chat,delivery,request,2025-03-15 21:59:00,2025-03-18 07:37:00,2025-03-18 09:25:00,Mumbai,home,4654,15,26,1,night,1
+000747,chat,product,follow up,2025-02-13 16:07:00,2025-02-14 09:53:00,2025-02-14 13:49:00,Delhi,electronics,6960,,27,10,morning,0
+000748,chat,product,complaint,2025-02-13 11:23:00,2025-02-14 03:05:00,2025-02-14 06:45:00,,electronics,1819,,27,22,night,0
+000749,email,delivery,follow up,2025-01-22 21:22:00,2025-01-24 15:48:00,2025-01-24 19:25:00,Mumbai,home,2397,,14,30,morning,1
+000750,chat,refund,request,2025-05-14 12:19:00,2025-05-16 15:02:00,2025-05-16 17:22:00,,clothing,7801,15,32,43,morning,0
+000751,phone,delivery,follow up,2025-01-21 12:36:00,2025-01-23 19:53:00,2025-01-23 23:04:00,Delhi,home,7982,,2,26,evening,0
+000752,phone,product,complaint,2025-01-12 23:31:00,2025-01-14 00:00:00,2025-01-14 03:50:00,Hyderabad,clothing,7027,,34,37,night,0
+000753,chat,delivery,request,2025-05-11 00:25:00,2025-05-13 02:34:00,2025-05-13 03:39:00,Delhi,home,2605,8,12,1,night,1
+000754,email,delivery,follow up,2025-03-19 02:02:00,2025-03-20 07:39:00,2025-03-20 07:49:00,Delhi,electronics,unknown,,25,39,night,1
+000755,chat,delivery,complaint,2025-03-02 19:40:00,2025-03-05 16:20:00,2025-03-05 17:37:00,,electronics,3724,8,36,55,evening,1
+000756,chat,refund,request,2025-04-13 10:18:00,2025-04-16 17:58:00,2025-04-16 20:31:00,Mumbai,home,6767,,10,32,evening,0
+000757,email,refund,follow up,2025-02-23 05:43:00,2025-02-25 23:02:00,2025-02-26 01:13:00,Mumbai,home,6824,15,17,27,evening,0
+000758,chat,product,complaint,2025-01-18 18:24:00,2025-01-18 18:41:00,2025-01-18 19:01:00,Delhi,electronics,3535,,33,18,evening,1
+000759,email,refund,follow up,2025-04-12 08:17:00,2025-04-16 11:29:00,2025-04-16 13:44:00,Hyderabad,clothing,2506,15,34,57,morning,1
+000760,chat,product,follow up,2025-01-25 10:39:00,2025-01-25 13:11:00,2025-01-25 13:53:00,Mumbai,clothing,7801,,10,2,morning,0
+000761,email,refund,request,2025-03-18 19:18:00,2025-03-22 23:14:00,2025-03-23 01:15:00,Hyderabad,electronics,3659,,20,17,evening,1
+000762,email,delivery,complaint,2025-05-12 19:33:00,2025-05-12 22:53:00,2025-05-13 01:11:00,Delhi,home,3510,,13,9,evening,0
+000763,chat,delivery,follow up,2025-05-11 00:27:00,2025-05-13 04:10:00,2025-05-13 06:43:00,Mumbai,electronics,5358,,21,52,night,1
+000764,phone,product,complaint,2025-02-20 02:36:00,2025-02-20 13:20:00,2025-02-20 14:59:00,,clothing,7499,,15,29,morning,1
+000765,chat,product,follow up,2025-04-19 09:00:00,2025-04-19 18:40:00,2025-04-19 20:18:00,Hyderabad,clothing,1130,,1,55,evening,1
+000766,phone,delivery,follow up,2025-03-27 02:15:00,2025-03-29 22:38:00,2025-03-30 01:21:00,Mumbai,clothing,7877,8,37,40,evening,1
+000767,chat,delivery,follow up,2025-03-08 13:53:00,2025-03-11 14:42:00,2025-03-11 17:42:00,Mumbai,electronics,unknown,8,25,33,morning,0
+000768,phone,product,complaint,2025-01-20 10:25:00,2025-01-20 22:23:00,2025-01-21 01:37:00,,clothing,302,,19,31,evening,0
+000769,chat,delivery,complaint,2025-02-22 06:31:00,2025-02-26 08:11:00,2025-02-26 09:31:00,Mumbai,home,2544,,5,12,morning,1
+000770,chat,refund,request,2025-04-01 13:03:00,2025-04-02 21:12:00,2025-04-02 22:54:00,Hyderabad,home,3753,8,3,34,evening,1
+000771,phone,delivery,complaint,2025-05-18 00:46:00,2025-05-19 08:42:00,2025-05-19 10:02:00,Delhi,electronics,5446,,19,41,morning,1
+000772,phone,refund,complaint,2025-01-01 16:18:00,2025-01-02 22:06:00,2025-01-03 00:13:00,Delhi,clothing,4574,8,26,57,evening,0
+000773,chat,delivery,request,2025-04-10 16:32:00,2025-04-12 14:44:00,2025-04-12 15:15:00,Hyderabad,home,1174,,11,33,morning,1
+000774,phone,delivery,request,2025-04-28 13:07:00,2025-04-29 07:02:00,2025-04-29 08:45:00,Mumbai,home,3957,,30,56,night,1
+000775,email,refund,complaint,2025-05-13 02:38:00,2025-05-14 21:12:00,2025-05-14 21:58:00,Delhi,home,1938,,16,56,evening,1
+000776,email,refund,complaint,2025-02-28 20:40:00,2025-03-01 17:47:00,2025-03-01 19:55:00,Hyderabad,electronics,2229,,1,31,evening,1
+000777,email,product,follow up,2025-01-17 10:55:00,2025-01-17 16:13:00,2025-01-17 19:37:00,Mumbai,electronics,5719,8,21,26,evening,0
+000778,phone,delivery,follow up,2025-02-07 15:13:00,2025-02-09 04:11:00,2025-02-09 08:07:00,Mumbai,clothing,6445,,8,9,night,0
+000779,email,refund,complaint,2025-04-29 03:06:00,2025-05-01 22:22:00,2025-05-02 00:09:00,Delhi,home,1334,8,1,16,evening,0
+000780,chat,product,request,2025-05-02 22:26:00,2025-05-06 02:46:00,2025-05-06 03:00:00,Mumbai,clothing,unknown,,6,52,night,1
+000781,chat,product,request,2025-03-30 11:34:00,2025-03-31 23:00:00,2025-03-31 23:55:00,Hyderabad,home,3433,,12,9,evening,1
+000782,phone,product,complaint,2025-01-18 01:08:00,2025-01-19 09:37:00,2025-01-19 10:03:00,Mumbai,clothing,2759,,21,24,morning,1
+000783,chat,product,request,2025-01-17 22:24:00,2025-01-21 05:10:00,2025-01-21 08:12:00,,clothing,5731,15,39,42,night,1
+000784,email,product,follow up,2025-03-08 09:54:00,2025-03-11 06:04:00,2025-03-11 10:00:00,Delhi,electronics,2065,,9,15,night,0
+000785,phone,delivery,follow up,2025-03-23 16:51:00,2025-03-27 04:05:00,2025-03-27 06:18:00,,home,6147,,3,58,night,1
+000786,phone,refund,follow up,2025-01-05 11:55:00,2025-01-09 06:32:00,2025-01-09 07:15:00,Mumbai,home,3265,8,8,39,night,1
+000787,chat,product,request,2025-04-06 06:59:00,2025-04-09 17:08:00,2025-04-09 17:14:00,Hyderabad,home,849,,13,2,evening,1
+000788,chat,refund,complaint,2025-03-17 15:02:00,2025-03-21 12:41:00,2025-03-21 16:35:00,Hyderabad,clothing,6358,15,9,15,morning,0
+000789,chat,refund,complaint,2025-01-02 17:00:00,2025-01-04 10:45:00,2025-01-04 12:01:00,Delhi,clothing,6830,,13,44,morning,0
+000790,chat,product,request,2025-01-14 06:55:00,2025-01-15 22:29:00,2025-01-15 22:56:00,,home,4548,8,38,51,evening,1
+000791,phone,product,follow up,2025-03-05 02:23:00,2025-03-06 10:39:00,2025-03-06 11:22:00,Mumbai,electronics,5819,8,15,55,morning,1
+000792,phone,delivery,request,2025-04-11 08:37:00,2025-04-12 08:15:00,2025-04-12 09:17:00,,clothing,1265,,25,51,morning,1
+000793,phone,product,request,2025-04-25 15:19:00,2025-04-28 18:14:00,2025-04-28 20:51:00,Delhi,electronics,-12,,27,5,evening,1
+000794,phone,product,complaint,2025-03-01 21:40:00,2025-03-04 21:09:00,2025-03-05 00:43:00,,clothing,2864,,6,44,evening,1
+000795,email,product,follow up,2025-02-11 00:31:00,2025-02-14 08:41:00,2025-02-14 09:47:00,Mumbai,home,6134,,10,7,morning,1
+000796,email,refund,follow up,2025-05-15 11:42:00,2025-05-16 04:34:00,2025-05-16 07:19:00,,home,2881,8,17,5,night,1
+000797,chat,delivery,complaint,2025-03-05 16:29:00,2025-03-07 17:41:00,2025-03-07 17:57:00,Hyderabad,clothing,5853,15,18,41,evening,1
+000798,phone,refund,complaint,2025-02-13 19:17:00,2025-02-14 17:36:00,2025-02-14 17:39:00,Hyderabad,clothing,2524,15,1,29,evening,1
+000799,chat,product,complaint,2025-03-03 10:22:00,2025-03-07 03:41:00,2025-03-07 03:55:00,Mumbai,electronics,4847,,26,39,night,1
+000800,email,refund,complaint,2025-01-02 16:18:00,2025-01-03 19:09:00,2025-01-03 22:50:00,,electronics,1757,,12,51,evening,1
+000801,phone,product,follow up,2025-02-11 22:25:00,2025-02-12 12:57:00,2025-02-12 15:17:00,,home,4512,,13,5,morning,0
+000802,chat,refund,follow up,2025-03-13 14:30:00,2025-03-15 23:33:00,2025-03-16 02:46:00,Mumbai,home,738,8,24,32,evening,0
+000803,chat,delivery,request,2025-05-08 13:28:00,2025-05-12 05:23:00,2025-05-12 05:29:00,Hyderabad,home,5904,8,38,50,night,1
+000804,phone,refund,complaint,2025-04-13 12:45:00,2025-04-17 08:20:00,2025-04-17 08:26:00,Delhi,home,329,8,34,26,morning,1
+000805,chat,product,request,2025-04-19 12:18:00,2025-04-19 22:03:00,2025-04-20 01:26:00,Delhi,home,7994,15,39,31,evening,0
+000806,chat,delivery,complaint,2025-03-17 16:20:00,2025-03-19 01:02:00,2025-03-19 01:27:00,Mumbai,home,"₹1,450",,17,30,night,1
+000807,chat,product,complaint,2025-01-16 08:37:00,2025-01-17 00:06:00,2025-01-17 00:44:00,Hyderabad,clothing,4670,8,5,54,night,1
+000808,email,refund,request,2025-02-24 07:05:00,2025-02-25 13:59:00,,Hyderabad,home,7285,,9,3,morning,0
+000809,chat,delivery,complaint,2025-05-19 11:26:00,2025-05-21 16:53:00,2025-05-21 19:18:00,Hyderabad,home,6488,15,14,52,evening,0
+000810,phone,product,complaint,2025-01-07 03:14:00,2025-01-08 07:24:00,2025-01-08 08:19:00,,home,1227,,12,49,night,1
+000811,phone,product,follow up,2025-05-03 02:40:00,2025-05-03 09:34:00,2025-05-03 11:21:00,Mumbai,electronics,5979,,9,48,morning,1
+000812,chat,refund,follow up,2025-04-06 01:39:00,2025-04-08 04:44:00,2025-04-08 07:26:00,Delhi,clothing,3080,,6,25,night,0
+000813,email,delivery,complaint,2025-02-09 10:21:00,2025-02-09 15:47:00,2025-02-09 17:33:00,,electronics,6860,8,8,31,morning,1
+000814,phone,delivery,follow up,2025-04-19 01:17:00,2025-04-20 00:04:00,2025-04-20 01:36:00,,home,6924,15,26,22,night,0
+000815,phone,delivery,request,2025-04-27 05:39:00,2025-04-27 05:52:00,2025-04-27 06:10:00,,home,7640,15,20,15,night,1
+000816,email,delivery,request,2025-01-07 00:03:00,2025-01-07 08:53:00,2025-01-07 10:41:00,Mumbai,clothing,3662,,2,52,morning,1
+000817,chat,refund,complaint,2025-01-15 18:43:00,2025-01-17 14:26:00,2025-01-17 17:38:00,Mumbai,clothing,1625,,22,30,morning,1
+000818,phone,product,follow up,2025-04-03 11:09:00,2025-04-07 00:14:00,2025-04-07 02:44:00,,home,1088,,33,43,night,1
+000819,phone,refund,request,2025-05-19 18:20:00,2025-05-22 23:49:00,2025-05-23 03:23:00,Delhi,home,unknown,,17,6,evening,0
+000820,chat,refund,complaint,2025-01-04 07:53:00,2025-01-04 17:54:00,2025-01-04 18:25:00,Delhi,clothing,7935,15,13,47,evening,1
+000821,chat,product,request,2025-04-03 10:56:00,2025-04-03 14:34:00,2025-04-03 14:37:00,Hyderabad,home,4732,15,11,39,morning,1
+000822,chat,product,request,2025-01-19 23:04:00,2025-01-21 08:59:00,2025-01-21 11:11:00,Delhi,clothing,2879,,15,59,morning,1
+000823,phone,delivery,follow up,2025-04-01 07:05:00,2025-04-04 00:22:00,2025-04-04 01:05:00,Mumbai,electronics,3649,,11,8,night,1
+000824,chat,product,request,2025-03-28 13:42:00,2025-03-31 16:24:00,2025-03-31 18:46:00,Hyderabad,clothing,1465,8,37,32,evening,1
+000825,email,delivery,follow up,2025-01-13 13:28:00,2025-01-16 23:48:00,2025-01-17 03:25:00,Delhi,clothing,4608,,39,31,evening,1
+000826,phone,delivery,complaint,2025-04-05 13:05:00,2025-04-06 23:24:00,2025-04-07 00:45:00,Mumbai,clothing,3462,,14,32,evening,0
+000827,chat,refund,complaint,2025-05-05 14:06:00,2025-05-06 07:02:00,2025-05-06 09:14:00,Mumbai,electronics,6404,15,37,4,night,0
+000828,phone,refund,complaint,2025-04-30 22:08:00,2025-05-01 00:55:00,2025-05-01 03:38:00,Mumbai,clothing,267,15,34,28,night,0
+000829,chat,delivery,request,2025-01-05 00:39:00,2025-01-05 15:28:00,2025-01-05 16:04:00,Mumbai,clothing,7460,15,3,18,morning,1
+000830,phone,delivery,request,2025-02-04 03:43:00,2025-02-04 10:23:00,2025-02-04 13:58:00,,electronics,579,8,20,37,morning,0
+000831,phone,product,complaint,2025-02-03 10:45:00,2025-02-07 00:51:00,2025-02-07 01:40:00,Delhi,home,3397,15,26,14,night,1
+000832,email,delivery,follow up,2025-03-04 22:58:00,2025-03-06 01:55:00,2025-03-06 05:09:00,,home,unknown,8,17,26,night,0
+000833,phone,product,complaint,2025-01-20 20:44:00,2025-01-24 07:04:00,2025-01-24 09:42:00,Hyderabad,clothing,5771,15,18,37,night,0
+000834,email,delivery,request,2025-04-29 15:49:00,2025-05-01 23:12:00,2025-05-01 23:46:00,Delhi,home,5299,,20,4,evening,1
+000835,chat,refund,complaint,2025-04-18 21:13:00,2025-04-21 03:11:00,2025-04-21 06:05:00,,home,1654,,27,47,night,1
+000836,chat,product,follow up,2025-04-23 06:29:00,2025-04-25 04:03:00,2025-04-25 04:50:00,Hyderabad,home,3976,15,12,43,night,1
+000837,chat,delivery,complaint,2025-01-28 12:40:00,2025-01-31 22:37:00,2025-02-01 01:01:00,Delhi,electronics,4322,15,24,4,evening,1
+000838,chat,delivery,request,2025-01-03 00:34:00,2025-01-03 05:04:00,2025-01-03 08:54:00,Delhi,clothing,3764,,10,4,night,0
+000839,chat,delivery,follow up,2025-05-07 11:27:00,2025-05-07 20:52:00,2025-05-08 00:40:00,,electronics,272,,35,51,evening,0
+000840,email,refund,complaint,2025-02-10 03:01:00,2025-02-11 21:27:00,2025-02-12 00:56:00,,home,1507,,4,17,evening,0
+000841,email,delivery,follow up,2025-04-02 03:33:00,2025-04-03 19:05:00,2025-04-03 21:04:00,Delhi,clothing,4079,8,3,51,evening,1
+000842,phone,delivery,follow up,2025-05-07 07:27:00,2025-05-09 14:05:00,2025-05-09 16:19:00,Delhi,clothing,2157,8,2,30,morning,1
+000843,email,delivery,request,2025-01-06 00:32:00,2025-01-09 02:21:00,2025-01-09 03:33:00,,clothing,4408,,14,21,night,1
+000844,phone,refund,complaint,2025-01-01 18:14:00,2025-01-04 05:03:00,2025-01-04 08:44:00,Delhi,electronics,1393,15,24,17,night,0
+000845,email,delivery,request,2025-01-01 18:05:00,2025-01-02 19:57:00,2025-01-02 21:52:00,Hyderabad,electronics,unknown,15,39,39,evening,1
+000846,phone,delivery,follow up,2025-01-22 17:05:00,2025-01-24 01:55:00,2025-01-24 05:00:00,Delhi,clothing,1588,15,18,7,night,0
+000847,phone,delivery,complaint,2025-01-08 04:11:00,2025-01-11 07:27:00,2025-01-11 08:53:00,Delhi,electronics,5230,,8,24,night,1
+000848,email,refund,follow up,2025-04-24 21:16:00,2025-04-25 17:32:00,2025-04-25 20:29:00,Mumbai,home,6709,,15,21,evening,0
+000849,email,delivery,follow up,2025-03-26 03:45:00,2025-03-28 06:15:00,2025-03-28 07:09:00,Delhi,home,2931,15,5,10,night,1
+000850,phone,refund,request,2025-05-17 02:49:00,2025-05-19 08:46:00,2025-05-19 11:42:00,Delhi,electronics,1201,,19,21,morning,1
+000851,chat,delivery,follow up,2025-04-22 07:36:00,2025-04-25 10:40:00,2025-04-25 10:51:00,,home,145,,29,32,morning,1
+000852,chat,refund,complaint,2025-05-14 18:37:00,2025-05-17 18:05:00,2025-05-17 18:31:00,Delhi,home,2948,,2,40,evening,1
+000853,chat,delivery,request,2025-02-03 03:10:00,2025-02-05 01:43:00,2025-02-05 03:08:00,Mumbai,home,1012,,31,6,night,1
+000854,chat,product,follow up,2025-02-09 23:19:00,2025-02-11 06:20:00,2025-02-11 08:16:00,,home,7066,8,9,52,night,1
+000855,email,product,follow up,2025-04-28 23:21:00,2025-04-30 12:14:00,2025-04-30 15:05:00,Delhi,clothing,7787,,27,52,morning,1
+000856,email,product,request,2025-02-04 00:16:00,2025-02-05 17:31:00,2025-02-05 18:57:00,Hyderabad,home,7846,,32,41,evening,1
+000857,chat,product,complaint,2025-01-08 22:46:00,2025-01-09 20:48:00,2025-01-09 20:53:00,,clothing,7386,,31,55,evening,1
+000858,email,refund,follow up,2025-04-03 22:26:00,2025-04-06 13:02:00,2025-04-06 14:20:00,Hyderabad,electronics,unknown,,27,26,morning,1
+000859,email,delivery,request,2025-04-22 05:52:00,2025-04-23 02:50:00,2025-04-23 04:35:00,Hyderabad,home,2668,8,28,49,night,1
+000860,phone,delivery,follow up,2025-05-15 11:19:00,2025-05-18 04:14:00,2025-05-18 06:24:00,,electronics,3627,8,8,43,night,1
+000861,email,product,complaint,2025-05-09 20:39:00,2025-05-12 23:50:00,2025-05-13 02:24:00,,clothing,2144,,6,34,evening,1
+000862,email,delivery,complaint,2025-01-17 16:46:00,2025-01-21 16:57:00,2025-01-21 17:57:00,Delhi,clothing,6737,,15,11,evening,1
+000863,phone,product,follow up,2025-04-18 05:41:00,2025-04-18 17:43:00,2025-04-18 20:09:00,Hyderabad,clothing,3547,,24,33,evening,0
+000864,email,refund,follow up,2025-04-28 12:25:00,2025-05-01 16:25:00,2025-05-01 18:56:00,,home,3142,8,25,54,evening,1
+000865,email,refund,complaint,2025-04-07 23:04:00,2025-04-08 07:49:00,2025-04-08 10:55:00,Mumbai,home,5550,,31,59,night,0
+000866,chat,refund,request,2025-04-24 20:39:00,2025-04-26 06:29:00,2025-04-26 08:34:00,Delhi,clothing,3052,8,13,27,night,1
+000867,chat,delivery,request,2025-04-27 09:16:00,2025-04-28 03:01:00,2025-04-28 06:15:00,Delhi,electronics,2918,,34,15,night,0
+000868,chat,delivery,follow up,2025-03-04 00:30:00,2025-03-04 16:52:00,2025-03-04 17:45:00,,clothing,1895,,18,45,evening,1
+000869,email,refund,follow up,2025-01-06 13:50:00,2025-01-07 07:30:00,2025-01-07 10:21:00,Hyderabad,clothing,631,8,10,5,night,0
+000870,email,product,follow up,2025-03-05 08:38:00,2025-03-05 13:11:00,2025-03-05 13:22:00,,clothing,400,,29,9,morning,1
+000871,email,product,request,2025-01-29 00:36:00,2025-02-01 10:56:00,2025-02-01 11:21:00,Mumbai,clothing,-12,,5,34,morning,1
+000872,chat,delivery,complaint,2025-01-16 19:05:00,2025-01-17 01:21:00,2025-01-17 04:48:00,,home,7962,,16,59,night,0
+000873,phone,refund,follow up,2025-01-18 08:24:00,2025-01-20 00:21:00,2025-01-20 02:15:00,Mumbai,clothing,2158,,31,20,night,1
+000874,email,product,complaint,2025-04-07 20:34:00,2025-04-10 18:31:00,2025-04-10 21:00:00,Delhi,electronics,5164,8,31,27,evening,1
+000875,phone,product,complaint,2025-03-12 01:46:00,2025-03-16 04:48:00,2025-03-16 07:13:00,Mumbai,home,2666,,11,20,night,1
+000876,phone,refund,complaint,2025-03-16 23:27:00,2025-03-20 12:50:00,2025-03-20 15:37:00,,electronics,2491,,7,26,morning,0
+000877,phone,refund,follow up,2025-04-14 11:57:00,2025-04-15 01:48:00,2025-04-15 02:47:00,,electronics,1387,,2,1,night,0
+000878,email,delivery,follow up,2025-03-18 03:33:00,2025-03-22 06:19:00,2025-03-22 07:02:00,Mumbai,home,4551,,4,36,night,1
+000879,chat,delivery,request,2025-03-29 12:02:00,2025-04-01 05:26:00,2025-04-01 05:37:00,,clothing,5304,8,33,36,night,1
+000880,phone,refund,follow up,2025-01-12 22:44:00,2025-01-13 16:49:00,2025-01-13 20:16:00,Hyderabad,electronics,2866,15,31,19,evening,0
+000881,phone,product,complaint,2025-04-29 05:06:00,2025-05-01 02:03:00,2025-05-01 02:57:00,Delhi,clothing,4260,,20,16,night,1
+000882,chat,delivery,follow up,2025-03-04 07:56:00,2025-03-08 03:44:00,2025-03-08 06:02:00,Mumbai,electronics,3861,8,23,45,night,1
+000883,email,delivery,request,2025-01-22 13:22:00,2025-01-24 04:45:00,2025-01-24 06:34:00,Mumbai,electronics,2239,,13,12,night,1
+000884,email,refund,request,2025-04-23 23:05:00,2025-04-24 17:34:00,2025-04-24 18:13:00,Mumbai,clothing,unknown,,8,3,evening,1
+000885,chat,product,follow up,2025-04-13 00:44:00,2025-04-16 16:15:00,2025-04-16 17:54:00,Delhi,electronics,4475,8,1,3,evening,0
+000886,chat,refund,follow up,2025-01-08 08:45:00,2025-01-12 08:03:00,2025-01-12 08:23:00,Delhi,electronics,620,,27,53,morning,1
+000887,email,product,complaint,2025-01-27 19:28:00,2025-01-31 21:01:00,2025-01-31 21:44:00,,electronics,3992,,2,22,evening,1
+000888,email,delivery,complaint,2025-01-03 04:29:00,2025-01-07 04:03:00,2025-01-07 04:37:00,Mumbai,electronics,3176,,5,7,night,1
+000889,phone,product,follow up,2025-02-07 14:31:00,2025-02-11 05:49:00,2025-02-11 09:07:00,Delhi,home,6388,,31,52,night,0
+000890,email,refund,follow up,2025-01-14 21:16:00,2025-01-16 18:48:00,2025-01-16 21:04:00,Mumbai,home,2522,,23,9,evening,0
+000891,chat,refund,complaint,2025-04-09 14:20:00,2025-04-10 09:41:00,2025-04-10 13:23:00,Hyderabad,home,7652,,20,20,morning,0
+000892,email,product,request,2025-03-14 13:50:00,2025-03-17 03:36:00,2025-03-17 05:21:00,Mumbai,home,4958,8,9,2,night,1
+000893,phone,product,follow up,2025-05-17 03:20:00,2025-05-18 01:32:00,2025-05-18 02:21:00,Mumbai,electronics,1132,15,6,41,night,1
+000894,phone,delivery,follow up,2025-04-15 02:04:00,2025-04-17 01:28:00,2025-04-17 03:54:00,Delhi,clothing,3286,,19,42,night,1
+000895,email,refund,complaint,2025-03-26 22:28:00,2025-03-29 16:07:00,2025-03-29 19:50:00,,clothing,7082,,14,45,evening,0
+000896,email,product,complaint,2025-03-12 17:42:00,2025-03-16 16:22:00,2025-03-16 18:30:00,Delhi,home,2111,15,21,16,evening,0
+000897,phone,delivery,follow up,2025-01-08 13:40:00,2025-01-09 18:41:00,2025-01-09 18:46:00,,electronics,"₹1,450",,7,20,evening,1
+000898,email,product,follow up,2025-01-10 18:00:00,2025-01-11 19:18:00,2025-01-11 20:31:00,Delhi,clothing,6288,,10,56,evening,1
+000899,phone,product,complaint,2025-03-27 14:21:00,2025-03-30 15:52:00,2025-03-30 19:34:00,Mumbai,electronics,5571,15,5,49,morning,0
+000900,email,product,follow up,2025-01-01 14:35:00,2025-01-01 15:23:00,2025-01-01 17:27:00,Hyderabad,home,813,15,17,3,morning,1
+000901,phone,product,request,2025-01-06 21:10:00,2025-01-09 05:52:00,2025-01-09 09:40:00,,home,3056,8,11,41,night,1
+000902,phone,product,request,2025-01-31 10:27:00,2025-02-03 13:05:00,2025-02-03 15:07:00,Mumbai,home,2850,8,9,48,morning,1
+000903,email,delivery,complaint,2025-05-03 19:09:00,2025-05-06 02:18:00,2025-05-06 02:21:00,Mumbai,home,2816,8,22,33,night,1
+000904,email,refund,follow up,2025-03-05 17:46:00,2025-03-07 08:15:00,2025-03-07 11:44:00,,electronics,7044,,20,38,morning,0
+000905,phone,delivery,request,2025-04-09 13:15:00,2025-04-13 00:07:00,2025-04-13 03:10:00,Mumbai,clothing,144,15,9,1,night,0
+000906,phone,product,complaint,2025-02-27 03:52:00,2025-02-28 17:04:00,2025-02-28 19:55:00,,clothing,4358,,28,2,evening,0
+000907,chat,product,complaint,2025-01-25 01:05:00,2025-01-28 00:11:00,2025-01-28 04:03:00,,home,7859,,14,3,night,0
+000908,phone,delivery,follow up,2025-02-21 13:11:00,2025-02-23 11:41:00,2025-02-23 12:28:00,Delhi,home,7016,8,14,10,morning,1
+000909,email,product,request,2025-01-13 17:44:00,2025-01-13 20:33:00,,Delhi,electronics,4891,15,19,59,evening,0
+000910,email,refund,complaint,2025-04-17 23:30:00,2025-04-20 04:37:00,2025-04-20 05:33:00,Mumbai,electronics,unknown,15,6,38,night,1
+000911,email,delivery,request,2025-01-26 11:46:00,2025-01-26 16:52:00,2025-01-26 20:44:00,Hyderabad,electronics,3278,8,17,47,evening,0
+000912,phone,delivery,follow up,2025-02-22 06:35:00,2025-02-26 03:41:00,2025-02-26 04:27:00,,electronics,4929,,23,18,night,1
+000913,phone,product,complaint,2025-05-17 02:45:00,2025-05-19 14:58:00,2025-05-19 17:10:00,,clothing,4395,,6,56,morning,1
+000914,email,refund,follow up,2025-03-24 05:12:00,2025-03-25 18:30:00,2025-03-25 21:39:00,Hyderabad,home,473,,23,12,evening,0
+000915,phone,refund,request,2025-03-05 16:32:00,2025-03-07 17:14:00,2025-03-07 17:33:00,,electronics,420,,2,54,evening,1
+000916,chat,delivery,request,2025-03-17 10:02:00,2025-03-20 00:00:00,2025-03-20 00:16:00,,electronics,7185,,24,2,night,1
+000917,chat,refund,follow up,2025-04-19 21:36:00,2025-04-20 23:44:00,2025-04-21 03:08:00,Mumbai,clothing,1471,,2,2,evening,0
+000918,email,delivery,complaint,2025-02-05 08:16:00,2025-02-06 13:13:00,2025-02-06 13:28:00,Delhi,home,2903,,7,5,morning,1
+000919,phone,delivery,complaint,2025-03-30 09:21:00,2025-04-01 03:18:00,2025-04-01 05:45:00,Delhi,electronics,5024,15,14,47,night,0
+000920,email,product,request,2025-05-02 04:58:00,2025-05-03 06:56:00,2025-05-03 10:41:00,Delhi,electronics,4646,8,24,16,night,1
+000921,email,product,request,2025-03-21 12:02:00,2025-03-24 15:51:00,2025-03-24 18:18:00,,home,4162,,29,27,morning,1
+000922,phone,refund,complaint,2025-03-04 00:28:00,2025-03-04 10:59:00,2025-03-04 12:54:00,,home,7835,,19,28,morning,0
+000923,chat,refund,request,2025-01-21 03:46:00,2025-01-24 14:27:00,2025-01-24 16:07:00,Delhi,electronics,-12,,6,47,morning,1
+000924,phone,refund,request,2025-02-04 11:37:00,2025-02-05 22:34:00,2025-02-06 01:07:00,Hyderabad,home,7540,,16,21,evening,1
+000925,chat,refund,follow up,2025-05-12 09:24:00,2025-05-14 17:35:00,2025-05-14 19:52:00,,electronics,5304,8,31,1,evening,0
+000926,phone,product,follow up,2025-03-17 04:11:00,2025-03-17 20:05:00,2025-03-17 22:05:00,,electronics,7835,15,4,23,evening,1
+000927,phone,refund,request,2025-02-11 20:28:00,2025-02-13 11:06:00,2025-02-13 11:43:00,Delhi,home,4851,8,28,18,morning,1
+000928,chat,refund,request,2025-02-28 02:33:00,2025-03-03 06:03:00,2025-03-03 08:42:00,Delhi,home,4379,,16,44,night,0
+000929,chat,product,request,2025-03-22 06:43:00,2025-03-23 09:54:00,2025-03-23 12:51:00,Mumbai,clothing,6540,,1,45,morning,1
+000930,phone,product,follow up,2025-03-16 15:49:00,2025-03-17 05:11:00,2025-03-17 08:01:00,Hyderabad,clothing,6963,,28,6,night,1
+000931,phone,refund,request,2025-04-08 04:35:00,2025-04-10 08:51:00,2025-04-10 09:09:00,Mumbai,electronics,639,15,2,47,morning,1
+000932,phone,refund,request,2025-02-05 18:18:00,2025-02-06 10:41:00,2025-02-06 13:29:00,Delhi,clothing,7293,8,15,5,morning,0
+000933,email,delivery,follow up,2025-04-01 04:06:00,2025-04-02 11:41:00,2025-04-02 14:36:00,,home,5558,,8,37,morning,1
+000934,chat,delivery,request,2025-03-03 11:35:00,2025-03-05 08:43:00,2025-03-05 09:27:00,Mumbai,electronics,7191,,23,23,morning,1
+000935,phone,product,request,2025-05-11 15:18:00,2025-05-13 23:46:00,2025-05-14 03:09:00,,electronics,5753,15,3,18,evening,1
+000936,phone,delivery,follow up,2025-01-22 22:24:00,2025-01-25 14:23:00,2025-01-25 16:29:00,Mumbai,clothing,unknown,15,4,29,morning,1
+000937,email,refund,request,2025-01-21 14:47:00,2025-01-24 10:30:00,2025-01-24 12:23:00,Mumbai,electronics,2273,,21,19,morning,1
+000938,phone,delivery,follow up,2025-03-06 02:51:00,2025-03-09 15:18:00,2025-03-09 18:11:00,,electronics,1582,,39,47,morning,0
+000939,email,delivery,follow up,2025-03-12 14:30:00,2025-03-12 21:15:00,2025-03-12 23:17:00,Mumbai,electronics,1645,,2,58,evening,1
+000940,chat,delivery,follow up,2025-04-06 22:55:00,2025-04-08 11:15:00,2025-04-08 13:26:00,Delhi,electronics,2092,,18,49,morning,0
+000941,phone,delivery,follow up,2025-02-26 02:46:00,2025-02-26 03:02:00,2025-02-26 04:17:00,,clothing,1789,8,32,26,night,1
+000942,phone,product,complaint,2025-05-07 21:43:00,2025-05-07 22:49:00,2025-05-08 02:31:00,Hyderabad,home,3588,,12,30,evening,0
+000943,phone,product,request,2025-03-07 20:33:00,2025-03-08 17:54:00,2025-03-08 21:46:00,Mumbai,clothing,1665,,20,27,evening,0
+000944,email,refund,request,2025-01-18 23:07:00,2025-01-21 10:59:00,2025-01-21 11:31:00,Hyderabad,electronics,1349,,33,47,morning,1
+000945,chat,delivery,request,2025-01-17 13:23:00,2025-01-21 06:51:00,2025-01-21 09:47:00,Mumbai,electronics,4237,,29,33,night,1
+000946,chat,product,complaint,2025-05-16 04:41:00,2025-05-19 10:04:00,2025-05-19 10:10:00,Delhi,electronics,6367,8,12,28,morning,1
+000947,phone,delivery,complaint,2025-01-19 14:58:00,2025-01-22 07:39:00,2025-01-22 09:08:00,,clothing,1171,,30,25,night,1
+000948,email,delivery,complaint,2025-05-12 15:30:00,2025-05-15 21:21:00,2025-05-16 01:13:00,,clothing,4139,,27,23,evening,0
+000949,phone,refund,follow up,2025-02-08 14:55:00,2025-02-09 08:15:00,2025-02-09 08:57:00,,home,"₹1,450",8,20,33,morning,1
+000950,chat,refund,follow up,2025-01-13 23:21:00,2025-01-17 11:21:00,2025-01-17 12:52:00,,home,5674,8,18,41,morning,1
+000951,email,product,follow up,2025-02-12 07:40:00,2025-02-16 00:42:00,2025-02-16 01:35:00,,home,930,15,37,26,night,0
+000952,email,product,request,2025-03-27 08:59:00,2025-03-27 18:38:00,2025-03-27 21:33:00,,electronics,5896,15,35,48,evening,0
+000953,chat,product,follow up,2025-03-01 10:20:00,2025-03-03 09:25:00,2025-03-03 11:16:00,Delhi,electronics,312,15,39,49,morning,1
+000954,email,refund,follow up,2025-04-20 02:36:00,2025-04-23 13:37:00,2025-04-23 15:59:00,,home,1971,,27,26,morning,0
+000955,phone,refund,request,2025-03-26 20:37:00,2025-03-28 20:18:00,2025-03-29 00:04:00,Hyderabad,clothing,2622,15,15,54,evening,0
+000956,email,refund,complaint,2025-02-25 15:56:00,2025-03-01 04:00:00,2025-03-01 06:05:00,Hyderabad,clothing,6838,,5,11,night,0
+000957,chat,delivery,complaint,2025-03-30 03:25:00,2025-04-03 00:58:00,2025-04-03 03:54:00,,home,1615,15,5,55,night,1
+000958,chat,delivery,request,2025-05-15 22:12:00,2025-05-17 21:45:00,2025-05-17 22:09:00,Hyderabad,clothing,6281,,38,18,evening,1
+000959,phone,product,complaint,2025-02-27 04:42:00,2025-02-27 10:48:00,2025-02-27 11:40:00,Hyderabad,clothing,7910,,15,34,morning,1
+000960,email,product,request,2025-01-22 07:28:00,2025-01-23 17:34:00,2025-01-23 21:21:00,Mumbai,electronics,7683,8,5,17,evening,0
+000961,email,refund,complaint,2025-02-26 18:36:00,2025-02-27 16:14:00,2025-02-27 19:40:00,Hyderabad,electronics,2493,,9,27,evening,0
+000962,email,product,complaint,2025-04-27 16:22:00,2025-04-29 15:51:00,2025-04-29 18:28:00,Delhi,home,unknown,,1,21,morning,1
+000963,phone,refund,request,2025-01-31 05:25:00,2025-02-02 16:03:00,2025-02-02 17:34:00,,clothing,1854,15,21,42,evening,0
+000964,chat,refund,follow up,2025-05-12 19:48:00,2025-05-14 18:16:00,2025-05-14 19:04:00,Mumbai,electronics,6173,,24,5,evening,1
+000965,email,delivery,request,2025-03-23 17:01:00,2025-03-24 12:41:00,2025-03-24 16:05:00,Delhi,electronics,1654,15,15,50,morning,1
+000966,chat,refund,complaint,2025-03-25 13:14:00,2025-03-26 19:27:00,2025-03-26 22:35:00,,electronics,5200,,30,54,evening,0
+000967,email,delivery,request,2025-02-14 00:48:00,2025-02-16 20:48:00,2025-02-16 21:46:00,,electronics,3053,15,19,34,evening,1
+000968,email,delivery,request,2025-05-08 20:11:00,2025-05-08 23:02:00,2025-05-09 01:23:00,,home,6158,8,38,33,evening,1
+000969,phone,refund,request,2025-01-06 00:11:00,2025-01-06 21:43:00,2025-01-07 00:11:00,Mumbai,electronics,4886,8,30,42,evening,0
+000970,chat,delivery,request,2025-02-11 11:34:00,2025-02-15 04:49:00,2025-02-15 06:44:00,Hyderabad,electronics,4725,8,3,12,night,0
+000971,phone,delivery,request,2025-02-28 02:40:00,2025-02-28 12:43:00,2025-02-28 16:25:00,,electronics,6277,,11,45,morning,1
+000972,chat,product,follow up,2025-03-08 06:55:00,2025-03-10 00:29:00,2025-03-10 00:59:00,,electronics,7643,15,30,13,night,0
+000973,chat,refund,follow up,2025-03-07 20:26:00,2025-03-08 17:15:00,2025-03-08 18:17:00,Delhi,home,2980,15,21,40,evening,1
+000974,email,refund,follow up,2025-01-21 13:04:00,2025-01-21 23:40:00,2025-01-22 00:03:00,,home,4277,8,30,19,evening,1
+000975,email,delivery,request,2025-02-01 07:58:00,2025-02-03 02:20:00,2025-02-03 05:06:00,Delhi,clothing,unknown,15,14,45,night,1
+000976,chat,refund,request,2025-01-14 05:28:00,2025-01-16 09:41:00,2025-01-16 12:15:00,Mumbai,clothing,6602,15,2,47,morning,0
+000977,chat,product,complaint,2025-03-21 12:11:00,2025-03-22 05:56:00,2025-03-22 09:52:00,,home,3908,8,31,13,night,0
+000978,chat,refund,request,2025-02-18 17:33:00,2025-02-19 01:28:00,2025-02-19 03:38:00,Mumbai,home,3058,,31,37,night,1
+000979,chat,delivery,request,2025-03-20 13:54:00,2025-03-21 03:30:00,2025-03-21 04:06:00,Hyderabad,electronics,6787,15,25,30,night,1
+000980,chat,product,follow up,2025-03-23 21:42:00,2025-03-26 14:54:00,2025-03-26 16:42:00,Mumbai,clothing,7630,,16,18,morning,1
+000981,email,refund,request,2025-04-08 12:00:00,2025-04-12 02:03:00,2025-04-12 02:25:00,Delhi,home,4595,,1,35,night,1
+000982,email,refund,follow up,2025-03-17 23:27:00,2025-03-18 17:36:00,2025-03-18 20:17:00,Mumbai,clothing,917,15,29,59,evening,0
+000983,email,product,complaint,2025-03-31 23:49:00,2025-04-02 07:58:00,2025-04-02 10:40:00,Delhi,clothing,2390,15,26,1,night,0
+000984,phone,delivery,request,2025-03-23 13:10:00,2025-03-24 23:39:00,2025-03-25 03:04:00,,home,3757,,27,57,evening,0
+000985,chat,refund,complaint,2025-04-01 14:46:00,2025-04-03 02:56:00,2025-04-03 04:18:00,,electronics,5658,,7,51,night,0
+000986,chat,refund,follow up,2025-03-27 15:28:00,2025-03-28 16:01:00,2025-03-28 17:16:00,Hyderabad,clothing,5391,,29,32,evening,0
+000987,chat,product,follow up,2025-02-13 22:02:00,2025-02-14 03:43:00,2025-02-14 04:01:00,,home,6578,15,29,36,night,1
+000988,chat,product,follow up,2025-02-04 04:56:00,2025-02-06 09:31:00,2025-02-06 11:11:00,Hyderabad,home,"₹1,450",,34,22,morning,1
+000989,email,delivery,follow up,2025-04-20 08:46:00,2025-04-21 20:36:00,2025-04-21 22:30:00,Delhi,electronics,3776,,23,8,evening,1
+000990,chat,delivery,request,2025-02-17 14:20:00,2025-02-19 00:40:00,2025-02-19 03:41:00,Delhi,home,5638,,29,34,night,1
+000991,phone,product,request,2025-03-18 06:28:00,2025-03-19 09:04:00,2025-03-19 12:05:00,Mumbai,home,7898,,16,49,morning,1
+000992,chat,refund,complaint,2025-01-28 08:34:00,2025-02-01 05:30:00,2025-02-01 06:04:00,Mumbai,clothing,1224,,28,14,night,1
+000993,email,refund,request,2025-03-01 22:03:00,2025-03-04 11:09:00,2025-03-04 12:18:00,Mumbai,clothing,7044,,28,43,morning,1
+000994,phone,product,complaint,2025-03-15 13:32:00,2025-03-17 07:29:00,2025-03-17 09:32:00,,home,161,,31,45,night,1
+000995,phone,refund,follow up,2025-03-28 22:42:00,2025-03-29 19:22:00,2025-03-29 20:43:00,,clothing,1655,,34,45,evening,1
+000996,email,product,complaint,2025-03-15 02:35:00,2025-03-18 10:43:00,2025-03-18 10:50:00,Hyderabad,home,6791,,1,21,morning,1
+000997,phone,delivery,follow up,2025-02-20 02:11:00,2025-02-23 19:02:00,2025-02-23 22:25:00,,clothing,6315,,31,24,evening,1
+000998,chat,product,follow up,2025-05-14 13:54:00,2025-05-14 17:17:00,2025-05-14 20:12:00,Mumbai,home,7784,8,31,25,evening,1
+000999,email,refund,follow up,2025-03-13 05:07:00,2025-03-17 02:05:00,2025-03-17 04:10:00,,clothing,4847,15,22,51,night,1
+001000,phone,product,follow up,2025-04-23 06:20:00,2025-04-26 04:19:00,2025-04-26 05:35:00,Mumbai,electronics,4966,15,21,54,night,1
+001001,chat,refund,request,2025-04-13 07:41:00,2025-04-13 17:48:00,2025-04-13 21:10:00,Mumbai,electronics,unknown,,29,25,evening,0
+001002,phone,refund,follow up,2025-03-19 13:03:00,2025-03-22 16:24:00,2025-03-22 16:33:00,,home,4142,,18,58,evening,1
+001003,phone,product,follow up,2025-05-04 02:40:00,2025-05-04 13:33:00,2025-05-04 15:20:00,Hyderabad,home,4160,15,17,34,morning,1
+001004,phone,delivery,request,2025-01-18 19:33:00,2025-01-19 00:47:00,2025-01-19 03:59:00,Hyderabad,home,2410,15,32,23,night,1
+001005,phone,product,complaint,2025-05-08 22:11:00,2025-05-09 09:51:00,2025-05-09 13:39:00,,clothing,6841,,31,1,morning,1
+001006,chat,refund,follow up,2025-04-29 02:05:00,2025-05-01 00:09:00,2025-05-01 01:10:00,Hyderabad,clothing,2917,,9,37,night,1
+001007,chat,refund,request,2025-03-11 22:46:00,2025-03-14 12:47:00,2025-03-14 15:23:00,,electronics,4925,,33,39,morning,0
+001008,phone,delivery,complaint,2025-04-12 20:38:00,2025-04-14 13:27:00,2025-04-14 14:13:00,Mumbai,electronics,5387,15,13,58,morning,1
+001009,email,product,request,2025-03-14 06:15:00,2025-03-14 18:35:00,2025-03-14 19:03:00,Mumbai,electronics,4347,8,6,43,evening,1
+001010,email,delivery,follow up,2025-02-07 07:52:00,2025-02-08 03:55:00,,Hyderabad,home,4930,,35,2,night,1
+001011,phone,product,follow up,2025-04-22 02:14:00,2025-04-25 15:29:00,2025-04-25 19:01:00,Delhi,home,485,8,10,34,morning,0
+001012,email,product,follow up,2025-02-04 03:44:00,2025-02-08 04:00:00,2025-02-08 06:45:00,Mumbai,electronics,2596,,8,44,night,1
+001013,phone,product,complaint,2025-02-13 16:10:00,2025-02-16 19:38:00,2025-02-16 21:35:00,Mumbai,electronics,3641,,11,30,evening,1
+001014,chat,delivery,complaint,2025-03-14 02:58:00,2025-03-14 13:27:00,2025-03-14 14:35:00,Delhi,home,"₹1,450",,20,26,morning,0
+001015,chat,product,follow up,2025-04-27 07:16:00,2025-04-30 17:16:00,2025-04-30 17:50:00,Hyderabad,home,7273,15,7,48,evening,1
+001016,chat,delivery,complaint,2025-02-23 07:45:00,2025-02-26 05:00:00,2025-02-26 06:05:00,Hyderabad,electronics,7187,,7,37,night,1
+001017,email,product,complaint,2025-03-10 15:08:00,2025-03-12 19:49:00,2025-03-12 20:26:00,Mumbai,clothing,5722,15,16,41,evening,1
+001018,email,delivery,complaint,2025-01-06 18:53:00,2025-01-07 09:20:00,2025-01-07 10:05:00,Mumbai,electronics,2883,,9,28,morning,1
+001019,phone,delivery,follow up,2025-01-17 02:11:00,2025-01-21 05:51:00,2025-01-21 08:36:00,Mumbai,clothing,502,,8,17,night,0
+001020,chat,delivery,request,2025-01-08 18:29:00,2025-01-10 14:50:00,2025-01-10 15:22:00,Delhi,electronics,6065,,36,31,morning,1
+001021,email,delivery,request,2025-01-11 00:11:00,2025-01-11 04:45:00,2025-01-11 04:57:00,Mumbai,electronics,7083,15,24,57,night,1
+001022,email,product,follow up,2025-05-01 15:04:00,2025-05-02 12:11:00,2025-05-02 14:21:00,Mumbai,home,3968,,1,36,morning,1
+001023,email,product,follow up,2025-04-27 22:38:00,2025-04-29 14:51:00,2025-04-29 16:00:00,,home,6630,8,4,42,morning,0
+001024,chat,delivery,request,2025-04-25 03:37:00,2025-04-25 10:00:00,2025-04-25 11:49:00,Hyderabad,electronics,7452,,32,8,morning,1
+001025,phone,refund,request,2025-01-08 17:13:00,2025-01-10 01:43:00,2025-01-10 02:17:00,Delhi,home,4418,8,11,59,night,1
+001026,chat,delivery,complaint,2025-01-11 18:48:00,2025-01-13 17:43:00,2025-01-13 18:34:00,Hyderabad,home,1755,,6,15,evening,0
+001027,email,refund,complaint,2025-02-08 23:22:00,2025-02-12 22:14:00,2025-02-13 00:00:00,,electronics,-12,,26,58,evening,1
+001028,email,refund,complaint,2025-03-20 12:19:00,2025-03-20 21:06:00,2025-03-20 23:51:00,,home,6079,,33,27,evening,0
+001029,email,refund,request,2025-02-16 09:46:00,2025-02-18 19:31:00,2025-02-18 21:11:00,Hyderabad,home,4543,,16,55,evening,1
+001030,email,delivery,request,2025-03-09 17:12:00,2025-03-13 12:47:00,2025-03-13 14:57:00,Delhi,home,1314,,29,53,morning,1
+001031,chat,product,request,2025-01-25 00:38:00,2025-01-28 09:17:00,2025-01-28 11:22:00,Hyderabad,clothing,531,,17,45,morning,0
+001032,phone,delivery,complaint,2025-04-12 11:55:00,2025-04-16 08:25:00,2025-04-16 09:30:00,,clothing,7758,,5,55,morning,1
+001033,chat,delivery,follow up,2025-02-13 14:18:00,2025-02-14 07:28:00,2025-02-14 08:35:00,Hyderabad,electronics,2630,8,32,36,night,1
+001034,chat,refund,complaint,2025-01-10 05:48:00,2025-01-13 13:58:00,2025-01-13 15:40:00,,electronics,2683,,36,51,morning,0
+001035,email,product,follow up,2025-04-14 03:38:00,2025-04-18 05:30:00,2025-04-18 05:38:00,Delhi,clothing,5068,8,39,11,night,0
+001036,chat,refund,follow up,2025-05-06 09:17:00,2025-05-07 17:59:00,2025-05-07 20:43:00,Delhi,electronics,2979,,4,5,evening,0
+001037,email,product,follow up,2025-01-03 00:56:00,2025-01-05 02:52:00,2025-01-05 05:19:00,Hyderabad,home,7312,,23,33,night,0
+001038,phone,product,complaint,2025-03-02 15:34:00,2025-03-04 20:43:00,2025-03-04 21:57:00,,clothing,5479,,25,48,evening,1
+001039,email,product,follow up,2025-04-25 21:14:00,2025-04-27 22:41:00,2025-04-28 00:11:00,Delhi,home,2926,8,4,46,evening,1
+001040,chat,refund,follow up,2025-04-09 01:52:00,2025-04-10 06:57:00,2025-04-10 08:16:00,,home,"₹1,450",8,38,32,night,1
+001041,email,refund,complaint,2025-04-29 23:09:00,2025-05-04 00:14:00,2025-05-04 02:50:00,,electronics,6894,,5,31,night,0
+001042,chat,refund,follow up,2025-02-27 16:02:00,2025-03-03 15:41:00,2025-03-03 18:43:00,Mumbai,home,4774,,11,36,morning,0
+001043,chat,product,complaint,2025-02-21 16:52:00,2025-02-23 07:02:00,2025-02-23 07:28:00,,clothing,7355,,38,52,night,1
+001044,phone,refund,follow up,2025-04-09 11:55:00,2025-04-12 20:28:00,2025-04-12 22:07:00,,clothing,2826,,22,50,evening,1
+001045,email,product,complaint,2025-01-22 08:02:00,2025-01-23 23:53:00,2025-01-23 23:57:00,Mumbai,home,266,15,27,7,evening,1
+001046,email,refund,follow up,2025-02-03 06:04:00,2025-02-06 13:34:00,2025-02-06 15:23:00,,electronics,7203,,20,36,morning,0
+001047,email,refund,follow up,2025-03-25 10:48:00,2025-03-27 21:20:00,2025-03-27 22:20:00,Delhi,home,1991,,30,23,evening,1
+001048,phone,refund,request,2025-04-03 20:10:00,2025-04-05 19:16:00,2025-04-05 20:37:00,Hyderabad,home,6779,,4,48,evening,0
+001049,phone,product,follow up,2025-01-17 14:54:00,2025-01-18 03:51:00,2025-01-18 05:41:00,Mumbai,clothing,5707,,27,30,night,1
+001050,email,delivery,request,2025-03-12 14:22:00,2025-03-15 07:52:00,2025-03-15 09:10:00,Hyderabad,home,1931,8,3,59,night,1
+001051,phone,delivery,follow up,2025-02-20 16:23:00,2025-02-22 00:36:00,2025-02-22 02:11:00,Mumbai,electronics,6079,,8,26,night,1
+001052,chat,delivery,complaint,2025-03-11 16:28:00,2025-03-12 14:16:00,2025-03-12 17:19:00,Delhi,home,744,8,20,41,morning,0
+001053,chat,delivery,follow up,2025-05-14 02:45:00,2025-05-14 22:12:00,2025-05-15 01:26:00,Delhi,home,-12,,18,7,evening,0
+001054,email,delivery,follow up,2025-01-11 15:22:00,2025-01-15 17:33:00,2025-01-15 17:35:00,Delhi,home,2916,15,6,56,evening,1
+001055,email,delivery,request,2025-05-19 06:12:00,2025-05-19 16:40:00,2025-05-19 18:11:00,Delhi,home,5288,8,32,10,evening,1
+001056,email,refund,complaint,2025-03-04 10:35:00,2025-03-07 18:28:00,2025-03-07 21:51:00,Hyderabad,home,4322,,12,23,evening,1
+001057,phone,refund,follow up,2025-04-18 05:40:00,2025-04-21 20:18:00,2025-04-21 22:25:00,Delhi,clothing,4936,15,34,50,evening,1
+001058,chat,delivery,follow up,2025-02-28 22:54:00,2025-03-01 02:10:00,2025-03-01 03:00:00,,home,3862,15,1,58,night,1
+001059,email,refund,request,2025-02-13 04:32:00,2025-02-15 15:32:00,2025-02-15 17:54:00,Mumbai,home,5944,,10,29,morning,0
+001060,email,delivery,request,2025-04-18 00:39:00,2025-04-20 10:27:00,2025-04-20 11:02:00,Hyderabad,home,1364,,12,29,morning,1
+001061,phone,refund,request,2025-04-06 12:13:00,2025-04-08 00:11:00,2025-04-08 00:17:00,,home,5777,,24,3,night,1
+001062,email,product,complaint,2025-01-21 00:11:00,2025-01-23 18:54:00,2025-01-23 21:26:00,,clothing,495,8,16,58,evening,0
+001063,chat,refund,complaint,2025-04-08 23:21:00,2025-04-10 16:18:00,2025-04-10 18:22:00,,electronics,778,,7,1,evening,1
+001064,phone,refund,request,2025-04-15 14:15:00,2025-04-17 10:18:00,2025-04-17 13:19:00,Mumbai,home,5816,,23,2,morning,0
+001065,chat,delivery,request,2025-02-23 20:48:00,2025-02-25 16:02:00,2025-02-25 17:25:00,Hyderabad,electronics,1350,,38,28,evening,0
+001066,email,refund,complaint,2025-05-09 13:29:00,2025-05-12 21:35:00,2025-05-13 01:00:00,Mumbai,electronics,unknown,15,6,1,evening,0
+001067,phone,delivery,follow up,2025-03-31 00:17:00,2025-04-02 15:39:00,2025-04-02 17:20:00,,home,1148,,10,10,morning,0
+001068,phone,refund,request,2025-02-16 08:05:00,2025-02-17 22:05:00,2025-02-18 01:02:00,Delhi,clothing,1258,,19,38,evening,1
+001069,email,refund,follow up,2025-01-02 11:45:00,2025-01-06 08:26:00,2025-01-06 08:50:00,Mumbai,clothing,7466,,29,42,morning,1
+001070,email,product,request,2025-04-04 17:52:00,2025-04-08 02:06:00,2025-04-08 02:30:00,Mumbai,clothing,1500,8,6,18,night,1
+001071,phone,product,request,2025-01-30 00:51:00,2025-02-02 22:08:00,2025-02-03 01:16:00,Delhi,home,7316,15,10,47,evening,0
+001072,email,refund,follow up,2025-04-16 01:45:00,2025-04-19 02:50:00,2025-04-19 06:10:00,,clothing,2850,8,10,36,night,0
+001073,email,product,complaint,2025-03-14 22:17:00,2025-03-16 13:32:00,2025-03-16 17:18:00,,home,6399,,25,14,morning,0
+001074,email,product,complaint,2025-03-06 19:45:00,2025-03-10 01:04:00,2025-03-10 02:22:00,,electronics,7521,,4,43,night,1
+001075,phone,delivery,request,2025-01-23 17:50:00,2025-01-25 02:52:00,2025-01-25 02:58:00,,clothing,1022,,26,35,night,1
+001076,chat,delivery,follow up,2025-04-09 19:41:00,2025-04-10 22:53:00,2025-04-11 02:48:00,,home,2710,15,17,48,evening,0
+001077,email,product,complaint,2025-01-24 01:01:00,2025-01-25 22:12:00,2025-01-26 00:36:00,,clothing,4636,,13,10,evening,1
+001078,email,delivery,complaint,2025-02-28 00:30:00,2025-03-04 01:26:00,2025-03-04 02:26:00,,electronics,6937,,34,14,night,1
+001079,chat,delivery,complaint,2025-04-27 03:40:00,2025-04-29 12:31:00,2025-04-29 15:34:00,Hyderabad,electronics,unknown,15,32,18,morning,0
+001080,phone,delivery,request,2025-05-08 19:53:00,2025-05-10 10:21:00,2025-05-10 13:58:00,,home,1575,,32,21,morning,0
+001081,phone,product,request,2025-05-18 09:06:00,2025-05-20 07:22:00,2025-05-20 08:31:00,,electronics,3010,,35,53,night,1
+001082,phone,product,request,2025-05-14 01:22:00,2025-05-15 06:36:00,2025-05-15 09:40:00,Mumbai,home,1716,,10,44,night,1
+001083,phone,refund,request,2025-03-19 05:13:00,2025-03-21 23:08:00,2025-03-22 02:17:00,Delhi,home,2210,,34,33,evening,0
+001084,phone,delivery,request,2025-01-28 20:16:00,2025-01-30 07:25:00,2025-01-30 09:25:00,Hyderabad,home,1125,,7,32,night,1
+001085,phone,product,request,2025-04-27 12:53:00,2025-04-29 20:23:00,2025-04-29 22:55:00,Mumbai,electronics,6648,15,13,53,evening,0
+001086,email,refund,follow up,2025-04-22 08:06:00,2025-04-23 21:11:00,2025-04-23 22:16:00,Mumbai,electronics,6394,15,22,27,evening,1
+001087,chat,product,follow up,2025-05-18 13:04:00,2025-05-19 21:15:00,2025-05-20 00:58:00,Mumbai,clothing,1241,,30,14,evening,0
+001088,chat,product,follow up,2025-04-01 09:49:00,2025-04-05 10:50:00,2025-04-05 14:45:00,,electronics,4340,,23,9,morning,1
+001089,email,product,request,2025-01-20 15:59:00,2025-01-22 02:39:00,2025-01-22 06:34:00,,home,5204,15,22,20,night,0
+001090,chat,refund,request,2025-03-11 20:20:00,2025-03-12 03:32:00,2025-03-12 06:29:00,Mumbai,home,5057,8,15,39,night,0
+001091,chat,delivery,complaint,2025-03-04 06:09:00,2025-03-05 20:06:00,2025-03-05 20:17:00,Delhi,electronics,7872,,24,28,evening,1
+001092,phone,delivery,follow up,2025-04-28 01:49:00,2025-04-30 07:06:00,2025-04-30 08:34:00,Delhi,electronics,unknown,8,19,25,night,1
+001093,chat,delivery,request,2025-02-24 12:34:00,2025-02-24 22:10:00,2025-02-24 23:57:00,Delhi,home,5527,8,19,29,evening,1
+001094,phone,product,complaint,2025-02-15 15:18:00,2025-02-16 21:59:00,2025-02-17 01:49:00,Delhi,home,359,,23,58,evening,0
+001095,chat,delivery,complaint,2025-01-12 02:49:00,2025-01-12 19:33:00,2025-01-12 21:44:00,,clothing,725,15,24,59,evening,1
+001096,email,delivery,complaint,2025-04-27 00:51:00,2025-04-29 02:59:00,2025-04-29 05:08:00,Delhi,home,4989,,13,10,night,1
+001097,chat,product,request,2025-04-15 21:46:00,2025-04-18 22:07:00,2025-04-18 22:43:00,Delhi,electronics,7272,,6,7,evening,0
+001098,phone,product,follow up,2025-01-06 17:25:00,2025-01-10 18:16:00,2025-01-10 21:26:00,Delhi,electronics,3252,,12,15,evening,1
+001099,email,product,complaint,2025-03-02 05:55:00,2025-03-03 20:55:00,2025-03-03 22:16:00,Hyderabad,home,5180,8,16,51,evening,1
+001100,email,delivery,complaint,2025-03-08 15:03:00,2025-03-12 05:23:00,2025-03-12 05:45:00,,home,1759,15,7,28,night,0
+001101,chat,product,request,2025-03-07 04:25:00,2025-03-08 02:00:00,2025-03-08 05:57:00,Hyderabad,electronics,3704,,7,51,night,0
+001102,phone,refund,complaint,2025-05-08 15:06:00,2025-05-11 21:11:00,2025-05-11 21:57:00,,clothing,6035,,38,39,evening,0
+001103,email,delivery,follow up,2025-01-21 22:14:00,2025-01-24 06:34:00,2025-01-24 06:38:00,Delhi,home,5311,8,11,33,night,1
+001104,phone,delivery,follow up,2025-02-12 13:08:00,2025-02-15 16:59:00,2025-02-15 17:18:00,Delhi,home,1002,15,29,17,evening,1
+001105,email,refund,follow up,2025-01-26 03:05:00,2025-01-29 06:40:00,2025-01-29 08:29:00,,electronics,unknown,15,5,21,night,1
+001106,phone,delivery,complaint,2025-02-03 21:36:00,2025-02-06 02:55:00,2025-02-06 03:20:00,Delhi,electronics,7424,8,38,9,night,1
+001107,chat,delivery,request,2025-05-06 23:40:00,2025-05-08 01:31:00,2025-05-08 04:53:00,Delhi,home,3869,8,9,31,night,0
+001108,email,delivery,follow up,2025-05-11 15:44:00,2025-05-13 20:25:00,2025-05-13 22:28:00,Delhi,electronics,2791,8,16,17,evening,0
+001109,phone,refund,complaint,2025-01-07 04:49:00,2025-01-10 15:31:00,2025-01-10 16:49:00,Delhi,home,4297,15,31,18,morning,1
+001110,phone,refund,follow up,2025-03-29 18:58:00,2025-04-02 20:02:00,2025-04-02 20:03:00,Hyderabad,home,6430,,8,3,evening,1
+001111,phone,refund,request,2025-02-02 08:10:00,2025-02-06 04:55:00,,Delhi,clothing,3674,,22,48,night,1
+001112,chat,delivery,request,2025-01-27 17:52:00,2025-01-28 12:08:00,2025-01-28 12:45:00,,clothing,338,,31,56,morning,1
+001113,chat,refund,follow up,2025-02-10 13:31:00,2025-02-13 01:19:00,2025-02-13 05:13:00,Delhi,electronics,673,,1,30,night,0
+001114,phone,delivery,complaint,2025-01-27 23:57:00,2025-01-28 10:33:00,2025-01-28 11:43:00,,electronics,6511,,1,32,morning,1
+001115,chat,product,follow up,2025-03-10 01:59:00,2025-03-12 20:55:00,2025-03-12 22:49:00,,home,6317,,31,55,evening,1
+001116,email,product,complaint,2025-05-19 06:42:00,2025-05-23 09:56:00,2025-05-23 10:01:00,Hyderabad,clothing,6199,15,11,31,morning,1
+001117,email,refund,follow up,2025-03-23 10:49:00,2025-03-23 16:13:00,2025-03-23 16:45:00,Mumbai,electronics,1098,8,36,37,evening,1
+001118,phone,product,follow up,2025-04-11 10:48:00,2025-04-14 04:30:00,2025-04-14 05:20:00,Hyderabad,clothing,"₹1,450",,37,26,night,1
+001119,chat,refund,request,2025-03-10 12:17:00,2025-03-14 10:50:00,2025-03-14 11:03:00,,home,3217,15,35,31,morning,1
+001120,phone,refund,follow up,2025-01-02 22:21:00,2025-01-06 11:05:00,2025-01-06 13:59:00,,home,1923,,39,31,morning,1
+001121,chat,refund,request,2025-01-12 16:23:00,2025-01-14 07:43:00,2025-01-14 11:29:00,Delhi,clothing,3155,8,33,42,night,0
+001122,email,refund,complaint,2025-02-07 08:14:00,2025-02-07 18:46:00,2025-02-07 22:42:00,,clothing,4511,,15,36,evening,1
+001123,email,product,request,2025-02-03 20:13:00,2025-02-07 16:37:00,2025-02-07 17:41:00,Mumbai,clothing,2312,,39,30,evening,1
+001124,phone,refund,complaint,2025-04-27 17:55:00,2025-05-01 14:03:00,2025-05-01 17:12:00,Delhi,home,1075,,14,5,morning,1
+001125,phone,product,request,2025-04-28 03:57:00,2025-04-30 13:55:00,2025-04-30 15:56:00,Delhi,home,3279,,23,54,morning,1
+001126,email,delivery,follow up,2025-04-29 15:04:00,2025-05-03 16:57:00,2025-05-03 17:08:00,Delhi,clothing,5808,8,1,53,evening,1
+001127,email,refund,request,2025-03-30 13:17:00,2025-03-30 13:54:00,2025-03-30 14:16:00,Delhi,electronics,4982,8,38,11,morning,0
+001128,phone,delivery,request,2025-03-19 05:54:00,2025-03-21 19:37:00,2025-03-21 21:48:00,Hyderabad,clothing,2639,,24,18,evening,1
+001129,phone,refund,complaint,2025-04-01 03:49:00,2025-04-01 07:49:00,2025-04-01 09:31:00,Delhi,clothing,2559,15,38,58,night,1
+001130,chat,delivery,request,2025-02-26 12:01:00,2025-03-02 09:35:00,2025-03-02 09:38:00,Delhi,electronics,4711,,14,19,morning,1
+001131,chat,delivery,follow up,2025-04-04 02:00:00,2025-04-06 22:05:00,2025-04-07 01:48:00,,electronics,"₹1,450",,13,48,evening,1
+001132,chat,delivery,complaint,2025-04-21 08:08:00,2025-04-25 03:29:00,2025-04-25 06:24:00,Mumbai,electronics,6685,,21,47,night,1
+001133,email,refund,follow up,2025-04-16 23:00:00,2025-04-19 07:20:00,2025-04-19 09:21:00,Hyderabad,clothing,6968,,34,51,night,0
+001134,email,product,request,2025-03-27 06:06:00,2025-03-27 14:34:00,2025-03-27 18:30:00,Hyderabad,electronics,300,,22,1,morning,0
+001135,email,delivery,follow up,2025-01-09 01:41:00,2025-01-09 04:29:00,2025-01-09 08:22:00,Mumbai,clothing,7769,,31,29,night,1
+001136,phone,refund,follow up,2025-04-11 16:29:00,2025-04-13 02:09:00,2025-04-13 06:02:00,Hyderabad,clothing,285,15,9,34,night,0
+001137,email,delivery,request,2025-02-20 22:01:00,2025-02-24 00:24:00,2025-02-24 01:26:00,Hyderabad,clothing,3722,,31,50,night,1
+001138,email,refund,request,2025-04-14 06:53:00,2025-04-14 22:07:00,2025-04-15 01:38:00,Hyderabad,electronics,5371,,29,14,evening,0
+001139,chat,product,follow up,2025-03-16 22:25:00,2025-03-20 11:39:00,2025-03-20 13:40:00,Hyderabad,electronics,2683,15,35,19,morning,1
+001140,chat,product,follow up,2025-05-03 09:17:00,2025-05-04 09:21:00,2025-05-04 12:15:00,Delhi,home,1708,,3,11,morning,1
+001141,email,refund,request,2025-02-17 00:11:00,2025-02-19 01:54:00,2025-02-19 05:20:00,Delhi,electronics,475,,15,45,night,0
+001142,email,product,follow up,2025-05-10 08:38:00,2025-05-11 05:04:00,2025-05-11 05:44:00,Hyderabad,home,5846,,4,59,night,1
+001143,chat,product,follow up,2025-04-28 06:55:00,2025-04-30 05:34:00,2025-04-30 07:22:00,,clothing,391,,16,9,night,1
+001144,phone,delivery,request,2025-02-15 23:41:00,2025-02-17 20:59:00,2025-02-17 21:30:00,Hyderabad,electronics,-12,15,30,14,evening,1
+001145,chat,refund,follow up,2025-03-09 00:34:00,2025-03-09 01:16:00,2025-03-09 02:23:00,Delhi,clothing,3203,,25,19,night,0
+001146,email,product,complaint,2025-03-15 19:09:00,2025-03-18 04:00:00,2025-03-18 05:39:00,Mumbai,home,7744,,30,53,night,1
+001147,phone,product,follow up,2025-04-17 18:05:00,2025-04-21 00:47:00,2025-04-21 04:12:00,Mumbai,clothing,7448,,29,27,night,1
+001148,email,product,follow up,2025-04-06 17:11:00,2025-04-10 14:49:00,2025-04-10 18:16:00,Hyderabad,clothing,6558,8,39,17,morning,0
+001149,phone,product,complaint,2025-04-29 08:03:00,2025-04-30 17:13:00,2025-04-30 18:47:00,Hyderabad,clothing,5872,15,35,20,evening,1
+001150,email,product,follow up,2025-02-21 08:53:00,2025-02-25 00:57:00,2025-02-25 02:16:00,Hyderabad,home,4388,,23,36,night,1
+001151,chat,product,request,2025-03-12 02:38:00,2025-03-15 18:31:00,2025-03-15 20:38:00,Mumbai,clothing,2859,,35,23,evening,0
+001152,phone,refund,follow up,2025-03-01 20:12:00,2025-03-05 23:02:00,2025-03-06 02:40:00,Hyderabad,home,1416,8,2,9,evening,1
+001153,phone,delivery,follow up,2025-05-07 07:50:00,2025-05-08 21:14:00,2025-05-09 01:08:00,Delhi,clothing,7747,,29,49,evening,0
+001154,phone,refund,follow up,2025-02-12 08:36:00,2025-02-15 21:42:00,2025-02-15 22:37:00,Delhi,electronics,3140,15,21,25,evening,1
+001155,email,refund,request,2025-03-23 13:04:00,2025-03-25 21:38:00,2025-03-25 22:23:00,Mumbai,electronics,3487,,38,16,evening,1
+001156,chat,product,request,2025-01-17 16:33:00,2025-01-17 22:32:00,2025-01-18 01:21:00,Hyderabad,clothing,1215,,20,43,evening,1
+001157,email,product,follow up,2025-04-29 02:14:00,2025-04-30 05:23:00,2025-04-30 06:36:00,Delhi,electronics,-12,15,7,44,night,1
+001158,phone,delivery,complaint,2025-02-23 08:43:00,2025-02-26 03:58:00,2025-02-26 04:46:00,Delhi,home,5113,8,29,10,night,1
+001159,email,product,complaint,2025-02-17 07:18:00,2025-02-17 23:29:00,2025-02-17 23:37:00,,electronics,3468,15,38,5,evening,1
+001160,email,refund,complaint,2025-03-22 23:03:00,2025-03-24 18:37:00,2025-03-24 20:14:00,Hyderabad,clothing,4728,8,1,3,evening,1
+001161,phone,refund,request,2025-03-11 06:43:00,2025-03-14 12:14:00,2025-03-14 13:48:00,Delhi,electronics,1771,,3,46,morning,1
+001162,chat,product,follow up,2025-04-28 18:35:00,2025-04-29 09:42:00,2025-04-29 11:57:00,,electronics,748,8,26,37,morning,1
+001163,email,delivery,follow up,2025-03-15 19:22:00,2025-03-17 21:06:00,2025-03-17 21:54:00,Hyderabad,clothing,7096,8,22,47,evening,1
+001164,phone,delivery,follow up,2025-03-13 19:18:00,2025-03-14 16:55:00,2025-03-14 19:46:00,,clothing,3513,,22,37,evening,1
+001165,phone,delivery,follow up,2025-01-15 13:55:00,2025-01-17 19:38:00,2025-01-17 22:21:00,Hyderabad,electronics,2953,,4,24,evening,0
+001166,email,refund,follow up,2025-01-04 01:07:00,2025-01-05 01:18:00,2025-01-05 03:09:00,Hyderabad,home,2360,8,23,35,night,0
+001167,chat,product,request,2025-02-25 08:30:00,2025-03-01 09:02:00,2025-03-01 09:46:00,Delhi,home,5297,,23,43,morning,1
+001168,phone,product,complaint,2025-05-19 15:21:00,2025-05-19 23:10:00,2025-05-20 01:12:00,Delhi,clothing,4548,8,34,24,evening,0
+001169,email,product,complaint,2025-05-08 09:47:00,2025-05-12 10:08:00,2025-05-12 12:50:00,Delhi,clothing,3173,,16,54,morning,1
+001170,email,delivery,request,2025-03-29 08:35:00,2025-04-01 15:48:00,2025-04-01 17:18:00,Mumbai,electronics,unknown,,14,54,morning,1
+001171,phone,delivery,follow up,2025-03-29 14:46:00,2025-04-02 04:21:00,2025-04-02 05:24:00,Mumbai,home,7223,15,4,48,night,1
+001172,phone,product,follow up,2025-02-24 09:00:00,2025-02-27 22:10:00,2025-02-28 00:12:00,,clothing,1668,15,23,59,evening,0
+001173,phone,delivery,complaint,2025-01-25 15:41:00,2025-01-26 10:34:00,2025-01-26 11:59:00,,home,5174,15,26,24,morning,1
+001174,email,delivery,complaint,2025-01-02 04:29:00,2025-01-06 01:36:00,2025-01-06 03:12:00,,home,7750,,11,7,night,1
+001175,phone,refund,follow up,2025-02-17 01:31:00,2025-02-19 13:00:00,2025-02-19 14:24:00,Delhi,electronics,3957,,29,29,morning,0
+001176,email,delivery,complaint,2025-02-13 22:53:00,2025-02-17 23:06:00,2025-02-18 00:19:00,,electronics,338,,37,45,evening,1
+001177,chat,delivery,complaint,2025-01-27 14:40:00,2025-01-31 06:30:00,2025-01-31 09:22:00,Hyderabad,electronics,1143,,7,46,night,0
+001178,chat,delivery,complaint,2025-02-05 23:53:00,2025-02-08 09:54:00,2025-02-08 11:44:00,Mumbai,home,5374,,23,23,morning,1
+001179,email,refund,request,2025-01-04 10:44:00,2025-01-06 00:17:00,2025-01-06 02:09:00,Mumbai,clothing,7225,,28,18,night,0
+001180,email,refund,complaint,2025-03-26 10:32:00,2025-03-26 22:24:00,2025-03-27 01:01:00,Hyderabad,electronics,1114,,1,27,evening,0
+001181,phone,product,follow up,2025-05-09 19:32:00,2025-05-10 05:47:00,2025-05-10 07:14:00,Hyderabad,home,4419,,7,48,night,1
+001182,phone,delivery,request,2025-04-06 22:39:00,2025-04-08 13:43:00,2025-04-08 14:08:00,,electronics,4025,8,16,4,morning,1
+001183,phone,delivery,complaint,2025-03-04 06:01:00,2025-03-07 15:08:00,2025-03-07 18:32:00,Hyderabad,electronics,-12,,6,20,morning,1
+001184,email,delivery,complaint,2025-02-28 08:53:00,2025-03-02 11:30:00,2025-03-02 11:44:00,Delhi,clothing,5090,,14,14,morning,1
+001185,chat,delivery,follow up,2025-02-12 17:07:00,2025-02-14 17:22:00,2025-02-14 19:39:00,Hyderabad,clothing,7035,,6,48,evening,1
+001186,phone,product,follow up,2025-01-20 18:41:00,2025-01-21 19:15:00,2025-01-21 20:19:00,Delhi,home,1990,15,35,28,evening,1
+001187,phone,refund,follow up,2025-03-25 02:55:00,2025-03-27 11:25:00,2025-03-27 12:17:00,Delhi,electronics,530,15,24,6,morning,1
+001188,chat,product,request,2025-03-20 16:24:00,2025-03-23 08:16:00,2025-03-23 08:27:00,Mumbai,electronics,2936,,13,16,morning,1
+001189,email,refund,complaint,2025-01-02 00:22:00,2025-01-06 02:35:00,2025-01-06 06:11:00,Hyderabad,electronics,2581,,31,3,night,0
+001190,chat,delivery,request,2025-02-27 17:04:00,2025-03-02 18:03:00,2025-03-02 19:46:00,Mumbai,electronics,5844,,1,29,evening,0
+001191,email,delivery,follow up,2025-02-08 14:44:00,2025-02-11 03:31:00,2025-02-11 04:53:00,,clothing,4340,15,24,59,night,1
+001192,email,product,request,2025-01-24 15:36:00,2025-01-28 10:37:00,2025-01-28 13:35:00,Delhi,electronics,241,,27,34,morning,1
+001193,email,refund,complaint,2025-04-08 15:26:00,2025-04-10 10:01:00,2025-04-10 10:11:00,,home,2784,,32,52,morning,1
+001194,chat,delivery,complaint,2025-03-15 00:45:00,2025-03-18 22:15:00,2025-03-19 00:30:00,,electronics,5907,15,9,44,evening,1
+001195,email,refund,follow up,2025-03-30 00:33:00,2025-03-31 13:39:00,2025-03-31 15:38:00,Mumbai,home,3866,,24,53,morning,0
+001196,email,refund,follow up,2025-04-10 02:16:00,2025-04-10 15:11:00,2025-04-10 17:24:00,Delhi,clothing,"₹1,450",,30,19,morning,1
+001197,chat,product,complaint,2025-05-17 08:41:00,2025-05-19 02:32:00,2025-05-19 03:02:00,Mumbai,home,2188,,32,57,night,1
+001198,chat,product,complaint,2025-04-22 11:52:00,2025-04-23 00:53:00,2025-04-23 04:41:00,,home,2623,,7,15,night,0
+001199,email,delivery,complaint,2025-03-28 03:51:00,2025-03-28 15:50:00,2025-03-28 16:47:00,,clothing,1127,15,39,26,morning,1
